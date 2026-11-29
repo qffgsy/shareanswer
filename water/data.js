@@ -2349,5 +2349,2477 @@ window.WATER_QUIZ_DATA = [
     "correct": "",
     "note": "",
     "courseSource": "用户提供《物理法习题参考答案_修订版》；结合《水污染控制工程》第一、二章课件。"
+  },
+  {
+    "id": "midterm-extra-选择题-1",
+    "source": "midterm-extra",
+    "section": "选择题",
+    "number": 1,
+    "prompt": "按照 《室外排水设计标准》（GB 50014‑2021），机械清除粗格栅栅条间隙宜为（   ）【1.3】",
+    "options": [
+      {
+        "key": "A",
+        "text": "1.5～10 mm"
+      },
+      {
+        "key": "B",
+        "text": "16～25 mm"
+      },
+      {
+        "key": "C",
+        "text": "25～40 mm"
+      },
+      {
+        "key": "D",
+        "text": "40～60 mm"
+      }
+    ],
+    "answer": "原文参考答案：B．16～25 mm。依据 GB 50014—2021 第 7.3.2 条，机械清除粗格栅的栅条间隙宜为 16～25 mm。",
+    "grading": "single",
+    "correct": "B",
+    "note": "",
+    "courseSource": "《水污染期中补充题目-1》原文答案；编号方括号为原题标注。"
+  },
+  {
+    "id": "midterm-extra-选择题-2",
+    "source": "midterm-extra",
+    "section": "选择题",
+    "number": 2,
+    "prompt": "格栅在污水处理系统中的核心作用是（    ）【1.3】",
+    "options": [
+      {
+        "key": "A",
+        "text": "去除胶体"
+      },
+      {
+        "key": "B",
+        "text": "截留粗大漂浮物与悬浮物"
+      },
+      {
+        "key": "C",
+        "text": "降低 BOD₅"
+      },
+      {
+        "key": "D",
+        "text": "脱氮除磷"
+      }
+    ],
+    "answer": "原文参考答案：B．截留粗大漂浮物与悬浮物。格栅以截留较大的漂浮物和悬浮物为主，保护后续设备。",
+    "grading": "single",
+    "correct": "B",
+    "note": "",
+    "courseSource": "《水污染期中补充题目-1》原文答案；编号方括号为原题标注。"
+  },
+  {
+    "id": "midterm-extra-选择题-3",
+    "source": "midterm-extra",
+    "section": "选择题",
+    "number": 3,
+    "prompt": "沉砂池的去除对象主要是（    ）【1.3】",
+    "options": [
+      {
+        "key": "A",
+        "text": "有机悬浮物"
+      },
+      {
+        "key": "B",
+        "text": "密度较大的无机砂粒"
+      },
+      {
+        "key": "C",
+        "text": "溶解性重金属"
+      },
+      {
+        "key": "D",
+        "text": "胶体"
+      }
+    ],
+    "answer": "原文参考答案：B．密度较大的无机砂粒。沉砂池主要去除相对密度较大、沉降较快的无机砂粒。",
+    "grading": "single",
+    "correct": "B",
+    "note": "",
+    "courseSource": "《水污染期中补充题目-1》原文答案；编号方括号为原题标注。"
+  },
+  {
+    "id": "midterm-extra-选择题-4",
+    "source": "midterm-extra",
+    "section": "选择题",
+    "number": 4,
+    "prompt": "沉砂池颗粒沉降类型一般属于（     ）【1.3】",
+    "options": [
+      {
+        "key": "A",
+        "text": "自由沉淀"
+      },
+      {
+        "key": "B",
+        "text": "絮凝沉淀"
+      },
+      {
+        "key": "C",
+        "text": "拥挤沉淀"
+      },
+      {
+        "key": "D",
+        "text": "压缩沉淀"
+      }
+    ],
+    "answer": "原文参考答案：A．自由沉淀。沉砂池中砂粒通常按自由沉淀近似分析。",
+    "grading": "single",
+    "correct": "A",
+    "note": "",
+    "courseSource": "《水污染期中补充题目-1》原文答案；编号方括号为原题标注。"
+  },
+  {
+    "id": "midterm-extra-选择题-5",
+    "source": "midterm-extra",
+    "section": "选择题",
+    "number": 5,
+    "prompt": "下列不属于沉砂池形式的是（     ）【1.3】",
+    "options": [
+      {
+        "key": "A",
+        "text": "平流式沉砂池"
+      },
+      {
+        "key": "B",
+        "text": "曝气沉砂池"
+      },
+      {
+        "key": "C",
+        "text": "旋流沉砂池"
+      },
+      {
+        "key": "D",
+        "text": "斜管沉砂池"
+      }
+    ],
+    "answer": "原文参考答案：D．斜管沉砂池。斜管常用于沉淀池，题中前三项均为常见沉砂池形式。",
+    "grading": "single",
+    "correct": "D",
+    "note": "",
+    "courseSource": "《水污染期中补充题目-1》原文答案；编号方括号为原题标注。"
+  },
+  {
+    "id": "midterm-extra-选择题-6",
+    "source": "midterm-extra",
+    "section": "选择题",
+    "number": 6,
+    "prompt": "曝气沉砂池曝气的主要目的是（    ）【1.3】",
+    "options": [
+      {
+        "key": "A",
+        "text": "氧化有机物"
+      },
+      {
+        "key": "B",
+        "text": "使砂粒相互摩擦，去除砂粒表面附着有机物"
+      },
+      {
+        "key": "C",
+        "text": "充氧硝化"
+      },
+      {
+        "key": "D",
+        "text": "气浮除油"
+      }
+    ],
+    "answer": "原文参考答案：B．使砂粒相互摩擦，去除砂粒表面附着有机物。曝气形成旋流并促进砂粒相互摩擦，使附着有机物脱离。",
+    "grading": "single",
+    "correct": "B",
+    "note": "",
+    "courseSource": "《水污染期中补充题目-1》原文答案；编号方括号为原题标注。"
+  },
+  {
+    "id": "midterm-extra-选择题-7",
+    "source": "midterm-extra",
+    "section": "选择题",
+    "number": 7,
+    "prompt": "自由沉淀的特征是（）【1.3】",
+    "options": [
+      {
+        "key": "A",
+        "text": "颗粒相互干扰，形成清晰浑液面"
+      },
+      {
+        "key": "B",
+        "text": "颗粒之间互不干扰，沉速恒定"
+      },
+      {
+        "key": "C",
+        "text": "颗粒受压，体积压缩"
+      },
+      {
+        "key": "D",
+        "text": "颗粒碰撞聚集变大"
+      }
+    ],
+    "answer": "原文参考答案：B．颗粒之间互不干扰，沉速恒定。自由沉淀中颗粒彼此干扰可忽略，给定条件下沉速近似恒定。",
+    "grading": "single",
+    "correct": "B",
+    "note": "",
+    "courseSource": "《水污染期中补充题目-1》原文答案；编号方括号为原题标注。"
+  },
+  {
+    "id": "midterm-extra-选择题-8",
+    "source": "midterm-extra",
+    "section": "选择题",
+    "number": 8,
+    "prompt": "拥挤沉淀（分层沉淀）典型发生在（）【1.3】",
+    "options": [
+      {
+        "key": "A",
+        "text": "沉砂池"
+      },
+      {
+        "key": "B",
+        "text": "初沉池上部"
+      },
+      {
+        "key": "C",
+        "text": "污泥浓缩池上部"
+      },
+      {
+        "key": "D",
+        "text": "格栅渠"
+      }
+    ],
+    "answer": "原文参考答案：C．污泥浓缩池上部。高浓度悬浮颗粒会相互干扰，在污泥浓缩池等位置产生分层沉淀。",
+    "grading": "single",
+    "correct": "C",
+    "note": "",
+    "courseSource": "《水污染期中补充题目-1》原文答案；编号方括号为原题标注。"
+  },
+  {
+    "id": "midterm-extra-选择题-9",
+    "source": "midterm-extra",
+    "section": "选择题",
+    "number": 9,
+    "prompt": "沉淀池表面水力负荷的物理含义是（）【1.3】",
+    "options": [
+      {
+        "key": "A",
+        "text": "单位池容单位时间流量"
+      },
+      {
+        "key": "B",
+        "text": "单位沉淀面积单位时间流量"
+      },
+      {
+        "key": "C",
+        "text": "污水在池内停留时间"
+      },
+      {
+        "key": "D",
+        "text": "水流水平流速"
+      }
+    ],
+    "answer": "原文参考答案：B．单位沉淀面积单位时间流量。表面水力负荷 q=Q/A，表示单位沉淀面积单位时间通过的流量。",
+    "grading": "single",
+    "correct": "B",
+    "note": "",
+    "courseSource": "《水污染期中补充题目-1》原文答案；编号方括号为原题标注。"
+  },
+  {
+    "id": "midterm-extra-选择题-10",
+    "source": "midterm-extra",
+    "section": "选择题",
+    "number": 10,
+    "prompt": "平流式沉淀池，污水主流流动方向为（）【1.3】",
+    "options": [
+      {
+        "key": "A",
+        "text": "自上而下"
+      },
+      {
+        "key": "B",
+        "text": "水平方向"
+      },
+      {
+        "key": "C",
+        "text": "自下而上"
+      },
+      {
+        "key": "D",
+        "text": "径向向外"
+      }
+    ],
+    "answer": "原文参考答案：B．水平方向。平流式沉淀池中污水主流沿水平方向流动。",
+    "grading": "single",
+    "correct": "B",
+    "note": "",
+    "courseSource": "《水污染期中补充题目-1》原文答案；编号方括号为原题标注。"
+  },
+  {
+    "id": "midterm-extra-选择题-11",
+    "source": "midterm-extra",
+    "section": "选择题",
+    "number": 11,
+    "prompt": "辐流式沉淀池进水位置一般在（）【1.3】",
+    "options": [
+      {
+        "key": "A",
+        "text": "池中心"
+      },
+      {
+        "key": "B",
+        "text": "池周边"
+      },
+      {
+        "key": "C",
+        "text": "池底部"
+      },
+      {
+        "key": "D",
+        "text": "出水堰处"
+      }
+    ],
+    "answer": "原文参考答案：A．池中心。中心进水周边出水是常见辐流式布置，实际亦有其他布置。",
+    "grading": "single",
+    "correct": "A",
+    "note": "",
+    "courseSource": "《水污染期中补充题目-1》原文答案；编号方括号为原题标注。"
+  },
+  {
+    "id": "midterm-extra-选择题-12",
+    "source": "midterm-extra",
+    "section": "选择题",
+    "number": 12,
+    "prompt": "斜板（斜管）沉淀池提高沉淀效率的理论基础是（）【1.3】",
+    "options": [
+      {
+        "key": "A",
+        "text": "浅池理论"
+      },
+      {
+        "key": "B",
+        "text": "斯托克斯公式修正"
+      },
+      {
+        "key": "C",
+        "text": "吸附理论"
+      },
+      {
+        "key": "D",
+        "text": "双电层理论"
+      }
+    ],
+    "answer": "原文参考答案：A．浅池理论。斜管、斜板以浅池理论改善沉降路径。",
+    "grading": "single",
+    "correct": "A",
+    "note": "",
+    "courseSource": "《水污染期中补充题目-1》原文答案；编号方括号为原题标注。"
+  },
+  {
+    "id": "midterm-extra-选择题-13",
+    "source": "midterm-extra",
+    "section": "选择题",
+    "number": 13,
+    "prompt": "平流式隔油池主要去除（）【1.3】",
+    "options": [
+      {
+        "key": "A",
+        "text": "乳化油"
+      },
+      {
+        "key": "B",
+        "text": "可浮油"
+      },
+      {
+        "key": "C",
+        "text": "溶解油"
+      },
+      {
+        "key": "D",
+        "text": "悬浮固体"
+      }
+    ],
+    "answer": "原文参考答案：B．可浮油。隔油池依靠密度差去除可上浮油，乳化油通常需其他处理。",
+    "grading": "single",
+    "correct": "B",
+    "note": "",
+    "courseSource": "《水污染期中补充题目-1》原文答案；编号方括号为原题标注。"
+  },
+  {
+    "id": "midterm-extra-选择题-14",
+    "source": "midterm-extra",
+    "section": "选择题",
+    "number": 14,
+    "prompt": "隔油池依靠哪种作用实现油水分离（）【1.3】",
+    "options": [
+      {
+        "key": "A",
+        "text": "密度差重力上浮"
+      },
+      {
+        "key": "B",
+        "text": "化学反应破乳"
+      },
+      {
+        "key": "C",
+        "text": "吸附"
+      },
+      {
+        "key": "D",
+        "text": "电中和"
+      }
+    ],
+    "answer": "原文参考答案：A．密度差重力上浮。油水密度差使可浮油在重力作用下上浮分离。",
+    "grading": "single",
+    "correct": "A",
+    "note": "",
+    "courseSource": "《水污染期中补充题目-1》原文答案；编号方括号为原题标注。"
+  },
+  {
+    "id": "midterm-extra-选择题-15",
+    "source": "midterm-extra",
+    "section": "选择题",
+    "number": 15,
+    "prompt": "加压溶气气浮的主要推动力是（）【1.3】",
+    "options": [
+      {
+        "key": "A",
+        "text": "电场力"
+      },
+      {
+        "key": "B",
+        "text": "压力降低，溶解空气释放微气泡"
+      },
+      {
+        "key": "C",
+        "text": "重力"
+      },
+      {
+        "key": "D",
+        "text": "离子交换"
+      }
+    ],
+    "answer": "原文参考答案：B．压力降低，溶解空气释放微气泡。加压溶气后减压析出微气泡，气泡附着颗粒后产生净浮力实现分离。",
+    "grading": "single",
+    "correct": "B",
+    "note": "",
+    "courseSource": "《水污染期中补充题目-1》原文答案；编号方括号为原题标注。"
+  },
+  {
+    "id": "midterm-extra-选择题-16",
+    "source": "midterm-extra",
+    "section": "选择题",
+    "number": 16,
+    "prompt": "气浮法最适合去除哪一类污染物（）【1.3，3.1】",
+    "options": [
+      {
+        "key": "A",
+        "text": "密度接近水、难以重力沉淀的絮体、油类"
+      },
+      {
+        "key": "B",
+        "text": "密度大的砂粒"
+      },
+      {
+        "key": "C",
+        "text": "溶解性盐类"
+      },
+      {
+        "key": "D",
+        "text": "重金属离子"
+      }
+    ],
+    "answer": "原文参考答案：A．密度接近水、难以重力沉淀的絮体、油类。气浮适合难沉、密度接近水的絮体以及油类。",
+    "grading": "single",
+    "correct": "A",
+    "note": "",
+    "courseSource": "《水污染期中补充题目-1》原文答案；编号方括号为原题标注。"
+  },
+  {
+    "id": "midterm-extra-选择题-17",
+    "source": "midterm-extra",
+    "section": "选择题",
+    "number": 17,
+    "prompt": "离心分离的分离依据是（）【1.3】",
+    "options": [
+      {
+        "key": "A",
+        "text": "颗粒与水密度差，离心力场下差异放大"
+      },
+      {
+        "key": "B",
+        "text": "电荷差异"
+      },
+      {
+        "key": "C",
+        "text": "筛分孔径"
+      },
+      {
+        "key": "D",
+        "text": "化学反应"
+      }
+    ],
+    "answer": "原文参考答案：A．颗粒与水密度差，离心力场下差异放大。离心力场放大不同密度相之间的分离作用。",
+    "grading": "single",
+    "correct": "A",
+    "note": "",
+    "courseSource": "《水污染期中补充题目-1》原文答案；编号方括号为原题标注。"
+  },
+  {
+    "id": "midterm-extra-选择题-18",
+    "source": "midterm-extra",
+    "section": "选择题",
+    "number": 18,
+    "prompt": "污水调节池最主要功能是（）【1.3】",
+    "options": [
+      {
+        "key": "A",
+        "text": "去除悬浮物"
+      },
+      {
+        "key": "B",
+        "text": "均化水质、水量，减小后续工艺冲击负荷"
+      },
+      {
+        "key": "C",
+        "text": "脱除重金属"
+      },
+      {
+        "key": "D",
+        "text": "消毒杀菌"
+      }
+    ],
+    "answer": "原文参考答案：B．均化水质、水量，减小后续工艺冲击负荷。调节池通过均化水量与水质，减轻后续单元的冲击负荷。",
+    "grading": "single",
+    "correct": "B",
+    "note": "",
+    "courseSource": "《水污染期中补充题目-1》原文答案；编号方括号为原题标注。"
+  },
+  {
+    "id": "midterm-extra-选择题-19",
+    "source": "midterm-extra",
+    "section": "选择题",
+    "number": 19,
+    "prompt": "下列不属于调节池类型的是（）【1.3】",
+    "options": [
+      {
+        "key": "A",
+        "text": "差流式调节池"
+      },
+      {
+        "key": "B",
+        "text": "穿孔导流槽调节池"
+      },
+      {
+        "key": "C",
+        "text": "曝气调节池"
+      },
+      {
+        "key": "D",
+        "text": "离子交换调节池"
+      }
+    ],
+    "answer": "原文参考答案：D．离子交换调节池。前三项为调节设施类型，离子交换不是常见调节池类型。",
+    "grading": "single",
+    "correct": "D",
+    "note": "",
+    "courseSource": "《水污染期中补充题目-1》原文答案；编号方括号为原题标注。"
+  },
+  {
+    "id": "midterm-extra-选择题-20",
+    "source": "midterm-extra",
+    "section": "选择题",
+    "number": 20,
+    "prompt": "石英砂过滤属于（）【1.3】",
+    "options": [
+      {
+        "key": "A",
+        "text": "压力驱动的固液分离，筛分 + 接触絮凝截留颗粒"
+      },
+      {
+        "key": "B",
+        "text": "离子交换"
+      },
+      {
+        "key": "C",
+        "text": "氧化分解"
+      },
+      {
+        "key": "D",
+        "text": "电迁移分离"
+      }
+    ],
+    "answer": "原文参考答案：A．压力驱动的固液分离，筛分 + 接触絮凝截留颗粒。过滤属于固液分离，污染颗粒可经迁移、附着等作用被滤层截留。",
+    "grading": "single",
+    "correct": "A",
+    "note": "",
+    "courseSource": "《水污染期中补充题目-1》原文答案；编号方括号为原题标注。"
+  },
+  {
+    "id": "midterm-extra-选择题-21",
+    "source": "midterm-extra",
+    "section": "选择题",
+    "number": 21,
+    "prompt": "过滤工艺中，滤层反冲洗的主要目的是（）【1.3】",
+    "options": [
+      {
+        "key": "A",
+        "text": "杀菌"
+      },
+      {
+        "key": "B",
+        "text": "清除滤层截留污泥，恢复过滤能力"
+      },
+      {
+        "key": "C",
+        "text": "软化水"
+      },
+      {
+        "key": "D",
+        "text": "脱盐"
+      }
+    ],
+    "answer": "原文参考答案：B．清除滤层截留污泥，恢复过滤能力。反冲洗去除滤层积累物并恢复过滤能力。",
+    "grading": "single",
+    "correct": "B",
+    "note": "",
+    "courseSource": "《水污染期中补充题目-1》原文答案；编号方括号为原题标注。"
+  },
+  {
+    "id": "midterm-extra-选择题-22",
+    "source": "midterm-extra",
+    "section": "选择题",
+    "number": 22,
+    "prompt": "中和法处理废水的目标是（）【1.3】",
+    "options": [
+      {
+        "key": "A",
+        "text": "将 pH 调整至目标范围"
+      },
+      {
+        "key": "B",
+        "text": "去除重金属离子"
+      },
+      {
+        "key": "C",
+        "text": "氧化氰化物"
+      },
+      {
+        "key": "D",
+        "text": "脱除氨氮"
+      }
+    ],
+    "answer": "原文参考答案：A．将 pH 调整至目标范围。中和通过酸碱反应将 pH 调整到目标范围。",
+    "grading": "single",
+    "correct": "A",
+    "note": "",
+    "courseSource": "《水污染期中补充题目-1》原文答案；编号方括号为原题标注。"
+  },
+  {
+    "id": "midterm-extra-选择题-23",
+    "source": "midterm-extra",
+    "section": "选择题",
+    "number": 23,
+    "prompt": "氢氧化物沉淀法去除重金属，控制的关键参数是（）【1.3】",
+    "options": [
+      {
+        "key": "A",
+        "text": "溶解氧"
+      },
+      {
+        "key": "B",
+        "text": "pH"
+      },
+      {
+        "key": "C",
+        "text": "水力停留时间"
+      },
+      {
+        "key": "D",
+        "text": "搅拌强度"
+      }
+    ],
+    "answer": "原文参考答案：B．pH。重金属氢氧化物溶解度受 pH 控制，并受络合等因素影响。",
+    "grading": "single",
+    "correct": "B",
+    "note": "",
+    "courseSource": "《水污染期中补充题目-1》原文答案；编号方括号为原题标注。"
+  },
+  {
+    "id": "midterm-extra-选择题-24",
+    "source": "midterm-extra",
+    "section": "选择题",
+    "number": 24,
+    "prompt": "含 Cr⁶⁺废水处理常用工艺：先还原为 Cr³⁺、再加碱沉淀，该还原步骤属于（）【1.3】",
+    "options": [
+      {
+        "key": "A",
+        "text": "物理法"
+      },
+      {
+        "key": "B",
+        "text": "化学还原法"
+      },
+      {
+        "key": "C",
+        "text": "混凝法"
+      },
+      {
+        "key": "D",
+        "text": "吸附法"
+      }
+    ],
+    "answer": "原文参考答案：B．化学还原法。还原步骤使六价铬转化为三价铬，属于化学还原。",
+    "grading": "single",
+    "correct": "B",
+    "note": "",
+    "courseSource": "《水污染期中补充题目-1》原文答案；编号方括号为原题标注。"
+  },
+  {
+    "id": "midterm-extra-选择题-25",
+    "source": "midterm-extra",
+    "section": "选择题",
+    "number": 25,
+    "prompt": "氰化物碱式氯化法处理中，氧化剂一般选用（）【1.3】",
+    "options": [
+      {
+        "key": "A",
+        "text": "石灰"
+      },
+      {
+        "key": "B",
+        "text": "氯系氧化剂（次氯酸钠 / 液氯）"
+      },
+      {
+        "key": "C",
+        "text": "硫酸亚铁"
+      },
+      {
+        "key": "D",
+        "text": "活性炭"
+      }
+    ],
+    "answer": "原文参考答案：B．氯系氧化剂（次氯酸钠 / 液氯）。碱性氯化法常用次氯酸盐等氯系氧化剂。",
+    "grading": "single",
+    "correct": "B",
+    "note": "",
+    "courseSource": "《水污染期中补充题目-1》原文答案；编号方括号为原题标注。"
+  },
+  {
+    "id": "midterm-extra-选择题-26",
+    "source": "midterm-extra",
+    "section": "选择题",
+    "number": 26,
+    "prompt": "碱式氯化法处理氰化物，第一步反应产物是（）【1.3】",
+    "options": [
+      {
+        "key": "A",
+        "text": "CO₂+H₂O"
+      },
+      {
+        "key": "B",
+        "text": "氰酸盐 CNO⁻"
+      },
+      {
+        "key": "C",
+        "text": "单质氰"
+      },
+      {
+        "key": "D",
+        "text": "硫化物沉淀"
+      }
+    ],
+    "answer": "原文参考答案：B．氰酸盐 CNO⁻。第一阶段常将氰化物氧化为氰酸盐，具体机理及工况应以教材为准。",
+    "grading": "single",
+    "correct": "B",
+    "note": "",
+    "courseSource": "《水污染期中补充题目-1》原文答案；编号方括号为原题标注。"
+  },
+  {
+    "id": "midterm-extra-选择题-27",
+    "source": "midterm-extra",
+    "section": "选择题",
+    "number": 27,
+    "prompt": "电解法处理废水，污染物在电极表面发生（）【1.3】",
+    "options": [
+      {
+        "key": "A",
+        "text": "氧化还原反应"
+      },
+      {
+        "key": "B",
+        "text": "吸附富集"
+      },
+      {
+        "key": "C",
+        "text": "离子交换"
+      },
+      {
+        "key": "D",
+        "text": "重力沉降"
+      }
+    ],
+    "answer": "原文参考答案：A．氧化还原反应。电解利用电极表面的阳极氧化与阴极还原反应。",
+    "grading": "single",
+    "correct": "A",
+    "note": "",
+    "courseSource": "《水污染期中补充题目-1》原文答案；编号方括号为原题标注。"
+  },
+  {
+    "id": "midterm-extra-选择题-28",
+    "source": "midterm-extra",
+    "section": "选择题",
+    "number": 28,
+    "prompt": "铁‑碳微电解的核心原理是（）【1.3】",
+    "options": [
+      {
+        "key": "A",
+        "text": "形成原电池，产生强还原性新生态 [H]、Fe²⁺，氧化还原降解污染物"
+      },
+      {
+        "key": "B",
+        "text": "外加电场电解"
+      },
+      {
+        "key": "C",
+        "text": "活性炭单纯吸附"
+      },
+      {
+        "key": "D",
+        "text": "混凝沉淀"
+      }
+    ],
+    "answer": "原文参考答案：A．形成原电池，产生强还原性新生态 [H]、Fe²⁺，氧化还原降解污染物。铁碳之间形成原电池，伴随铁溶出、还原及后续吸附絮凝等作用；“新生态氢”是教学中的简化表述，具体路径受工况影响。",
+    "grading": "single",
+    "correct": "A",
+    "note": "",
+    "courseSource": "《水污染期中补充题目-1》原文答案；编号方括号为原题标注。"
+  },
+  {
+    "id": "midterm-extra-选择题-29",
+    "source": "midterm-extra",
+    "section": "选择题",
+    "number": 29,
+    "prompt": "微电解反应体系中，阳极材料是（）【1.3】",
+    "options": [
+      {
+        "key": "A",
+        "text": "碳"
+      },
+      {
+        "key": "B",
+        "text": "铁"
+      },
+      {
+        "key": "C",
+        "text": "空气"
+      },
+      {
+        "key": "D",
+        "text": "水"
+      }
+    ],
+    "answer": "原文参考答案：B．铁。铁碳微电解中铁一般为阳极材料。",
+    "grading": "single",
+    "correct": "B",
+    "note": "",
+    "courseSource": "《水污染期中补充题目-1》原文答案；编号方括号为原题标注。"
+  },
+  {
+    "id": "midterm-extra-选择题-30",
+    "source": "midterm-extra",
+    "section": "选择题",
+    "number": 30,
+    "prompt": "废水消毒的主要目标是（）【1.3】",
+    "options": [
+      {
+        "key": "A",
+        "text": "去除 COD"
+      },
+      {
+        "key": "B",
+        "text": "杀灭病原微生物"
+      },
+      {
+        "key": "C",
+        "text": "去除重金属"
+      },
+      {
+        "key": "D",
+        "text": "脱盐"
+      }
+    ],
+    "answer": "原文参考答案：B．杀灭病原微生物。消毒的主要目标是灭活或去除病原微生物。",
+    "grading": "single",
+    "correct": "B",
+    "note": "",
+    "courseSource": "《水污染期中补充题目-1》原文答案；编号方括号为原题标注。"
+  },
+  {
+    "id": "midterm-extra-选择题-31",
+    "source": "midterm-extra",
+    "section": "选择题",
+    "number": 31,
+    "prompt": "下列属于化学消毒方式的是（）【1.3】",
+    "options": [
+      {
+        "key": "A",
+        "text": "紫外消毒"
+      },
+      {
+        "key": "B",
+        "text": "氯消毒"
+      },
+      {
+        "key": "C",
+        "text": "膜过滤除菌"
+      },
+      {
+        "key": "D",
+        "text": "加热消毒"
+      }
+    ],
+    "answer": "原文参考答案：B．氯消毒。氯消毒属于化学消毒；紫外线属于物理消毒。",
+    "grading": "single",
+    "correct": "B",
+    "note": "",
+    "courseSource": "《水污染期中补充题目-1》原文答案；编号方括号为原题标注。"
+  },
+  {
+    "id": "midterm-extra-选择题-32",
+    "source": "midterm-extra",
+    "section": "选择题",
+    "number": 32,
+    "prompt": "混凝过程中，凝聚阶段主要发生（）【1.3】",
+    "options": [
+      {
+        "key": "A",
+        "text": "胶体脱稳、双电层压缩 / 电中和"
+      },
+      {
+        "key": "B",
+        "text": "絮体长大"
+      },
+      {
+        "key": "C",
+        "text": "絮体沉淀"
+      },
+      {
+        "key": "D",
+        "text": "吸附离子"
+      }
+    ],
+    "answer": "原文参考答案：A．胶体脱稳、双电层压缩 / 电中和。凝聚阶段侧重胶体脱稳，包括双电层压缩和吸附电中和等。",
+    "grading": "single",
+    "correct": "A",
+    "note": "",
+    "courseSource": "《水污染期中补充题目-1》原文答案；编号方括号为原题标注。"
+  },
+  {
+    "id": "midterm-extra-选择题-33",
+    "source": "midterm-extra",
+    "section": "选择题",
+    "number": 33,
+    "prompt": "絮凝阶段的核心是（）【1.3】",
+    "options": [
+      {
+        "key": "A",
+        "text": "胶体脱稳"
+      },
+      {
+        "key": "B",
+        "text": "脱稳颗粒碰撞、架桥形成大絮体"
+      },
+      {
+        "key": "C",
+        "text": "离子交换"
+      },
+      {
+        "key": "D",
+        "text": "氧化"
+      }
+    ],
+    "answer": "原文参考答案：B．脱稳颗粒碰撞、架桥形成大絮体。絮凝促进脱稳颗粒碰撞、架桥及絮体长大。",
+    "grading": "single",
+    "correct": "B",
+    "note": "",
+    "courseSource": "《水污染期中补充题目-1》原文答案；编号方括号为原题标注。"
+  },
+  {
+    "id": "midterm-extra-选择题-34",
+    "source": "midterm-extra",
+    "section": "选择题",
+    "number": 34,
+    "prompt": "常用混凝剂硫酸铝、聚合氯化铝 PAC，作用机理不包括（）【1.3】",
+    "options": [
+      {
+        "key": "A",
+        "text": "压缩双电层"
+      },
+      {
+        "key": "B",
+        "text": "吸附电中和"
+      },
+      {
+        "key": "C",
+        "text": "吸附架桥"
+      },
+      {
+        "key": "D",
+        "text": "离子交换脱盐"
+      }
+    ],
+    "answer": "原文参考答案：D．离子交换脱盐。压缩双电层、电中和、架桥均可与混凝有关，离子交换脱盐不是此题混凝机理。",
+    "grading": "single",
+    "correct": "D",
+    "note": "",
+    "courseSource": "《水污染期中补充题目-1》原文答案；编号方括号为原题标注。"
+  },
+  {
+    "id": "midterm-extra-选择题-35",
+    "source": "midterm-extra",
+    "section": "选择题",
+    "number": 35,
+    "prompt": "吸附法中，应用最广泛的吸附剂活性炭，主导吸附类型多为（）【1.3】",
+    "options": [
+      {
+        "key": "A",
+        "text": "物理吸附"
+      },
+      {
+        "key": "B",
+        "text": "化学吸附"
+      },
+      {
+        "key": "C",
+        "text": "交换吸附"
+      },
+      {
+        "key": "D",
+        "text": "生物吸附"
+      }
+    ],
+    "answer": "原文参考答案：A．物理吸附。活性炭吸附通常以物理吸附为主，也可能伴随其他作用。",
+    "grading": "single",
+    "correct": "A",
+    "note": "",
+    "courseSource": "《水污染期中补充题目-1》原文答案；编号方括号为原题标注。"
+  },
+  {
+    "id": "midterm-extra-选择题-36",
+    "source": "midterm-extra",
+    "section": "选择题",
+    "number": 36,
+    "prompt": "活性炭吸附适合优先去除（）【1.3】",
+    "options": [
+      {
+        "key": "A",
+        "text": "溶解性有机污染物、色度、嗅味物质"
+      },
+      {
+        "key": "B",
+        "text": "砂粒"
+      },
+      {
+        "key": "C",
+        "text": "大量无机盐离子"
+      },
+      {
+        "key": "D",
+        "text": "粗大漂浮物"
+      }
+    ],
+    "answer": "原文参考答案：A．溶解性有机污染物、色度、嗅味物质。活性炭常用于控制溶解性有机物及色度、嗅味。",
+    "grading": "single",
+    "correct": "A",
+    "note": "",
+    "courseSource": "《水污染期中补充题目-1》原文答案；编号方括号为原题标注。"
+  },
+  {
+    "id": "midterm-extra-选择题-37",
+    "source": "midterm-extra",
+    "section": "选择题",
+    "number": 37,
+    "prompt": "离子交换分离的推动力是（）【1.3】",
+    "options": [
+      {
+        "key": "A",
+        "text": "压力差"
+      },
+      {
+        "key": "B",
+        "text": "离子浓度差与交换基团亲和力差异"
+      },
+      {
+        "key": "C",
+        "text": "电场"
+      },
+      {
+        "key": "D",
+        "text": "重力"
+      }
+    ],
+    "answer": "原文参考答案：B．离子浓度差与交换基团亲和力差异。离子交换涉及离子在溶液与树脂交换基团之间的分配，受浓度和亲和力影响。",
+    "grading": "single",
+    "correct": "B",
+    "note": "",
+    "courseSource": "《水污染期中补充题目-1》原文答案；编号方括号为原题标注。"
+  },
+  {
+    "id": "midterm-extra-选择题-38",
+    "source": "midterm-extra",
+    "section": "选择题",
+    "number": 38,
+    "prompt": "阳离子交换树脂可以交换去除水中（）【1.3】",
+    "options": [
+      {
+        "key": "A",
+        "text": "阳离子污染物"
+      },
+      {
+        "key": "B",
+        "text": "阴离子污染物"
+      },
+      {
+        "key": "C",
+        "text": "胶体"
+      },
+      {
+        "key": "D",
+        "text": "油类"
+      }
+    ],
+    "answer": "原文参考答案：A．阳离子污染物。阳离子交换树脂交换水中的阳离子。",
+    "grading": "single",
+    "correct": "A",
+    "note": "",
+    "courseSource": "《水污染期中补充题目-1》原文答案；编号方括号为原题标注。"
+  },
+  {
+    "id": "midterm-extra-选择题-39",
+    "source": "midterm-extra",
+    "section": "选择题",
+    "number": 39,
+    "prompt": "离子交换树脂失效后，阳离子树脂常用再生剂为（）【1.3】",
+    "options": [
+      {
+        "key": "A",
+        "text": "盐酸 / 硫酸"
+      },
+      {
+        "key": "B",
+        "text": "NaOH"
+      },
+      {
+        "key": "C",
+        "text": "NaCl"
+      },
+      {
+        "key": "D",
+        "text": "石灰乳"
+      }
+    ],
+    "answer": "原文参考答案：A．盐酸 / 硫酸。氢型阳离子交换树脂常使用盐酸或硫酸再生；钠型树脂也可使用氯化钠再生。题干未说明树脂型态。",
+    "grading": "review",
+    "correct": "A",
+    "note": "原文答案保留；题目条件或表述存在歧义，请结合解析复习，不计自动评分。",
+    "courseSource": "《水污染期中补充题目-1》原文答案；编号方括号为原题标注。"
+  },
+  {
+    "id": "midterm-extra-选择题-40",
+    "source": "midterm-extra",
+    "section": "选择题",
+    "number": 40,
+    "prompt": "下列膜分离过程，推动力为电场力的是（）【1.3】",
+    "options": [
+      {
+        "key": "A",
+        "text": "超滤"
+      },
+      {
+        "key": "B",
+        "text": "纳滤"
+      },
+      {
+        "key": "C",
+        "text": "反渗透"
+      },
+      {
+        "key": "D",
+        "text": "电渗析"
+      }
+    ],
+    "answer": "原文参考答案：D．电渗析。电渗析利用电场及离子交换膜的选择透过性实现离子迁移。",
+    "grading": "single",
+    "correct": "D",
+    "note": "",
+    "courseSource": "《水污染期中补充题目-1》原文答案；编号方括号为原题标注。"
+  },
+  {
+    "id": "midterm-extra-选择题-41",
+    "source": "midterm-extra",
+    "section": "选择题",
+    "number": 41,
+    "prompt": "超滤的分离机理以（）为主【1.3】",
+    "options": [
+      {
+        "key": "A",
+        "text": "筛分效应"
+      },
+      {
+        "key": "B",
+        "text": "离子电荷排斥"
+      },
+      {
+        "key": "C",
+        "text": "溶解‑扩散"
+      },
+      {
+        "key": "D",
+        "text": "电迁移"
+      }
+    ],
+    "answer": "原文参考答案：A．筛分效应。超滤以筛分截留为主要机理，也可能有吸附等作用。",
+    "grading": "single",
+    "correct": "A",
+    "note": "",
+    "courseSource": "《水污染期中补充题目-1》原文答案；编号方括号为原题标注。"
+  },
+  {
+    "id": "midterm-extra-选择题-42",
+    "source": "midterm-extra",
+    "section": "选择题",
+    "number": 42,
+    "prompt": "超滤膜截留对象主要是（）【1.3】",
+    "options": [
+      {
+        "key": "A",
+        "text": "大分子有机物、胶体、细菌、悬浮物"
+      },
+      {
+        "key": "B",
+        "text": "单价盐离子"
+      },
+      {
+        "key": "C",
+        "text": "小分子溶解性盐"
+      },
+      {
+        "key": "D",
+        "text": "硬度离子"
+      }
+    ],
+    "answer": "原文参考答案：A．大分子有机物、胶体、细菌、悬浮物。超滤主要截留胶体、悬浮物及大分子等，通常不用于去除溶解单价盐。",
+    "grading": "single",
+    "correct": "A",
+    "note": "",
+    "courseSource": "《水污染期中补充题目-1》原文答案；编号方括号为原题标注。"
+  },
+  {
+    "id": "midterm-extra-选择题-43",
+    "source": "midterm-extra",
+    "section": "选择题",
+    "number": 43,
+    "prompt": "纳滤膜的特点描述正确的是（）【1.3，3.1】",
+    "options": [
+      {
+        "key": "A",
+        "text": "只允许离子通过，截留大分子"
+      },
+      {
+        "key": "B",
+        "text": "对二价离子、硬度离子截留效果好，单价离子部分透过"
+      },
+      {
+        "key": "C",
+        "text": "可以截留所有离子"
+      },
+      {
+        "key": "D",
+        "text": "属于电驱动膜"
+      }
+    ],
+    "answer": "原文参考答案：B．对二价离子、硬度离子截留效果好，单价离子部分透过。纳滤通常对多价离子有较高截留，单价盐截留取决于膜及运行条件。",
+    "grading": "single",
+    "correct": "B",
+    "note": "",
+    "courseSource": "《水污染期中补充题目-1》原文答案；编号方括号为原题标注。"
+  },
+  {
+    "id": "midterm-extra-选择题-44",
+    "source": "midterm-extra",
+    "section": "选择题",
+    "number": 44,
+    "prompt": "反渗透 RO 的分离机理主流为（）【1.3】",
+    "options": [
+      {
+        "key": "A",
+        "text": "筛分"
+      },
+      {
+        "key": "B",
+        "text": "溶解‑扩散模型"
+      },
+      {
+        "key": "C",
+        "text": "电中和"
+      },
+      {
+        "key": "D",
+        "text": "原电池反应"
+      }
+    ],
+    "answer": "原文参考答案：B．溶解‑扩散模型。致密反渗透膜常用溶解—扩散模型描述，实际机制也与膜材料和模型有关。",
+    "grading": "single",
+    "correct": "B",
+    "note": "",
+    "courseSource": "《水污染期中补充题目-1》原文答案；编号方括号为原题标注。"
+  },
+  {
+    "id": "midterm-extra-选择题-45",
+    "source": "midterm-extra",
+    "section": "选择题",
+    "number": 45,
+    "prompt": "反渗透主要去除（）【1.3】",
+    "options": [
+      {
+        "key": "A",
+        "text": "溶解性盐类离子、小分子有机物"
+      },
+      {
+        "key": "B",
+        "text": "粗大悬浮物"
+      },
+      {
+        "key": "C",
+        "text": "浮油"
+      },
+      {
+        "key": "D",
+        "text": "砂粒"
+      }
+    ],
+    "answer": "原文参考答案：A．溶解性盐类离子、小分子有机物。反渗透常用于截留溶解性盐类以及部分小分子。",
+    "grading": "single",
+    "correct": "A",
+    "note": "",
+    "courseSource": "《水污染期中补充题目-1》原文答案；编号方括号为原题标注。"
+  },
+  {
+    "id": "midterm-extra-选择题-46",
+    "source": "midterm-extra",
+    "section": "选择题",
+    "number": 46,
+    "prompt": "四种膜按截留精度由低到高排序正确的是（）【1.3，2.2，3.1】",
+    "options": [
+      {
+        "key": "A",
+        "text": "超滤＜纳滤＜反渗透"
+      },
+      {
+        "key": "B",
+        "text": "反渗透＜纳滤＜超滤"
+      },
+      {
+        "key": "C",
+        "text": "纳滤＜超滤＜反渗透"
+      },
+      {
+        "key": "D",
+        "text": "超滤＜反渗透＜纳滤"
+      }
+    ],
+    "answer": "原文参考答案：A．超滤＜纳滤＜反渗透。所列三种膜按一般截留精度由低到高为超滤、纳滤、反渗透；原题称“四种膜”，但选项未列微滤。",
+    "grading": "single",
+    "correct": "A",
+    "note": "",
+    "courseSource": "《水污染期中补充题目-1》原文答案；编号方括号为原题标注。"
+  },
+  {
+    "id": "midterm-extra-选择题-47",
+    "source": "midterm-extra",
+    "section": "选择题",
+    "number": 47,
+    "prompt": "电渗析膜组件中，交替布置的两种膜是（）【1.3】",
+    "options": [
+      {
+        "key": "A",
+        "text": "超滤膜、纳滤膜"
+      },
+      {
+        "key": "B",
+        "text": "阳离子交换膜、阴离子交换膜"
+      },
+      {
+        "key": "C",
+        "text": "活性炭膜、砂滤膜"
+      },
+      {
+        "key": "D",
+        "text": "反渗透膜、微滤膜"
+      }
+    ],
+    "answer": "原文参考答案：B．阳离子交换膜、阴离子交换膜。电渗析通常交替布置阳、阴离子交换膜。",
+    "grading": "single",
+    "correct": "B",
+    "note": "",
+    "courseSource": "《水污染期中补充题目-1》原文答案；编号方括号为原题标注。"
+  },
+  {
+    "id": "midterm-extra-选择题-48",
+    "source": "midterm-extra",
+    "section": "选择题",
+    "number": 48,
+    "prompt": "电渗析适合用于（）【1.3，3.1】",
+    "options": [
+      {
+        "key": "A",
+        "text": "低浓度盐水脱盐、离子分离浓缩"
+      },
+      {
+        "key": "B",
+        "text": "去除高浓度胶体"
+      },
+      {
+        "key": "C",
+        "text": "浮油分离"
+      },
+      {
+        "key": "D",
+        "text": "砂粒去除"
+      }
+    ],
+    "answer": "原文参考答案：A．低浓度盐水脱盐、离子分离浓缩。电渗析适用于低浓度盐水脱盐及离子的分离浓缩等。",
+    "grading": "single",
+    "correct": "A",
+    "note": "",
+    "courseSource": "《水污染期中补充题目-1》原文答案；编号方括号为原题标注。"
+  },
+  {
+    "id": "midterm-extra-选择题-49",
+    "source": "midterm-extra",
+    "section": "选择题",
+    "number": 49,
+    "prompt": "下列工艺全部属于物理化学处理的一组是（）【1.3】",
+    "options": [
+      {
+        "key": "A",
+        "text": "格栅、沉砂池、沉淀"
+      },
+      {
+        "key": "B",
+        "text": "中和、化学沉淀、氧化"
+      },
+      {
+        "key": "C",
+        "text": "混凝、吸附、离子交换、膜分离"
+      },
+      {
+        "key": "D",
+        "text": "隔油、气浮、离心"
+      }
+    ],
+    "answer": "原文参考答案：C．混凝、吸附、离子交换、膜分离。课程分类中混凝、吸附、离子交换及膜分离属于物理化学处理。",
+    "grading": "single",
+    "correct": "C",
+    "note": "",
+    "courseSource": "《水污染期中补充题目-1》原文答案；编号方括号为原题标注。"
+  },
+  {
+    "id": "midterm-extra-选择题-50",
+    "source": "midterm-extra",
+    "section": "选择题",
+    "number": 50,
+    "prompt": "下列工艺不属于压力驱动膜分离的是（）【1.3】",
+    "options": [
+      {
+        "key": "A",
+        "text": "超滤 UF"
+      },
+      {
+        "key": "B",
+        "text": "纳滤 NF"
+      },
+      {
+        "key": "C",
+        "text": "反渗透 RO"
+      },
+      {
+        "key": "D",
+        "text": "电渗析 ED"
+      }
+    ],
+    "answer": "原文参考答案：D．电渗析 ED。电渗析的驱动力是电场，超滤、纳滤和反渗透以压力差为主要驱动力。",
+    "grading": "single",
+    "correct": "D",
+    "note": "",
+    "courseSource": "《水污染期中补充题目-1》原文答案；编号方括号为原题标注。"
+  },
+  {
+    "id": "midterm-extra-选择题-51",
+    "source": "midterm-extra",
+    "section": "选择题",
+    "number": 51,
+    "prompt": "测定混凝工艺最佳 pH 与最佳投药量，实验室最常用的标准试验方法是（）【4.1】",
+    "options": [
+      {
+        "key": "A",
+        "text": "烧杯搅拌试验（Jar Test）"
+      },
+      {
+        "key": "B",
+        "text": "静水沉降柱试验"
+      },
+      {
+        "key": "C",
+        "text": "活性炭吸附等温试验"
+      },
+      {
+        "key": "D",
+        "text": "膜通量测试试验"
+      }
+    ],
+    "answer": "原文参考答案：A．烧杯搅拌试验（Jar Test）。烧杯搅拌试验常用于比较混凝剂、投加量及 pH。",
+    "grading": "single",
+    "correct": "A",
+    "note": "",
+    "courseSource": "《水污染期中补充题目-1》原文答案；编号方括号为原题标注。"
+  },
+  {
+    "id": "midterm-extra-选择题-52",
+    "source": "midterm-extra",
+    "section": "选择题",
+    "number": 52,
+    "prompt": "为获得活性炭吸附饱和容量，优先选用下面哪一类实验室试验（）【4.1】",
+    "options": [
+      {
+        "key": "A",
+        "text": "吸附等温试验"
+      },
+      {
+        "key": "B",
+        "text": "格栅水头损失试验"
+      },
+      {
+        "key": "C",
+        "text": "沉砂沉降试验"
+      },
+      {
+        "key": "D",
+        "text": "溶气释放试验"
+      }
+    ],
+    "answer": "原文参考答案：A．吸附等温试验。吸附等温试验可用于评价一定条件下的平衡吸附容量，是否达到饱和取决于试验范围和拟合。",
+    "grading": "single",
+    "correct": "A",
+    "note": "",
+    "courseSource": "《水污染期中补充题目-1》原文答案；编号方括号为原题标注。"
+  },
+  {
+    "id": "midterm-extra-选择题-53",
+    "source": "midterm-extra",
+    "section": "选择题",
+    "number": 53,
+    "prompt": "在污水预处理构筑物方案比选时，下面哪一项属于工程经济评价基础指标（）【11.1】",
+    "options": [
+      {
+        "key": "A",
+        "text": "颗粒沉速"
+      },
+      {
+        "key": "B",
+        "text": "单位水量运行能耗"
+      },
+      {
+        "key": "C",
+        "text": "表面水力负荷"
+      },
+      {
+        "key": "D",
+        "text": "截留粒径"
+      }
+    ],
+    "answer": "原文参考答案：B．单位水量运行能耗。单位处理水量的运行能耗是工程经济和运行比较的重要指标。",
+    "grading": "single",
+    "correct": "B",
+    "note": "",
+    "courseSource": "《水污染期中补充题目-1》原文答案；编号方括号为原题标注。"
+  },
+  {
+    "id": "midterm-extra-选择题-54",
+    "source": "midterm-extra",
+    "section": "选择题",
+    "number": 54,
+    "prompt": "污水工艺方案比选时，不属于运维管理成本指标的是（）【11.1】",
+    "options": [
+      {
+        "key": "A",
+        "text": "药剂消耗量"
+      },
+      {
+        "key": "B",
+        "text": "设备检修周期"
+      },
+      {
+        "key": "C",
+        "text": "污染物去除机理"
+      },
+      {
+        "key": "D",
+        "text": "人工运维工时"
+      }
+    ],
+    "answer": "原文参考答案：C．污染物去除机理。污染物去除机理属于技术原理，不是运维成本指标。",
+    "grading": "single",
+    "correct": "C",
+    "note": "",
+    "courseSource": "《水污染期中补充题目-1》原文答案；编号方括号为原题标注。"
+  },
+  {
+    "id": "midterm-extra-选择题-55",
+    "source": "midterm-extra",
+    "section": "选择题",
+    "number": 55,
+    "prompt": "同一处理目标下，对比加压溶气气浮与平流沉淀池，下列综合设计与运维管理描述正确的是（）【11.2，3.1，2.2】",
+    "options": [
+      {
+        "key": "A",
+        "text": "气浮基建投资一定更低，运行能耗更低"
+      },
+      {
+        "key": "B",
+        "text": "沉淀池占地更大、停留时间长，运维简单，能耗更低"
+      },
+      {
+        "key": "C",
+        "text": "二者基建、运行成本永远一致"
+      },
+      {
+        "key": "D",
+        "text": "气浮不需要排渣管理"
+      }
+    ],
+    "answer": "原文参考答案：B．沉淀池占地更大、停留时间长，运维简单，能耗更低。一般情况下沉淀与气浮的占地、停留时间和能耗存在差别，但并非所有项目都有固定优劣，需要结合水质、设计及运行条件。",
+    "grading": "review",
+    "correct": "B",
+    "note": "原文答案保留；题目条件或表述存在歧义，请结合解析复习，不计自动评分。",
+    "courseSource": "《水污染期中补充题目-1》原文答案；编号方括号为原题标注。"
+  },
+  {
+    "id": "midterm-extra-选择题-56",
+    "source": "midterm-extra",
+    "section": "选择题",
+    "number": 56,
+    "prompt": "废水处理站设置调节池，从工程经济与运行管理角度主要价值是（）【11.2】",
+    "options": [
+      {
+        "key": "A",
+        "text": "直接去除重金属"
+      },
+      {
+        "key": "B",
+        "text": "削减冲击负荷，减少药剂浪费、降低故障风险"
+      },
+      {
+        "key": "C",
+        "text": "代替沉淀池"
+      },
+      {
+        "key": "D",
+        "text": "实现脱盐"
+      }
+    ],
+    "answer": "原文参考答案：B．削减冲击负荷，减少药剂浪费、降低故障风险。调节池削减冲击负荷，有助于稳定运行、减少药剂浪费及故障风险。",
+    "grading": "single",
+    "correct": "B",
+    "note": "",
+    "courseSource": "《水污染期中补充题目-1》原文答案；编号方括号为原题标注。"
+  },
+  {
+    "id": "midterm-extra-判断改错题-1",
+    "source": "midterm-extra",
+    "section": "判断改错题",
+    "number": 1,
+    "prompt": "格栅间隙越小，拦截效果越好，但水头损失和堵塞风险越高。（   ）【1.3】",
+    "options": [
+      {
+        "key": "对",
+        "text": "对"
+      },
+      {
+        "key": "错",
+        "text": "错"
+      }
+    ],
+    "answer": "原文参考答案：对。较小栅隙可截留更细杂物，但阻力、堵塞及清渣需求也可能提高。",
+    "grading": "judgment",
+    "correct": "对",
+    "note": "",
+    "courseSource": "《水污染期中补充题目-1》原文答案；编号方括号为原题标注。"
+  },
+  {
+    "id": "midterm-extra-判断改错题-2",
+    "source": "midterm-extra",
+    "section": "判断改错题",
+    "number": 2,
+    "prompt": "沉砂池设计目标是去除相对密度约 2.65、粒径≥0.2 mm 的砂粒。（   ）【1.3】",
+    "options": [
+      {
+        "key": "对",
+        "text": "对"
+      },
+      {
+        "key": "错",
+        "text": "错"
+      }
+    ],
+    "answer": "原文参考答案：对。常规沉砂池常按相对密度约 2.65、粒径不小于 0.2 mm 的砂粒进行设计；应以适用标准及项目要求为准。",
+    "grading": "judgment",
+    "correct": "对",
+    "note": "",
+    "courseSource": "《水污染期中补充题目-1》原文答案；编号方括号为原题标注。"
+  },
+  {
+    "id": "midterm-extra-判断改错题-3",
+    "source": "midterm-extra",
+    "section": "判断改错题",
+    "number": 3,
+    "prompt": "曝气沉砂池的曝气强度越大越好，有利于砂粒和有机物分离。（   ）【1.3】",
+    "options": [
+      {
+        "key": "对",
+        "text": "对"
+      },
+      {
+        "key": "错",
+        "text": "错"
+      }
+    ],
+    "answer": "原文参考答案：错。曝气强度要适中，过大可能影响砂粒沉降或增加能耗。",
+    "grading": "judgment",
+    "correct": "错",
+    "note": "",
+    "courseSource": "《水污染期中补充题目-1》原文答案；编号方括号为原题标注。"
+  },
+  {
+    "id": "midterm-extra-判断改错题-4",
+    "source": "midterm-extra",
+    "section": "判断改错题",
+    "number": 4,
+    "prompt": "斯托克斯公式适用于自由沉淀、层流条件下球形颗粒沉降计算。（   ）【1.3】",
+    "options": [
+      {
+        "key": "对",
+        "text": "对"
+      },
+      {
+        "key": "错",
+        "text": "错"
+      }
+    ],
+    "answer": "原文参考答案：对。斯托克斯公式用于球形颗粒、低雷诺数和层流等适用条件。",
+    "grading": "judgment",
+    "correct": "对",
+    "note": "",
+    "courseSource": "《水污染期中补充题目-1》原文答案；编号方括号为原题标注。"
+  },
+  {
+    "id": "midterm-extra-判断改错题-5",
+    "source": "midterm-extra",
+    "section": "判断改错题",
+    "number": 5,
+    "prompt": "沉淀池表面负荷只和沉淀面积有关，和池深无关（浅池理论）。（    ）【1.3】",
+    "options": [
+      {
+        "key": "对",
+        "text": "对"
+      },
+      {
+        "key": "错",
+        "text": "错"
+      }
+    ],
+    "answer": "原文参考答案：对。题目原答案为对。表面负荷 q=Q/A，除表面积外还取决于流量 Q；在理想沉淀条件下，与池深不直接相关。原句“只和面积有关”不严谨。",
+    "grading": "review",
+    "correct": "对",
+    "note": "原文答案保留；题目条件或表述存在歧义，请结合解析复习，不计自动评分。",
+    "courseSource": "《水污染期中补充题目-1》原文答案；编号方括号为原题标注。"
+  },
+  {
+    "id": "midterm-extra-判断改错题-6",
+    "source": "midterm-extra",
+    "section": "判断改错题",
+    "number": 6,
+    "prompt": "斜管沉淀池的斜管倾角一般宜采用 60° 左右，利于排泥。（    ）【1.3】",
+    "options": [
+      {
+        "key": "对",
+        "text": "对"
+      },
+      {
+        "key": "错",
+        "text": "错"
+      }
+    ],
+    "answer": "原文参考答案：对。斜管或斜板倾角常采用约 60° 以利排泥，具体应依设计选型。",
+    "grading": "judgment",
+    "correct": "对",
+    "note": "",
+    "courseSource": "《水污染期中补充题目-1》原文答案；编号方括号为原题标注。"
+  },
+  {
+    "id": "midterm-extra-判断改错题-7",
+    "source": "midterm-extra",
+    "section": "判断改错题",
+    "number": 7,
+    "prompt": "平流式隔油池可以高效去除乳化油。（     ）【1.3】",
+    "options": [
+      {
+        "key": "对",
+        "text": "对"
+      },
+      {
+        "key": "错",
+        "text": "错"
+      }
+    ],
+    "answer": "原文参考答案：错。隔油池主要去除可浮油，稳定乳化油通常需破乳等处理。",
+    "grading": "judgment",
+    "correct": "错",
+    "note": "",
+    "courseSource": "《水污染期中补充题目-1》原文答案；编号方括号为原题标注。"
+  },
+  {
+    "id": "midterm-extra-判断改错题-8",
+    "source": "midterm-extra",
+    "section": "判断改错题",
+    "number": 8,
+    "prompt": "加压溶气气浮中，溶气压力越高，理论溶气量越大。（     ）【1.3】",
+    "options": [
+      {
+        "key": "对",
+        "text": "对"
+      },
+      {
+        "key": "错",
+        "text": "错"
+      }
+    ],
+    "answer": "原文参考答案：对。温度等条件相同时，溶气压力升高可提高空气在水中的理论溶解量。",
+    "grading": "judgment",
+    "correct": "对",
+    "note": "",
+    "courseSource": "《水污染期中补充题目-1》原文答案；编号方括号为原题标注。"
+  },
+  {
+    "id": "midterm-extra-判断改错题-9",
+    "source": "midterm-extra",
+    "section": "判断改错题",
+    "number": 9,
+    "prompt": "气浮适合处理沉降性能好、密度远大于水的颗粒。（    ）【1.3，3.1】",
+    "options": [
+      {
+        "key": "对",
+        "text": "对"
+      },
+      {
+        "key": "错",
+        "text": "错"
+      }
+    ],
+    "answer": "原文参考答案：错。气浮更适合难以自然沉降、密度接近水的絮体及油类等。",
+    "grading": "judgment",
+    "correct": "错",
+    "note": "",
+    "courseSource": "《水污染期中补充题目-1》原文答案；编号方括号为原题标注。"
+  },
+  {
+    "id": "midterm-extra-判断改错题-10",
+    "source": "midterm-extra",
+    "section": "判断改错题",
+    "number": 10,
+    "prompt": "离心分离因数越大，离心分离效果越强。（     ）【1.3】",
+    "options": [
+      {
+        "key": "对",
+        "text": "对"
+      },
+      {
+        "key": "错",
+        "text": "错"
+      }
+    ],
+    "answer": "原文参考答案：对。其他条件相同时，分离因数增大能增强离心作用，最终效果还与物料及设备条件有关。",
+    "grading": "judgment",
+    "correct": "对",
+    "note": "",
+    "courseSource": "《水污染期中补充题目-1》原文答案；编号方括号为原题标注。"
+  },
+  {
+    "id": "midterm-extra-判断改错题-11",
+    "source": "midterm-extra",
+    "section": "判断改错题",
+    "number": 11,
+    "prompt": "调节池只可以调节水量，不能调节水质。（     ）【1.3】",
+    "options": [
+      {
+        "key": "对",
+        "text": "对"
+      },
+      {
+        "key": "错",
+        "text": "错"
+      }
+    ],
+    "answer": "原文参考答案：错。调节池既可调节流量，也可均化水质。",
+    "grading": "judgment",
+    "correct": "错",
+    "note": "",
+    "courseSource": "《水污染期中补充题目-1》原文答案；编号方括号为原题标注。"
+  },
+  {
+    "id": "midterm-extra-判断改错题-12",
+    "source": "midterm-extra",
+    "section": "判断改错题",
+    "number": 12,
+    "prompt": "过滤过程包括迁移、附着、脱落三个阶段，反冲洗对应脱落阶段。（    ）【1.3】",
+    "options": [
+      {
+        "key": "对",
+        "text": "对"
+      },
+      {
+        "key": "错",
+        "text": "错"
+      }
+    ],
+    "answer": "原文参考答案：对。过滤包括迁移、附着和脱落等过程；反冲洗有助于使已截留颗粒脱落。",
+    "grading": "judgment",
+    "correct": "对",
+    "note": "",
+    "courseSource": "《水污染期中补充题目-1》原文答案；编号方括号为原题标注。"
+  },
+  {
+    "id": "midterm-extra-判断改错题-13",
+    "source": "midterm-extra",
+    "section": "判断改错题",
+    "number": 13,
+    "prompt": "中和法 “以废治废” 就是利用酸性废水和碱性废水互相中和。（    ）【1.3】",
+    "options": [
+      {
+        "key": "对",
+        "text": "对"
+      },
+      {
+        "key": "错",
+        "text": "错"
+      }
+    ],
+    "answer": "原文参考答案：对。酸碱废水互相中和是“以废治废”的典型例子，但该概念不限于这一种方式。",
+    "grading": "review",
+    "correct": "对",
+    "note": "原文答案保留；题目条件或表述存在歧义，请结合解析复习，不计自动评分。",
+    "courseSource": "《水污染期中补充题目-1》原文答案；编号方括号为原题标注。"
+  },
+  {
+    "id": "midterm-extra-判断改错题-14",
+    "source": "midterm-extra",
+    "section": "判断改错题",
+    "number": 14,
+    "prompt": "化学沉淀法一定可以将重金属离子降到无限低浓度。（     ）【1.3】",
+    "options": [
+      {
+        "key": "对",
+        "text": "对"
+      },
+      {
+        "key": "错",
+        "text": "错"
+      }
+    ],
+    "answer": "原文参考答案：错。化学沉淀受溶解平衡、络合和工况等限制，不能保证无限低浓度。",
+    "grading": "judgment",
+    "correct": "错",
+    "note": "",
+    "courseSource": "《水污染期中补充题目-1》原文答案；编号方括号为原题标注。"
+  },
+  {
+    "id": "midterm-extra-判断改错题-15",
+    "source": "midterm-extra",
+    "section": "判断改错题",
+    "number": 15,
+    "prompt": "碱式氯化法处理氰化物，pH 控制非常关键，一般分两段调 pH。（    ）【1.3】",
+    "options": [
+      {
+        "key": "对",
+        "text": "对"
+      },
+      {
+        "key": "错",
+        "text": "错"
+      }
+    ],
+    "answer": "原文参考答案：对。碱性氯化通常按反应阶段控制 pH，具体指标依工艺确定。",
+    "grading": "judgment",
+    "correct": "对",
+    "note": "",
+    "courseSource": "《水污染期中补充题目-1》原文答案；编号方括号为原题标注。"
+  },
+  {
+    "id": "midterm-extra-判断改错题-16",
+    "source": "midterm-extra",
+    "section": "判断改错题",
+    "number": 16,
+    "prompt": "电解法既可以阳极氧化污染物，也可以阴极还原污染物。（    ）【1.3】",
+    "options": [
+      {
+        "key": "对",
+        "text": "对"
+      },
+      {
+        "key": "错",
+        "text": "错"
+      }
+    ],
+    "answer": "原文参考答案：对。电解过程可包含阳极氧化与阴极还原，具体作用取决于污染物和电极条件。",
+    "grading": "judgment",
+    "correct": "对",
+    "note": "",
+    "courseSource": "《水污染期中补充题目-1》原文答案；编号方括号为原题标注。"
+  },
+  {
+    "id": "midterm-extra-判断改错题-17",
+    "source": "midterm-extra",
+    "section": "判断改错题",
+    "number": 17,
+    "prompt": "铁‑碳微电解需要外接电源才能发生氧化还原反应。（     ）【1.3】",
+    "options": [
+      {
+        "key": "对",
+        "text": "对"
+      },
+      {
+        "key": "错",
+        "text": "错"
+      }
+    ],
+    "answer": "原文参考答案：错。铁碳微电解通过铁碳原电池反应进行，通常无需外接电源。",
+    "grading": "judgment",
+    "correct": "错",
+    "note": "",
+    "courseSource": "《水污染期中补充题目-1》原文答案；编号方括号为原题标注。"
+  },
+  {
+    "id": "midterm-extra-判断改错题-18",
+    "source": "midterm-extra",
+    "section": "判断改错题",
+    "number": 18,
+    "prompt": "紫外消毒属于物理消毒，无持续余氯，没有消毒副产物风险。（     ）【1.3】",
+    "options": [
+      {
+        "key": "对",
+        "text": "对"
+      },
+      {
+        "key": "错",
+        "text": "错"
+      }
+    ],
+    "answer": "原文参考答案：对。原文答案为对。紫外消毒不投加氯，通常不直接产生氯化消毒副产物，但特定水质和照射条件下仍可能发生光化学转化；“没有副产物风险”过于绝对。",
+    "grading": "review",
+    "correct": "对",
+    "note": "原文答案保留；题目条件或表述存在歧义，请结合解析复习，不计自动评分。",
+    "courseSource": "《水污染期中补充题目-1》原文答案；编号方括号为原题标注。"
+  },
+  {
+    "id": "midterm-extra-判断改错题-19",
+    "source": "midterm-extra",
+    "section": "判断改错题",
+    "number": 19,
+    "prompt": "混凝就是絮凝，两个名词含义完全相同。（    ）【1.3】",
+    "options": [
+      {
+        "key": "对",
+        "text": "对"
+      },
+      {
+        "key": "错",
+        "text": "错"
+      }
+    ],
+    "answer": "原文参考答案：错。混凝通常包含胶体脱稳和颗粒絮凝长大等过程，絮凝是其中阶段之一。",
+    "grading": "judgment",
+    "correct": "错",
+    "note": "",
+    "courseSource": "《水污染期中补充题目-1》原文答案；编号方括号为原题标注。"
+  },
+  {
+    "id": "midterm-extra-判断改错题-20",
+    "source": "midterm-extra",
+    "section": "判断改错题",
+    "number": 20,
+    "prompt": "混凝剂投加后，快速搅拌用于絮凝阶段，慢速搅拌用于凝聚阶段。（    ）【1.3】",
+    "options": [
+      {
+        "key": "对",
+        "text": "对"
+      },
+      {
+        "key": "错",
+        "text": "错"
+      }
+    ],
+    "answer": "原文参考答案：错。快速搅拌用于药剂混合及脱稳，随后慢速搅拌促进絮凝。",
+    "grading": "judgment",
+    "correct": "错",
+    "note": "",
+    "courseSource": "《水污染期中补充题目-1》原文答案；编号方括号为原题标注。"
+  },
+  {
+    "id": "midterm-extra-判断改错题-21",
+    "source": "midterm-extra",
+    "section": "判断改错题",
+    "number": 21,
+    "prompt": "物理吸附没有选择性，吸附热小，可逆性较好。（     ）【1.3】",
+    "options": [
+      {
+        "key": "对",
+        "text": "对"
+      },
+      {
+        "key": "错",
+        "text": "错"
+      }
+    ],
+    "answer": "原文参考答案：对。原文答案为对。物理吸附相对于化学吸附通常选择性较弱，但吸附程度仍受孔径、分子性质等影响，“没有选择性”是概括而非绝对规律。",
+    "grading": "review",
+    "correct": "对",
+    "note": "原文答案保留；题目条件或表述存在歧义，请结合解析复习，不计自动评分。",
+    "courseSource": "《水污染期中补充题目-1》原文答案；编号方括号为原题标注。"
+  },
+  {
+    "id": "midterm-extra-判断改错题-22",
+    "source": "midterm-extra",
+    "section": "判断改错题",
+    "number": 22,
+    "prompt": "离子交换过程是不可逆化学反应，树脂不能再生。（     ）【1.3】",
+    "options": [
+      {
+        "key": "对",
+        "text": "对"
+      },
+      {
+        "key": "错",
+        "text": "错"
+      }
+    ],
+    "answer": "原文参考答案：错。离子交换一般可逆，交换树脂失效后可通过适宜再生剂恢复交换能力。",
+    "grading": "judgment",
+    "correct": "错",
+    "note": "",
+    "courseSource": "《水污染期中补充题目-1》原文答案；编号方括号为原题标注。"
+  },
+  {
+    "id": "midterm-extra-判断改错题-23",
+    "source": "midterm-extra",
+    "section": "判断改错题",
+    "number": 23,
+    "prompt": "阴离子交换树脂可以交换去除水中 SO₄²⁻、Cl⁻等阴离子。（     ）【1.3】",
+    "options": [
+      {
+        "key": "对",
+        "text": "对"
+      },
+      {
+        "key": "错",
+        "text": "错"
+      }
+    ],
+    "answer": "原文参考答案：对。阴离子交换树脂可交换去除 Cl⁻、SO₄²⁻ 等阴离子。",
+    "grading": "judgment",
+    "correct": "对",
+    "note": "",
+    "courseSource": "《水污染期中补充题目-1》原文答案；编号方括号为原题标注。"
+  },
+  {
+    "id": "midterm-extra-判断改错题-24",
+    "source": "midterm-extra",
+    "section": "判断改错题",
+    "number": 24,
+    "prompt": "超滤可以有效去除水中溶解态盐离子。（      ）【1.3】",
+    "options": [
+      {
+        "key": "对",
+        "text": "对"
+      },
+      {
+        "key": "错",
+        "text": "错"
+      }
+    ],
+    "answer": "原文参考答案：错。超滤不以去除溶解性盐离子为主要目标。",
+    "grading": "judgment",
+    "correct": "错",
+    "note": "",
+    "courseSource": "《水污染期中补充题目-1》原文答案；编号方括号为原题标注。"
+  },
+  {
+    "id": "midterm-extra-判断改错题-25",
+    "source": "midterm-extra",
+    "section": "判断改错题",
+    "number": 25,
+    "prompt": "纳滤膜又称为 “软化膜”，常用于去除硬度、多价阴离子。（     ）【1.3，3.1】",
+    "options": [
+      {
+        "key": "对",
+        "text": "对"
+      },
+      {
+        "key": "错",
+        "text": "错"
+      }
+    ],
+    "answer": "原文参考答案：对。纳滤常用于硬度及部分多价离子的去除，性能依膜及工况变化。",
+    "grading": "judgment",
+    "correct": "对",
+    "note": "",
+    "courseSource": "《水污染期中补充题目-1》原文答案；编号方括号为原题标注。"
+  },
+  {
+    "id": "midterm-extra-判断改错题-26",
+    "source": "midterm-extra",
+    "section": "判断改错题",
+    "number": 26,
+    "prompt": "反渗透操作需要施加高于渗透压的外界压力。（     ）【1.3】",
+    "options": [
+      {
+        "key": "对",
+        "text": "对"
+      },
+      {
+        "key": "错",
+        "text": "错"
+      }
+    ],
+    "answer": "原文参考答案：对。常规反渗透需施加超过渗透压差的外部压力。",
+    "grading": "judgment",
+    "correct": "对",
+    "note": "",
+    "courseSource": "《水污染期中补充题目-1》原文答案；编号方括号为原题标注。"
+  },
+  {
+    "id": "midterm-extra-判断改错题-27",
+    "source": "midterm-extra",
+    "section": "判断改错题",
+    "number": 27,
+    "prompt": "电渗析依靠离子交换膜在电场作用下选择性迁移离子实现脱盐。（     ）【1.3】",
+    "options": [
+      {
+        "key": "对",
+        "text": "对"
+      },
+      {
+        "key": "错",
+        "text": "错"
+      }
+    ],
+    "answer": "原文参考答案：对。电渗析在电场作用下，结合离子交换膜的选择透过性实现离子迁移和脱盐。",
+    "grading": "judgment",
+    "correct": "对",
+    "note": "",
+    "courseSource": "《水污染期中补充题目-1》原文答案；编号方括号为原题标注。"
+  },
+  {
+    "id": "midterm-extra-判断改错题-28",
+    "source": "midterm-extra",
+    "section": "判断改错题",
+    "number": 28,
+    "prompt": "物理处理法处理前后污染物化学组成一般不发生改变。（      ）【1.3】",
+    "options": [
+      {
+        "key": "对",
+        "text": "对"
+      },
+      {
+        "key": "错",
+        "text": "错"
+      }
+    ],
+    "answer": "原文参考答案：对。物理法主要依靠物理分离，一般不改变污染物的化学组成。",
+    "grading": "judgment",
+    "correct": "对",
+    "note": "",
+    "courseSource": "《水污染期中补充题目-1》原文答案；编号方括号为原题标注。"
+  },
+  {
+    "id": "midterm-extra-判断改错题-29",
+    "source": "midterm-extra",
+    "section": "判断改错题",
+    "number": 29,
+    "prompt": "化学处理法一定改变污染物化学形态。（     ）【1.3】",
+    "options": [
+      {
+        "key": "对",
+        "text": "对"
+      },
+      {
+        "key": "错",
+        "text": "错"
+      }
+    ],
+    "answer": "原文参考答案：对。原文答案为对。化学处理通常涉及化学反应或形态变化，但“所有污染物一定发生变化”的表述过于绝对；以具体工艺对象为准。",
+    "grading": "review",
+    "correct": "对",
+    "note": "原文答案保留；题目条件或表述存在歧义，请结合解析复习，不计自动评分。",
+    "courseSource": "《水污染期中补充题目-1》原文答案；编号方括号为原题标注。"
+  },
+  {
+    "id": "midterm-extra-判断改错题-30",
+    "source": "midterm-extra",
+    "section": "判断改错题",
+    "number": 30,
+    "prompt": "混凝、吸附、离子交换、膜分离都归属于物理化学处理技术。（    ）【1.3】",
+    "options": [
+      {
+        "key": "对",
+        "text": "对"
+      },
+      {
+        "key": "错",
+        "text": "错"
+      }
+    ],
+    "answer": "原文参考答案：对。课程常将混凝、吸附、离子交换及膜分离归入物理化学处理。",
+    "grading": "judgment",
+    "correct": "对",
+    "note": "",
+    "courseSource": "《水污染期中补充题目-1》原文答案；编号方括号为原题标注。"
+  },
+  {
+    "id": "midterm-extra-判断改错题-31",
+    "source": "midterm-extra",
+    "section": "判断改错题",
+    "number": 31,
+    "prompt": "Jar 试验（烧杯搅拌试验）可用来优选混凝剂种类、最佳投加量与 pH 条件。（   ）【4.1】",
+    "options": [
+      {
+        "key": "对",
+        "text": "对"
+      },
+      {
+        "key": "错",
+        "text": "错"
+      }
+    ],
+    "answer": "原文参考答案：对。烧杯试验可比较混凝剂、投加量和 pH 等条件。",
+    "grading": "judgment",
+    "correct": "对",
+    "note": "",
+    "courseSource": "《水污染期中补充题目-1》原文答案；编号方括号为原题标注。"
+  },
+  {
+    "id": "midterm-extra-判断改错题-32",
+    "source": "midterm-extra",
+    "section": "判断改错题",
+    "number": 32,
+    "prompt": "活性炭动态吸附柱试验可以获得穿透曲线，适合评价连续运行工况下吸附工艺性能。（   ）【4.1】",
+    "options": [
+      {
+        "key": "对",
+        "text": "对"
+      },
+      {
+        "key": "错",
+        "text": "错"
+      }
+    ],
+    "answer": "原文参考答案：对。动态吸附柱试验可获得穿透曲线并用于研究连续运行性能。",
+    "grading": "judgment",
+    "correct": "对",
+    "note": "",
+    "courseSource": "《水污染期中补充题目-1》原文答案；编号方括号为原题标注。"
+  },
+  {
+    "id": "midterm-extra-判断改错题-33",
+    "source": "midterm-extra",
+    "section": "判断改错题",
+    "number": 33,
+    "prompt": "工艺方案经济比选时，设备一次性投资和常年运行费用均需要纳入对比。（    ）【11.1】",
+    "options": [
+      {
+        "key": "对",
+        "text": "对"
+      },
+      {
+        "key": "错",
+        "text": "错"
+      }
+    ],
+    "answer": "原文参考答案：对。工程方案比较应考虑初期投资及长期运行费用。",
+    "grading": "judgment",
+    "correct": "对",
+    "note": "",
+    "courseSource": "《水污染期中补充题目-1》原文答案；编号方括号为原题标注。"
+  },
+  {
+    "id": "midterm-extra-判断改错题-34",
+    "source": "midterm-extra",
+    "section": "判断改错题",
+    "number": 34,
+    "prompt": "格栅选型对比时，仅需考虑截留效果，不需要考虑栅渣处置成本。（     ）【11.1】",
+    "options": [
+      {
+        "key": "对",
+        "text": "对"
+      },
+      {
+        "key": "错",
+        "text": "错"
+      }
+    ],
+    "answer": "原文参考答案：错。格栅方案比较还需考虑栅渣处理、能耗及维护等。",
+    "grading": "judgment",
+    "correct": "错",
+    "note": "",
+    "courseSource": "《水污染期中补充题目-1》原文答案；编号方括号为原题标注。"
+  },
+  {
+    "id": "midterm-extra-判断改错题-35",
+    "source": "midterm-extra",
+    "section": "判断改错题",
+    "number": 35,
+    "prompt": "气浮工艺虽然处理效果好，但能耗一般高于沉淀池，在方案综合比选时需要权衡。（   ）【11.2，3.1，2.2】",
+    "options": [
+      {
+        "key": "对",
+        "text": "对"
+      },
+      {
+        "key": "错",
+        "text": "错"
+      }
+    ],
+    "answer": "原文参考答案：对。气浮常需溶气和加压设备，综合能耗与设计条件有关，方案比较应结合实际。",
+    "grading": "judgment",
+    "correct": "对",
+    "note": "",
+    "courseSource": "《水污染期中补充题目-1》原文答案；编号方括号为原题标注。"
+  },
+  {
+    "id": "midterm-extra-判断改错题-36",
+    "source": "midterm-extra",
+    "section": "判断改错题",
+    "number": 36,
+    "prompt": "调节池增加曝气搅拌，会提高运行能耗，但可以避免池内污泥沉积，属于兼顾运行风险与经济性的设计选择。（    ）【11.2】",
+    "options": [
+      {
+        "key": "对",
+        "text": "对"
+      },
+      {
+        "key": "错",
+        "text": "错"
+      }
+    ],
+    "answer": "原文参考答案：对。曝气搅拌会增加能耗，并有助于减轻沉积；实际能否完全避免淤积还依池型和运行条件。",
+    "grading": "review",
+    "correct": "对",
+    "note": "原文答案保留；题目条件或表述存在歧义，请结合解析复习，不计自动评分。",
+    "courseSource": "《水污染期中补充题目-1》原文答案；编号方括号为原题标注。"
   }
 ];

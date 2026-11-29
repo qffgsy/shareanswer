@@ -2,7 +2,7 @@
   'use strict';
   const items = Array.isArray(window.WATER_QUIZ_DATA) ? window.WATER_QUIZ_DATA : [];
   const STORAGE = 'shareanswer-water-quiz-v1';
-  const sourceNames = { chemical: '化学法', physical: '物理化学法', 'physical-treatment': '物理法' };
+  const sourceNames = { chemical: '化学法', physical: '物理化学法', 'physical-treatment': '物理法', 'midterm-extra': '期中补充题' };
   const $ = id => document.getElementById(id);
   const root = $('questions');
   let storageWorks = true;

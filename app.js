@@ -61,6 +61,7 @@
         {source: 'chemical', title: '化学法习题', href: 'water/?source=chemical'},
         {source: 'physical', title: '物理化学法习题', href: 'water/?source=physical'},
         {source: 'physical-treatment', title: '物理法习题', href: 'water/?source=physical-treatment'},
+        {source: 'midterm-extra', title: '水污染期中补充题', href: 'water/?source=midterm-extra'},
         {source: 'electrical', title: '电工与电子技术', href: 'electrical/'},
         {source: 'environmental-law', title: '环境法律法规复习', href: 'environmental-law/'},
         {source: 'intelligent-civilization', title: '智能文明题库', href: 'intelligent-civilization/'},

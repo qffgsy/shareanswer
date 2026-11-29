@@ -48,7 +48,7 @@
     var types = { '选择题': 'choice', '填空题': 'fill', '判断改错题': 'judge',
       '名词解释': 'term', '简答题': 'short', '论述题': 'essay', '计算题': 'calculation' };
     return (Array.isArray(data) ? data : []).map(function (question) {
-      var subject = { chemical: '化学法习题', physical: '物理化学法习题', 'physical-treatment': '物理法习题' }[question.source] || '水处理习题';
+      var subject = { chemical: '化学法习题', physical: '物理化学法习题', 'physical-treatment': '物理法习题', 'midterm-extra': '水污染期中补充题' }[question.source] || '水处理习题';
       return {
         id: question.id, type: types[question.section], source: question.source,
         number: '第 ' + question.number + ' 题', title: clean(question.prompt), subject: subject,
