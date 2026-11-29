@@ -140,10 +140,10 @@ window.WATER_QUIZ_DATA = [
         "text": "二氧化氯"
       }
     ],
-    "answer": "C．紫外线，可作为本题的教学参考答案。紫外线通过辐射破坏微生物的遗传物质，不需要像氯消毒那样投加氯；臭氧在含溴水中可能产生溴酸盐。原题 B 也包含紫外线，选项并不互斥；而“不生成三致物质”过于绝对，不同水质和工艺下仍需评价副产物。本题不作唯一答案的自动判分。",
-    "grading": "review",
-    "correct": null,
-    "note": "原题存在表述或选项歧义，本题不计入自动评分，请查看解析。",
+    "answer": "D．二氧化氯。按本题给定答案选择 D；二氧化氯可用于消毒，并有助于减少氯化消毒中某些有机副产物。题目所称“不生成三致物质”表述过于绝对，二氧化氯消毒仍须关注亚氯酸盐、氯酸盐等副产物，并结合原水水质评价。",
+    "grading": "single",
+    "correct": "D",
+    "note": "按给定参考答案计分。",
     "courseSource": "第13章《工业废水的化学处理》第43、46页；第8章《城市污水深度处理与资源化》第28页。"
   },
   {
@@ -260,11 +260,11 @@ window.WATER_QUIZ_DATA = [
         "text": "NH3"
       }
     ],
-    "answer": "B．NHCl₂（二氯胺），按比较杀菌能力的常见教学口径作答。二氯胺通常比一氯胺杀菌作用强，但气味更明显；实际饮用水系统常以较稳定的一氯胺维持管网余氯，不能把杀菌能力较强等同于工程上优先选用。原题选项 C 的“NHCl₃”有误，三氯胺应写为 NCl₃。课件介绍了氯胺消毒的作用及使用特点，但未直接给出本题几种形态的强弱排序。参考：公共卫生科学数据中心《氯化消毒》（https://www.phsciencedata.cn/Share/wiki/wikiView?id=67e5c2ed-da8d-407c-91bb-c9ed69d64cb0）。",
+    "answer": "A．NH₂Cl（一氯胺）。按给定参考答案选择 A；一氯胺较稳定，常用于维持管网余氯，但稳定性好不等于杀菌速率更强。二氯胺通常杀菌作用较强；题目“效果好”未明确比较指标，因此应区分杀菌速度与管网持续消毒效果。原题选项 C 化学式有误，三氯胺应为 NCl₃。参考：公共卫生科学数据中心《氯化消毒》（https://www.phsciencedata.cn/Share/wiki/wikiView?id=67e5c2ed-da8d-407c-91bb-c9ed69d64cb0）。",
     "grading": "single",
-    "correct": "B",
-    "note": "",
-    "courseSource": "第13章《工业废水的化学处理》第39–40页：氯胺消毒及管网余氯；形态强弱比较另见解析中的补充来源。"
+    "correct": "A",
+    "note": "按给定参考答案计分。",
+    "courseSource": "第13章《工业废水的化学处理》第39–40页：氯胺消毒及管网余氯。"
   },
   {
     "id": "chemical-填空题-1",
@@ -499,10 +499,10 @@ window.WATER_QUIZ_DATA = [
         "text": "温度"
       }
     ],
-    "answer": "B、C、D 都可能影响离子交换体系的选择性或交换平衡：树脂交换基团、溶液中离子浓度与温度均可能产生影响。课件还列出离子价数、原子序数和溶液 pH 等因素。题干写“主要因素有”，却未说明单选或多选，且课件没有直接给出此题的标准选项，因此不按唯一答案自动判分。流速主要影响交换速率及床层利用。",
-    "grading": "review",
-    "correct": null,
-    "note": "原题存在表述或选项歧义，本题不计入自动评分，请查看解析。",
+    "answer": "B．树脂交换基团的性能。题目问影响选择性的主要因素，按给定答案选择 B；交换基团的种类和性质直接影响树脂对不同离子的亲和力。离子浓度、温度等也可能影响交换平衡，流速主要影响交换速率与床层利用。",
+    "grading": "single",
+    "correct": "B",
+    "note": "按给定参考答案计分。",
     "courseSource": "第14章《工业污水的物化处理》第63–65页：离子交换、选择性与影响因素。"
   },
   {
@@ -529,10 +529,10 @@ window.WATER_QUIZ_DATA = [
         "text": "微孔"
       }
     ],
-    "answer": "C．过渡孔（中孔或介孔）是常见教学参考答案。课件按孔径将中孔列为 2–50 nm、大孔列为大于 50 nm。原题只说吸附质粒径“大于 2 nm”，没有给出上限，不能排除更大的孔；能否吸附还取决于分子实际尺寸和孔道结构。此题保留为参考题。",
-    "grading": "review",
-    "correct": null,
-    "note": "原题存在表述或选项歧义，本题不计入自动评分，请查看解析。",
+    "answer": "C．过渡孔（中孔或介孔）。按给定答案选择 C；过渡孔的孔径范围通常为 2～50 nm，可供较大的吸附质进入。题目只给出“大于 2 nm”，实际还需根据吸附质尺寸与孔径判断是否能够进入孔道。",
+    "grading": "single",
+    "correct": "C",
+    "note": "按给定参考答案计分。",
     "courseSource": "第14章《工业污水的物化处理》第46页。"
   },
   {
@@ -559,10 +559,10 @@ window.WATER_QUIZ_DATA = [
         "text": "沉淀网捕"
       }
     ],
-    "answer": "不能仅据题干确定唯一答案。课件除压缩双电层、吸附电中和、吸附架桥、沉淀物网捕外，还介绍了金属离子与可溶性天然有机物的络合（螯合）/沉淀作用。硫酸铝在某种水样中效果优于聚合氯化铝，不能单独证明哪一机理占主导；应结合 pH、投药量、铝形态及试验结果判断。原题选项没有单列络合/沉淀机理。",
-    "grading": "review",
-    "correct": null,
-    "note": "原题存在表述或选项歧义，本题不计入自动评分，请查看解析。",
+    "answer": "A．压缩双电层。按给定答案选择 A；水中电解质离子可削弱胶体颗粒间的静电排斥，促进颗粒靠近与凝聚。实际混凝往往是多种作用共同发生，仅凭题干的两种药剂处理效果不能独立证明唯一主导机理。",
+    "grading": "single",
+    "correct": "A",
+    "note": "按给定参考答案计分。",
     "courseSource": "第14章《工业污水的物化处理》第12–18页，尤其第18页。"
   },
   {
@@ -589,10 +589,10 @@ window.WATER_QUIZ_DATA = [
         "text": "3~4μm"
       }
     ],
-    "answer": "题干缺少足够条件，不能唯一确定。课件第14章提到水处理中微滤膜的过滤精度通常为 0.1–1 μm，但微滤膜与本题泛指的精密过滤设备不能直接视为同一固定规格；具体截留效果取决于设备、膜或滤芯的标称精度、孔径分布及运行条件。因此不能仅凭课件的微滤范围断定某一个选项。",
-    "grading": "review",
-    "correct": null,
-    "note": "原题存在表述或选项歧义，本题不计入自动评分，请查看解析。",
+    "answer": "A．0.3～1 μm。按给定答案选择 A；混凝沉淀与精密过滤结合可降低进水中的悬浮颗粒和胶体，减轻反渗透膜污染。实际可去除粒径还取决于过滤设备、滤芯规格与运行条件。",
+    "grading": "single",
+    "correct": "A",
+    "note": "按给定参考答案计分。",
     "courseSource": "第14章《工业污水的物化处理》第78页：微滤膜过滤精度及孔径分布。"
   },
   {
@@ -737,10 +737,10 @@ window.WATER_QUIZ_DATA = [
         "text": "去除悬浮物"
       }
     ],
-    "answer": "A、B、C、D 均涉及反渗透预处理或进水条件控制，但 B、C 原题重复。可根据原水、膜及系统要求，控制 pH 与水温，并去除悬浮物和有机物。课件介绍了高压膜通常需要较低的进水悬浮物、可由超滤或微滤预处理；它没有将本题限定为唯一一种方法。",
-    "grading": "review",
-    "correct": null,
-    "note": "原题存在表述或选项歧义，本题不计入自动评分，请查看解析。",
+    "answer": "D．去除悬浮物。按给定答案选择 D；去除悬浮物有助于减轻反渗透膜堵塞和污染。实际预处理还可能包括去除有机物及控制进水 pH、温度等；原题 B、C 两项重复。",
+    "grading": "single",
+    "correct": "D",
+    "note": "按给定参考答案计分。",
     "courseSource": "第14章《工业污水的物化处理》第3、75、78–81页。"
   },
   {
@@ -797,10 +797,10 @@ window.WATER_QUIZ_DATA = [
         "text": "部分回流溶气法"
       }
     ],
-    "answer": "按课件名称优先对应 D：部分回流溶气法，即部分回流加压溶气气浮。课件指出该方法应用最为广泛：将部分澄清出水加压溶气，释放后与原水混合。\n\n但 C“回流加压溶气法”与 D 在实际用语上高度重叠，题目没有把两者区别清楚，因此不宜将二者作为严格互斥的单选项，本题仍不计入自动评分。",
-    "grading": "review",
-    "correct": null,
-    "note": "原题存在表述或选项歧义，本题不计入自动评分，请查看解析。",
+    "answer": "B．部分溶气。按给定答案选择 B。应注意课程课件第 12 章第 25 页将“部分回流加压溶气气浮”列为应用最广的形式，与本题 D 的表述相近；题目中 B、C、D 的术语划分不够清晰，此处按给定答案 B 计分，复习时请结合课堂口径辨别。",
+    "grading": "single",
+    "correct": "B",
+    "note": "按给定参考答案计分。",
     "courseSource": "第12章《工业废水的物理处理》第25页。"
   },
   {
@@ -856,10 +856,10 @@ window.WATER_QUIZ_DATA = [
         "text": "微孔"
       }
     ],
-    "answer": "D，微孔。微孔比表面积大，适合吸附小分子等粒径较小的吸附质；前提是吸附质能够进入孔道。",
+    "answer": "B．小孔。按给定答案选择 B；小孔能为可进入孔道的小粒径吸附质提供吸附表面。注意不同教材可能将“小孔”与“微孔”近义使用，本题 B、D 的名称存在交叉，需按本题给定口径区分。",
     "grading": "single",
-    "correct": "D",
-    "note": "",
+    "correct": "B",
+    "note": "按给定参考答案计分。",
     "courseSource": "第14章《工业污水的物化处理》第46、53、58页：孔径分类、比表面积和孔内扩散。"
   },
   {
@@ -886,10 +886,10 @@ window.WATER_QUIZ_DATA = [
         "text": "吸附,混凝沉淀"
       }
     ],
-    "answer": "A 或 B 都可构成合理工艺组合，无法严格唯一选择。气浮对低密度藻类有利，混凝可促进藻类聚集，过滤也可作为后续去除步骤。单选应结合课程原文或具体原水与工艺条件。",
-    "grading": "review",
-    "correct": null,
-    "note": "原题存在表述或选项歧义，本题不计入自动评分，请查看解析。",
+    "answer": "B．气浮、过滤。按给定答案选择 B；气浮有利于去除密度较低、难以沉降的藻类，过滤可进一步截留残留藻类和颗粒。实际处理也可能采用混凝沉淀等组合，须结合原水和工艺条件。",
+    "grading": "single",
+    "correct": "B",
+    "note": "按给定参考答案计分。",
     "courseSource": "第12章《工业废水的物理处理》第18、23、29页：气浮、混凝预处理和气浮过滤组合。"
   },
   {
@@ -942,11 +942,11 @@ window.WATER_QUIZ_DATA = [
     "number": 2,
     "prompt": "废水的物理化学处理主要应用了物理化学中______________的基本原理。",
     "options": [],
-    "answer": "界面现象（表面现象）。吸附、离子交换、膜分离等涉及界面过程，也应用传质与相平衡等原理；课程若有固定表述以教材为准。",
+    "answer": "相转移。物理化学处理利用污染物在不同相之间转移或分配的原理，如通过吸附、萃取和离子交换等过程使污染物在不同相之间转移或分配。",
     "grading": "self",
     "correct": null,
     "note": "",
-    "courseSource": "第12章《工业废水的物理处理》第18–20页；第14章《工业污水的物化处理》第42页：界面过程与吸附。"
+    "courseSource": "按给定参考答案：相转移。相关工艺可结合第12章《工业废水的物理处理》及第14章《工业污水的物化处理》复习。"
   },
   {
     "id": "physical-填空题-3",
@@ -1281,5 +1281,1073 @@ window.WATER_QUIZ_DATA = [
     "correct": null,
     "note": "",
     "courseSource": "第14章《工业污水的物化处理》第6–7、10–18、30、36页。"
+  },
+  {
+    "id": "physical-treatment-选择题-1",
+    "source": "physical-treatment",
+    "section": "选择题",
+    "number": 1,
+    "prompt": "沉淀法一般适用去除的颗粒粒径是(     )。",
+    "options": [
+      {
+        "key": "A",
+        "text": "0.02 ~ 0.1μm"
+      },
+      {
+        "key": "B",
+        "text": "0.1 ~ 20μm"
+      },
+      {
+        "key": "C",
+        "text": "20 ~ 100μm"
+      },
+      {
+        "key": "D",
+        "text": "100 ~ 200μm"
+      }
+    ],
+    "answer": "C。20～100 μm（题库常用范围）。",
+    "grading": "review",
+    "correct": "C",
+    "note": "此数值按参考答案的题库常用范围记录；重力沉淀去除并无对所有工况通用的唯一粒径上限。",
+    "courseSource": "用户提供《物理法习题参考答案_修订版》；结合《水污染控制工程》第一、二章课件。"
+  },
+  {
+    "id": "physical-treatment-选择题-2",
+    "source": "physical-treatment",
+    "section": "选择题",
+    "number": 2,
+    "prompt": "可发生压缩沉淀的场合有:(     )",
+    "options": [
+      {
+        "key": "A",
+        "text": "初沉池前期"
+      },
+      {
+        "key": "B",
+        "text": "二沉池前期"
+      },
+      {
+        "key": "C",
+        "text": "二沉池后期"
+      },
+      {
+        "key": "D",
+        "text": "污泥浓缩池"
+      }
+    ],
+    "answer": "D。污泥浓缩池发生压缩沉淀。",
+    "grading": "review",
+    "correct": "D",
+    "note": "参考答案按单选题的典型场合选答；实际二沉池及污泥浓缩池的不同阶段也可能发生相应沉淀。",
+    "courseSource": "用户提供《物理法习题参考答案_修订版》；结合《水污染控制工程》第一、二章课件。"
+  },
+  {
+    "id": "physical-treatment-选择题-3",
+    "source": "physical-treatment",
+    "section": "选择题",
+    "number": 3,
+    "prompt": "水处理技术中沉淀技术属于(    )。",
+    "options": [
+      {
+        "key": "A",
+        "text": "物理法"
+      },
+      {
+        "key": "B",
+        "text": "化学法"
+      },
+      {
+        "key": "C",
+        "text": "物理化学法"
+      },
+      {
+        "key": "D",
+        "text": "生物法"
+      }
+    ],
+    "answer": "A。物理法。",
+    "grading": "single",
+    "correct": "A",
+    "note": "",
+    "courseSource": "用户提供《物理法习题参考答案_修订版》；结合《水污染控制工程》第一、二章课件。"
+  },
+  {
+    "id": "physical-treatment-选择题-4",
+    "source": "physical-treatment",
+    "section": "选择题",
+    "number": 4,
+    "prompt": "我国水资源人均占有量是世界人均占有量的(    )。",
+    "options": [
+      {
+        "key": "A",
+        "text": "1/2"
+      },
+      {
+        "key": "B",
+        "text": "1/3"
+      },
+      {
+        "key": "C",
+        "text": "1/4"
+      },
+      {
+        "key": "D",
+        "text": "1/5"
+      }
+    ],
+    "answer": "C。1/4（传统教材口径）。",
+    "grading": "single",
+    "correct": "C",
+    "note": "本题沿用传统教材中的 1/4 口径；水资源统计值随统计时间与方法变化。",
+    "courseSource": "用户提供《物理法习题参考答案_修订版》；结合《水污染控制工程》第一、二章课件。"
+  },
+  {
+    "id": "physical-treatment-选择题-5",
+    "source": "physical-treatment",
+    "section": "选择题",
+    "number": 5,
+    "prompt": "(    )沉淀池是在“浅池理论” 基础上发展起来的一种新的池形,处理能力比一般沉淀池可大幅提高。",
+    "options": [
+      {
+        "key": "A",
+        "text": "平流式"
+      },
+      {
+        "key": "B",
+        "text": "竖流式"
+      },
+      {
+        "key": "C",
+        "text": "辐流式"
+      },
+      {
+        "key": "D",
+        "text": "斜板式"
+      }
+    ],
+    "answer": "D。斜板式沉淀池。",
+    "grading": "single",
+    "correct": "D",
+    "note": "",
+    "courseSource": "用户提供《物理法习题参考答案_修订版》；结合《水污染控制工程》第一、二章课件。"
+  },
+  {
+    "id": "physical-treatment-选择题-6",
+    "source": "physical-treatment",
+    "section": "选择题",
+    "number": 6,
+    "prompt": "自由沉淀时,一种情况的颗粒平均直径为0.05mm,另一种情况的颗粒平均直径为0.1mm,则后者的沉速是前者的(     )。",
+    "options": [
+      {
+        "key": "A",
+        "text": "2倍"
+      },
+      {
+        "key": "B",
+        "text": "1/2"
+      },
+      {
+        "key": "C",
+        "text": "4倍"
+      },
+      {
+        "key": "D",
+        "text": "1/4"
+      }
+    ],
+    "answer": "C。4倍（斯托克斯沉降条件）。 在斯托克斯沉降条件下，u ∝ d²，因此 u₂/u₁ = (0.1/0.05)² = 4。",
+    "grading": "single",
+    "correct": "C",
+    "note": "",
+    "courseSource": "用户提供《物理法习题参考答案_修订版》；结合《水污染控制工程》第一、二章课件。"
+  },
+  {
+    "id": "physical-treatment-选择题-7",
+    "source": "physical-treatment",
+    "section": "选择题",
+    "number": 7,
+    "prompt": "下列沉砂池中,(    )的沉砂中的有机物含量最高。",
+    "options": [
+      {
+        "key": "A",
+        "text": "平流沉砂池"
+      },
+      {
+        "key": "B",
+        "text": "曝气沉砂池"
+      },
+      {
+        "key": "C",
+        "text": "多尔沉砂池"
+      },
+      {
+        "key": "D",
+        "text": "钟式沉砂池"
+      }
+    ],
+    "answer": "A。平流沉砂池。",
+    "grading": "single",
+    "correct": "A",
+    "note": "",
+    "courseSource": "用户提供《物理法习题参考答案_修订版》；结合《水污染控制工程》第一、二章课件。"
+  },
+  {
+    "id": "physical-treatment-选择题-8",
+    "source": "physical-treatment",
+    "section": "选择题",
+    "number": 8,
+    "prompt": "下列沉淀类型中,颗粒具有加速下沉特征的是(    )。",
+    "options": [
+      {
+        "key": "A",
+        "text": "自由沉淀"
+      },
+      {
+        "key": "B",
+        "text": "絮凝沉淀"
+      },
+      {
+        "key": "C",
+        "text": "拥挤沉淀"
+      },
+      {
+        "key": "D",
+        "text": "压缩沉淀"
+      }
+    ],
+    "answer": "B。絮凝沉淀。",
+    "grading": "single",
+    "correct": "B",
+    "note": "",
+    "courseSource": "用户提供《物理法习题参考答案_修订版》；结合《水污染控制工程》第一、二章课件。"
+  },
+  {
+    "id": "physical-treatment-选择题-9",
+    "source": "physical-treatment",
+    "section": "选择题",
+    "number": 9,
+    "prompt": "采用隔油池最易除去(     )。",
+    "options": [
+      {
+        "key": "A",
+        "text": "浮油"
+      },
+      {
+        "key": "B",
+        "text": "乳化油"
+      },
+      {
+        "key": "C",
+        "text": "溶解油"
+      },
+      {
+        "key": "D",
+        "text": "分散油"
+      }
+    ],
+    "answer": "A。浮油。",
+    "grading": "single",
+    "correct": "A",
+    "note": "",
+    "courseSource": "用户提供《物理法习题参考答案_修订版》；结合《水污染控制工程》第一、二章课件。"
+  },
+  {
+    "id": "physical-treatment-选择题-10",
+    "source": "physical-treatment",
+    "section": "选择题",
+    "number": 10,
+    "prompt": "可发生拥挤沉淀的场合有:(       )",
+    "options": [
+      {
+        "key": "A",
+        "text": "初沉池前期"
+      },
+      {
+        "key": "B",
+        "text": "二沉池后期"
+      },
+      {
+        "key": "C",
+        "text": "初沉池后期"
+      },
+      {
+        "key": "D",
+        "text": "污泥浓缩池"
+      }
+    ],
+    "answer": "B。二沉池后期（区域沉淀）。",
+    "grading": "review",
+    "correct": "B",
+    "note": "参考答案按单选题的典型场合选答；实际二沉池及污泥浓缩池的不同阶段也可能发生相应沉淀。",
+    "courseSource": "用户提供《物理法习题参考答案_修订版》；结合《水污染控制工程》第一、二章课件。"
+  },
+  {
+    "id": "physical-treatment-选择题-11",
+    "source": "physical-treatment",
+    "section": "选择题",
+    "number": 11,
+    "prompt": "澄清与沉淀是有区别的。泥渣循环型澄清池通常有水力循环加速澄清池和(     )",
+    "options": [
+      {
+        "key": "A",
+        "text": "机械加速澄清池"
+      },
+      {
+        "key": "B",
+        "text": "生物滤池"
+      },
+      {
+        "key": "C",
+        "text": "无阀滤池"
+      },
+      {
+        "key": "D",
+        "text": "有阀滤池"
+      }
+    ],
+    "answer": "A。机械加速澄清池。",
+    "grading": "single",
+    "correct": "A",
+    "note": "",
+    "courseSource": "用户提供《物理法习题参考答案_修订版》；结合《水污染控制工程》第一、二章课件。"
+  },
+  {
+    "id": "physical-treatment-选择题-12",
+    "source": "physical-treatment",
+    "section": "选择题",
+    "number": 12,
+    "prompt": "可采用大阻力配水系统的滤池有:(       )",
+    "options": [
+      {
+        "key": "A",
+        "text": "重力式无阀滤池,虹吸滤池"
+      },
+      {
+        "key": "B",
+        "text": "虹吸滤池,压力滤池"
+      },
+      {
+        "key": "C",
+        "text": "压力滤池,重力式无阀滤池"
+      },
+      {
+        "key": "D",
+        "text": "普通快滤池,压力滤池"
+      }
+    ],
+    "answer": "C。压力滤池、重力式无阀滤池。",
+    "grading": "review",
+    "correct": "C",
+    "note": "按用户提供的修订版答案录入；该题答案未作现行规范的独立核验。",
+    "courseSource": "用户提供《物理法习题参考答案_修订版》；结合《水污染控制工程》第一、二章课件。"
+  },
+  {
+    "id": "physical-treatment-选择题-13",
+    "source": "physical-treatment",
+    "section": "选择题",
+    "number": 13,
+    "prompt": "世界水日为:(       )",
+    "options": [
+      {
+        "key": "A",
+        "text": "6月5日"
+      },
+      {
+        "key": "B",
+        "text": "3月22日"
+      },
+      {
+        "key": "C",
+        "text": "9月16日"
+      },
+      {
+        "key": "D",
+        "text": "12月24日"
+      }
+    ],
+    "answer": "B。3月22日。",
+    "grading": "single",
+    "correct": "B",
+    "note": "",
+    "courseSource": "用户提供《物理法习题参考答案_修订版》；结合《水污染控制工程》第一、二章课件。"
+  },
+  {
+    "id": "physical-treatment-选择题-14",
+    "source": "physical-treatment",
+    "section": "选择题",
+    "number": 14,
+    "prompt": "可发生絮凝沉降的场合有(       )",
+    "options": [
+      {
+        "key": "A",
+        "text": "初沉池前期"
+      },
+      {
+        "key": "B",
+        "text": "初沉池后期"
+      },
+      {
+        "key": "C",
+        "text": "二沉池前期"
+      },
+      {
+        "key": "D",
+        "text": "污泥浓缩池"
+      }
+    ],
+    "answer": "C。二沉池前期（絮凝沉淀）。",
+    "grading": "review",
+    "correct": "C",
+    "note": "修订版以二沉池前期为典型场合；不同沉淀池和不同阶段可能出现絮凝沉淀，不宜视为唯一发生条件。",
+    "courseSource": "用户提供《物理法习题参考答案_修订版》；结合《水污染控制工程》第一、二章课件。"
+  },
+  {
+    "id": "physical-treatment-填空题-1",
+    "source": "physical-treatment",
+    "section": "填空题",
+    "number": 1,
+    "prompt": "废水根据其来源不同可分为________________、工业废水,被污染的雨水。",
+    "options": [],
+    "answer": "生活污水",
+    "grading": "self",
+    "correct": "",
+    "note": "",
+    "courseSource": "用户提供《物理法习题参考答案_修订版》；结合《水污染控制工程》第一、二章课件。"
+  },
+  {
+    "id": "physical-treatment-填空题-2",
+    "source": "physical-treatment",
+    "section": "填空题",
+    "number": 2,
+    "prompt": "表示废水水质污染情况的重要指标有有毒物质、有机物微生物、悬浮物、温度、_______________、颜色、油脂。",
+    "options": [],
+    "answer": "pH值（酸碱度）",
+    "grading": "self",
+    "correct": "",
+    "note": "",
+    "courseSource": "用户提供《物理法习题参考答案_修订版》；结合《水污染控制工程》第一、二章课件。"
+  },
+  {
+    "id": "physical-treatment-填空题-3",
+    "source": "physical-treatment",
+    "section": "填空题",
+    "number": 3,
+    "prompt": "对于工业废水综合利用的方式有_________________、用作原料、循环使用、循序使用。",
+    "options": [],
+    "answer": "回收有用物质",
+    "grading": "self",
+    "correct": "",
+    "note": "",
+    "courseSource": "用户提供《物理法习题参考答案_修订版》；结合《水污染控制工程》第一、二章课件。"
+  },
+  {
+    "id": "physical-treatment-填空题-4",
+    "source": "physical-treatment",
+    "section": "填空题",
+    "number": 4,
+    "prompt": "乳化剂分_____________和固体粉末。",
+    "options": [],
+    "answer": "表面活性剂",
+    "grading": "self",
+    "correct": "",
+    "note": "",
+    "courseSource": "用户提供《物理法习题参考答案_修订版》；结合《水污染控制工程》第一、二章课件。"
+  },
+  {
+    "id": "physical-treatment-填空题-5",
+    "source": "physical-treatment",
+    "section": "填空题",
+    "number": 5,
+    "prompt": "离心分离设备,按离心力产生的方式不同可分为旋液分离器和______________两种类型。",
+    "options": [],
+    "answer": "离心机",
+    "grading": "self",
+    "correct": "",
+    "note": "",
+    "courseSource": "用户提供《物理法习题参考答案_修订版》；结合《水污染控制工程》第一、二章课件。"
+  },
+  {
+    "id": "physical-treatment-填空题-6",
+    "source": "physical-treatment",
+    "section": "填空题",
+    "number": 6,
+    "prompt": "根据废水的污染程度,工业废水可分为净废水和浊废水两类。根据浊废水中所含成分,又可分为以下四类:___________________、有机废水、混合废水、放射性废水。",
+    "options": [],
+    "answer": "无机废水",
+    "grading": "self",
+    "correct": "",
+    "note": "",
+    "courseSource": "用户提供《物理法习题参考答案_修订版》；结合《水污染控制工程》第一、二章课件。"
+  },
+  {
+    "id": "physical-treatment-填空题-7",
+    "source": "physical-treatment",
+    "section": "填空题",
+    "number": 7,
+    "prompt": "表示废水水质污染情况的重要指标通常有:____________、COD、总需氧量、悬浮物、总有机碳、有机氮、pH值、有毒物质、细菌总数、大肠菌数、溶解氧等等。",
+    "options": [],
+    "answer": "BOD（生化需氧量）",
+    "grading": "self",
+    "correct": "",
+    "note": "",
+    "courseSource": "用户提供《物理法习题参考答案_修订版》；结合《水污染控制工程》第一、二章课件。"
+  },
+  {
+    "id": "physical-treatment-填空题-8",
+    "source": "physical-treatment",
+    "section": "填空题",
+    "number": 8,
+    "prompt": "根据悬浮颗粒的性质、凝聚性及其浓度的高低,沉淀可分为自由沉淀、絮凝沉淀、拥挤沉淀和_________________四种基本类型。",
+    "options": [],
+    "answer": "压缩沉淀",
+    "grading": "self",
+    "correct": "",
+    "note": "",
+    "courseSource": "用户提供《物理法习题参考答案_修订版》；结合《水污染控制工程》第一、二章课件。"
+  },
+  {
+    "id": "physical-treatment-填空题-9",
+    "source": "physical-treatment",
+    "section": "填空题",
+    "number": 9,
+    "prompt": "《地面水环境质量标准(GB3838-2002)》适用于中华人民共和国领域内___________、江河、水库等具有使用功能的地面水水域。",
+    "options": [],
+    "answer": "湖泊",
+    "grading": "self",
+    "correct": "",
+    "note": "题干沿用原卷表述；GB 3838—2002 的标准名称为《地表水环境质量标准》。",
+    "courseSource": "用户提供《物理法习题参考答案_修订版》；结合《水污染控制工程》第一、二章课件。"
+  },
+  {
+    "id": "physical-treatment-填空题-10",
+    "source": "physical-treatment",
+    "section": "填空题",
+    "number": 10,
+    "prompt": "《地面水环境质量标准(GB3838-2002)》依据地面水水域使用目的和保护目标将其划分为_________类。",
+    "options": [],
+    "answer": "五（5）",
+    "grading": "self",
+    "correct": "",
+    "note": "题干沿用原卷表述；GB 3838—2002 的标准名称为《地表水环境质量标准》。",
+    "courseSource": "用户提供《物理法习题参考答案_修订版》；结合《水污染控制工程》第一、二章课件。"
+  },
+  {
+    "id": "physical-treatment-填空题-11",
+    "source": "physical-treatment",
+    "section": "填空题",
+    "number": 11,
+    "prompt": "水环境容量一般包括2部分,即__________和同化容量。",
+    "options": [],
+    "answer": "差值容量",
+    "grading": "self",
+    "correct": "",
+    "note": "“差值容量”采用修订版课堂口径；不同教材对水环境容量组成的表述可能有所不同。",
+    "courseSource": "用户提供《物理法习题参考答案_修订版》；结合《水污染控制工程》第一、二章课件。"
+  },
+  {
+    "id": "physical-treatment-填空题-12",
+    "source": "physical-treatment",
+    "section": "填空题",
+    "number": 12,
+    "prompt": "__________是污水经处理后的自然归宿。",
+    "options": [],
+    "answer": "天然水体",
+    "grading": "self",
+    "correct": "",
+    "note": "",
+    "courseSource": "用户提供《物理法习题参考答案_修订版》；结合《水污染控制工程》第一、二章课件。"
+  },
+  {
+    "id": "physical-treatment-填空题-13",
+    "source": "physical-treatment",
+    "section": "填空题",
+    "number": 13,
+    "prompt": "水环境容量是指在满足水环境质量标推的条件下,水体所能接纳的最大允许污染物负荷量,又称__________。",
+    "options": [],
+    "answer": "纳污能力",
+    "grading": "self",
+    "correct": "",
+    "note": "",
+    "courseSource": "用户提供《物理法习题参考答案_修订版》；结合《水污染控制工程》第一、二章课件。"
+  },
+  {
+    "id": "physical-treatment-填空题-14",
+    "source": "physical-treatment",
+    "section": "填空题",
+    "number": 14,
+    "prompt": "COD的中文名称为__________。",
+    "options": [],
+    "answer": "化学需氧量",
+    "grading": "self",
+    "correct": "",
+    "note": "",
+    "courseSource": "用户提供《物理法习题参考答案_修订版》；结合《水污染控制工程》第一、二章课件。"
+  },
+  {
+    "id": "physical-treatment-填空题-15",
+    "source": "physical-treatment",
+    "section": "填空题",
+    "number": 15,
+    "prompt": "辐流沉淀池的半径为R,进水筒的半径r, 当处理量为Q, 则该沉淀池的表面负荷可表示为__________。",
+    "options": [],
+    "answer": "q = Q/[π(R² − r²)]",
+    "grading": "self",
+    "correct": "",
+    "note": "",
+    "courseSource": "用户提供《物理法习题参考答案_修订版》；结合《水污染控制工程》第一、二章课件。"
+  },
+  {
+    "id": "physical-treatment-填空题-16",
+    "source": "physical-treatment",
+    "section": "填空题",
+    "number": 16,
+    "prompt": "沼气的主要成分是__________和CO2。",
+    "options": [],
+    "answer": "甲烷（CH₄）",
+    "grading": "self",
+    "correct": "",
+    "note": "",
+    "courseSource": "用户提供《物理法习题参考答案_修订版》；结合《水污染控制工程》第一、二章课件。"
+  },
+  {
+    "id": "physical-treatment-填空题-17",
+    "source": "physical-treatment",
+    "section": "填空题",
+    "number": 17,
+    "prompt": "色度通常分为真色和__________。",
+    "options": [],
+    "answer": "表色",
+    "grading": "self",
+    "correct": "",
+    "note": "",
+    "courseSource": "用户提供《物理法习题参考答案_修订版》；结合《水污染控制工程》第一、二章课件。"
+  },
+  {
+    "id": "physical-treatment-填空题-18",
+    "source": "physical-treatment",
+    "section": "填空题",
+    "number": 18,
+    "prompt": "常用沉淀池池型包括平流式沉淀池、__________、辐流式沉淀池和斜管/斜板沉淀池。",
+    "options": [],
+    "answer": "竖流式沉淀池",
+    "grading": "self",
+    "correct": "",
+    "note": "",
+    "courseSource": "用户提供《物理法习题参考答案_修订版》；结合《水污染控制工程》第一、二章课件。"
+  },
+  {
+    "id": "physical-treatment-判断改错题-1",
+    "source": "physical-treatment",
+    "section": "判断改错题",
+    "number": 1,
+    "prompt": "竖流式沉淀池一般适用于大型污水处理厂。(      )",
+    "options": [
+      {
+        "key": "对",
+        "text": "对"
+      },
+      {
+        "key": "错",
+        "text": "错"
+      }
+    ],
+    "answer": "×。竖流式沉淀池一般适用于小型污水处理设施。",
+    "grading": "judgment",
+    "correct": "错",
+    "note": "",
+    "courseSource": "用户提供《物理法习题参考答案_修订版》；结合《水污染控制工程》第一、二章课件。"
+  },
+  {
+    "id": "physical-treatment-判断改错题-27",
+    "source": "physical-treatment",
+    "section": "判断改错题",
+    "number": 27,
+    "prompt": "辐流式沉淀池适用于大型污水处理厂。(       )",
+    "options": [
+      {
+        "key": "对",
+        "text": "对"
+      },
+      {
+        "key": "错",
+        "text": "错"
+      }
+    ],
+    "answer": "√。辐流式沉淀池适用于大型污水处理厂。",
+    "grading": "judgment",
+    "correct": "对",
+    "note": "",
+    "courseSource": "用户提供《物理法习题参考答案_修订版》；结合《水污染控制工程》第一、二章课件。"
+  },
+  {
+    "id": "physical-treatment-判断改错题-28",
+    "source": "physical-treatment",
+    "section": "判断改错题",
+    "number": 28,
+    "prompt": "斜板(管)沉淀池通常作为活性污泥法系统中二沉池。(    )",
+    "options": [
+      {
+        "key": "对",
+        "text": "对"
+      },
+      {
+        "key": "错",
+        "text": "错"
+      }
+    ],
+    "answer": "×。斜板（管）沉淀池通常用于给水澄清或污水深度处理，不常作为活性污泥法的二沉池。",
+    "grading": "judgment",
+    "correct": "错",
+    "note": "",
+    "courseSource": "用户提供《物理法习题参考答案_修订版》；结合《水污染控制工程》第一、二章课件。"
+  },
+  {
+    "id": "physical-treatment-判断改错题-29",
+    "source": "physical-treatment",
+    "section": "判断改错题",
+    "number": 29,
+    "prompt": "与平流沉砂池相比,曝气沉砂池的沉砂中的有机物含量较高。(    )",
+    "options": [
+      {
+        "key": "对",
+        "text": "对"
+      },
+      {
+        "key": "错",
+        "text": "错"
+      }
+    ],
+    "answer": "×。曝气沉砂池的沉砂中有机物含量通常低于平流沉砂池。",
+    "grading": "judgment",
+    "correct": "错",
+    "note": "",
+    "courseSource": "用户提供《物理法习题参考答案_修订版》；结合《水污染控制工程》第一、二章课件。"
+  },
+  {
+    "id": "physical-treatment-判断改错题-30",
+    "source": "physical-treatment",
+    "section": "判断改错题",
+    "number": 30,
+    "prompt": "一般情况下,农田灌溉用水,要求NaCl不宜超过500mg/L。(  )",
+    "options": [
+      {
+        "key": "对",
+        "text": "对"
+      },
+      {
+        "key": "错",
+        "text": "错"
+      }
+    ],
+    "answer": "×。一般情况下，农田灌溉用水中 NaCl 不宜超过1000 mg/L。",
+    "grading": "review",
+    "correct": "错",
+    "note": "该数值按修订版课堂口径录入，不视为对适用现行灌溉水质标准的独立核验。",
+    "courseSource": "用户提供《物理法习题参考答案_修订版》；结合《水污染控制工程》第一、二章课件。"
+  },
+  {
+    "id": "physical-treatment-判断改错题-31",
+    "source": "physical-treatment",
+    "section": "判断改错题",
+    "number": 31,
+    "prompt": "辐流式沉淀池只能用作初次沉淀池。(  )",
+    "options": [
+      {
+        "key": "对",
+        "text": "对"
+      },
+      {
+        "key": "错",
+        "text": "错"
+      }
+    ],
+    "answer": "×。辐流式沉淀池既可作为初沉池，也可作为二沉池。",
+    "grading": "judgment",
+    "correct": "错",
+    "note": "",
+    "courseSource": "用户提供《物理法习题参考答案_修订版》；结合《水污染控制工程》第一、二章课件。"
+  },
+  {
+    "id": "physical-treatment-判断改错题-32",
+    "source": "physical-treatment",
+    "section": "判断改错题",
+    "number": 32,
+    "prompt": "一般情况下,竖流式沉淀池直径(或边长)为6~60m。(  )",
+    "options": [
+      {
+        "key": "对",
+        "text": "对"
+      },
+      {
+        "key": "错",
+        "text": "错"
+      }
+    ],
+    "answer": "×。竖流式沉淀池一般适用于小水量处理，池径较小，6～60 m并非其一般直径范围。",
+    "grading": "judgment",
+    "correct": "错",
+    "note": "",
+    "courseSource": "用户提供《物理法习题参考答案_修订版》；结合《水污染控制工程》第一、二章课件。"
+  },
+  {
+    "id": "physical-treatment-名词解释-1",
+    "source": "physical-treatment",
+    "section": "名词解释",
+    "number": 1,
+    "prompt": "废水:",
+    "options": [],
+    "answer": "人类在生活、生产及其他活动中使用后，水质受到不同程度污染或原有性质发生改变而排出的水，主要包括生活污水、工业废水和被污染的雨水。",
+    "grading": "self",
+    "correct": "",
+    "note": "",
+    "courseSource": "用户提供《物理法习题参考答案_修订版》；结合《水污染控制工程》第一、二章课件。"
+  },
+  {
+    "id": "physical-treatment-名词解释-2",
+    "source": "physical-treatment",
+    "section": "名词解释",
+    "number": 2,
+    "prompt": "水体的自净容量:",
+    "options": [],
+    "answer": "水体依靠自身的物理、化学和生物作用，在维持规定水质要求的条件下，能够净化或消纳污染物的最大能力。",
+    "grading": "self",
+    "correct": "",
+    "note": "",
+    "courseSource": "用户提供《物理法习题参考答案_修订版》；结合《水污染控制工程》第一、二章课件。"
+  },
+  {
+    "id": "physical-treatment-名词解释-3",
+    "source": "physical-treatment",
+    "section": "名词解释",
+    "number": 3,
+    "prompt": "离心分离法:",
+    "options": [],
+    "answer": "利用旋转产生的离心力，使废水中密度不同的物质产生不同的运动状态，从而实现固液分离或液液分离的物理处理方法。常用设备有旋液分离器和离心机。",
+    "grading": "self",
+    "correct": "",
+    "note": "",
+    "courseSource": "用户提供《物理法习题参考答案_修订版》；结合《水污染控制工程》第一、二章课件。"
+  },
+  {
+    "id": "physical-treatment-名词解释-4",
+    "source": "physical-treatment",
+    "section": "名词解释",
+    "number": 4,
+    "prompt": "沉淀池的表面负荷:",
+    "options": [],
+    "answer": "单位时间内通过沉淀池单位有效表面积的废水体积，又称表面溢流率。q = Q/A，单位为 m³/(m²·h)。在理想沉淀池中，其数值等于能够完全去除的临界颗粒沉速。",
+    "grading": "self",
+    "correct": "",
+    "note": "",
+    "courseSource": "用户提供《物理法习题参考答案_修订版》；结合《水污染控制工程》第一、二章课件。"
+  },
+  {
+    "id": "physical-treatment-名词解释-5",
+    "source": "physical-treatment",
+    "section": "名词解释",
+    "number": 5,
+    "prompt": "水体自净:",
+    "options": [],
+    "answer": "污染物进入水体后，在物理、化学及生物等作用下浓度逐渐降低，水体逐步恢复原有水质状态的自然过程。",
+    "grading": "self",
+    "correct": "",
+    "note": "",
+    "courseSource": "用户提供《物理法习题参考答案_修订版》；结合《水污染控制工程》第一、二章课件。"
+  },
+  {
+    "id": "physical-treatment-名词解释-6",
+    "source": "physical-treatment",
+    "section": "名词解释",
+    "number": 6,
+    "prompt": "水环境容量:",
+    "options": [],
+    "answer": "在满足水环境质量标准和水体使用功能要求的前提下，水体所能容纳的污染物最大允许负荷量，又称纳污能力。通常包括差值容量和同化容量。",
+    "grading": "self",
+    "correct": "",
+    "note": "",
+    "courseSource": "用户提供《物理法习题参考答案_修订版》；结合《水污染控制工程》第一、二章课件。"
+  },
+  {
+    "id": "physical-treatment-名词解释-7",
+    "source": "physical-treatment",
+    "section": "名词解释",
+    "number": 7,
+    "prompt": "水污染:",
+    "options": [],
+    "answer": "污染物进入水体的数量超过水体的自净能力，引起水体物理、化学或生物性质发生不利变化，导致水质恶化、生态受损或使用功能降低的现象。",
+    "grading": "self",
+    "correct": "",
+    "note": "",
+    "courseSource": "用户提供《物理法习题参考答案_修订版》；结合《水污染控制工程》第一、二章课件。"
+  },
+  {
+    "id": "physical-treatment-名词解释-8",
+    "source": "physical-treatment",
+    "section": "名词解释",
+    "number": 8,
+    "prompt": "氧垂曲线:",
+    "options": [],
+    "answer": "含有有机污染物的污水排入河流后，微生物降解耗氧与大气复氧同时发生，使溶解氧浓度沿水流方向呈先下降、后上升的曲线。其最低点称为临界亏氧点（氧垂点）。",
+    "grading": "self",
+    "correct": "",
+    "note": "",
+    "courseSource": "用户提供《物理法习题参考答案_修订版》；结合《水污染控制工程》第一、二章课件。"
+  },
+  {
+    "id": "physical-treatment-简答题-1",
+    "source": "physical-treatment",
+    "section": "简答题",
+    "number": 1,
+    "prompt": "简述水体自净机理。",
+    "options": [],
+    "answer": "（1）物理净化：通过稀释、扩散、混合、沉淀、挥发等，使水中污染物浓度降低。\n（2）化学及物理化学净化：通过氧化还原、酸碱反应、吸附、凝聚等，使污染物形态转化或从水中去除。\n（3）生物化学净化：微生物和其他水生生物吸收、降解、转化污染物，使复杂有机物转化为简单有机物或无机物。",
+    "grading": "self",
+    "correct": "",
+    "note": "",
+    "courseSource": "用户提供《物理法习题参考答案_修订版》；结合《水污染控制工程》第一、二章课件。"
+  },
+  {
+    "id": "physical-treatment-简答题-2",
+    "source": "physical-treatment",
+    "section": "简答题",
+    "number": 2,
+    "prompt": "简述污水处理的主要方法分类。",
+    "options": [],
+    "answer": "（1）物理处理法：利用物理作用分离污染物，如格栅筛滤、沉淀、过滤、隔油和离心分离。\n（2）化学处理法：利用化学反应去除或转化污染物，如中和、化学沉淀、氧化还原。\n（3）物理化学处理法：利用物理与化学相结合的作用去除污染物，如混凝、吸附、气浮、离子交换及膜分离。\n（4）生物处理法：利用微生物的新陈代谢降解或转化污染物，如好氧、缺氧和厌氧生物处理。",
+    "grading": "self",
+    "correct": "",
+    "note": "",
+    "courseSource": "用户提供《物理法习题参考答案_修订版》；结合《水污染控制工程》第一、二章课件。"
+  },
+  {
+    "id": "physical-treatment-简答题-3",
+    "source": "physical-treatment",
+    "section": "简答题",
+    "number": 3,
+    "prompt": "简述油类在水中的存在形式。",
+    "options": [],
+    "answer": "（1）浮油：油滴较大，容易上浮形成油层，可采用重力隔油去除。\n（2）分散油：以较小油滴分散于水中，可采用聚结、气浮等方法去除。\n（3）乳化油：在乳化剂作用下形成稳定乳状液，通常需要破乳处理。\n（4）溶解油：以分子或近分子状态存在，普通隔油池难以去除，需要其他处理工艺。",
+    "grading": "self",
+    "correct": "",
+    "note": "",
+    "courseSource": "用户提供《物理法习题参考答案_修订版》；结合《水污染控制工程》第一、二章课件。"
+  },
+  {
+    "id": "physical-treatment-简答题-4",
+    "source": "physical-treatment",
+    "section": "简答题",
+    "number": 4,
+    "prompt": "简述格栅的分类、作用与安装位置。",
+    "options": [],
+    "answer": "（1）分类：按栅条间距分为粗格栅（50～100 mm）、中格栅（10～40 mm）和细格栅（3～10 mm）；按清渣方式分为人工清渣格栅和机械清渣格栅。\n（2）作用：截留污水中的粗大悬浮物和漂浮物，保护水泵、管道及后续处理设备，防止堵塞和设备损坏。\n（3）安装位置：粗格栅通常设在污水提升泵前，细格栅通常设在提升泵后、沉砂池前；中格栅按工艺需要设置。过栅流速一般为0.6～1.0 m/s。",
+    "grading": "self",
+    "correct": "",
+    "note": "格栅间距等数值采用修订版课堂口径，实际设计应以现行规范和具体工况为准。",
+    "courseSource": "用户提供《物理法习题参考答案_修订版》；结合《水污染控制工程》第一、二章课件。"
+  },
+  {
+    "id": "physical-treatment-简答题-5",
+    "source": "physical-treatment",
+    "section": "简答题",
+    "number": 5,
+    "prompt": "简述废水处理工艺设施中调节池的主要功能。",
+    "options": [],
+    "answer": "（1）调节水量，均衡不同时间的废水流量；（2）调节水质，使不同来源、不同时间的废水充分混合；（3）根据需要调节水温及pH；（4）缓冲高浓度或异常废水的冲击，稳定后续处理设施运行；（5）暂时储存废水，保证后续处理连续进行。",
+    "grading": "self",
+    "correct": "",
+    "note": "",
+    "courseSource": "用户提供《物理法习题参考答案_修订版》；结合《水污染控制工程》第一、二章课件。"
+  },
+  {
+    "id": "physical-treatment-简答题-6",
+    "source": "physical-treatment",
+    "section": "简答题",
+    "number": 6,
+    "prompt": "污水处理一般分为三级,每一级的主要处理对象是什么?",
+    "options": [],
+    "answer": "一级处理以物理处理为主；二级处理以生物处理为主；三级处理又称深度处理或高级处理。\n一级处理：粗大漂浮物、砂粒及可沉降悬浮固体：格栅、沉砂池、初沉池\n二级处理：胶体和溶解性污染物，重点为有机物及氮、磷：活性污泥法、生物膜法、二沉池\n三级处理：二级处理后残留悬浮物及特定污染物：混凝沉淀、过滤、吸附、高级氧化、膜分离",
+    "grading": "self",
+    "correct": "",
+    "note": "",
+    "courseSource": "用户提供《物理法习题参考答案_修订版》；结合《水污染控制工程》第一、二章课件。"
+  },
+  {
+    "id": "physical-treatment-简答题-7",
+    "source": "physical-treatment",
+    "section": "简答题",
+    "number": 7,
+    "prompt": "简述理想沉淀池的假设条件。",
+    "options": [],
+    "answer": "（1）污水沿水平方向等速流动，流速均匀。\n（2）悬浮颗粒在流入区截面上均匀分布，并处于自由沉淀状态，具有水平运动速度和竖直沉降速度。\n（3）颗粒一旦沉至池底，即认为被完全去除，不再重新悬浮。",
+    "grading": "self",
+    "correct": "",
+    "note": "",
+    "courseSource": "用户提供《物理法习题参考答案_修订版》；结合《水污染控制工程》第一、二章课件。"
+  },
+  {
+    "id": "physical-treatment-简答题-8",
+    "source": "physical-treatment",
+    "section": "简答题",
+    "number": 8,
+    "prompt": "水质调节的基本方法有哪两种?",
+    "options": [],
+    "answer": "（1）外加动力调节：利用机械搅拌、空气搅拌或水泵循环，使不同水质的废水充分混合。\n（2）差流方式调节：利用不同水流路径和停留时间，使不同时间进入的废水自然混合，达到水质均衡。",
+    "grading": "self",
+    "correct": "",
+    "note": "",
+    "courseSource": "用户提供《物理法习题参考答案_修订版》；结合《水污染控制工程》第一、二章课件。"
+  },
+  {
+    "id": "physical-treatment-简答题-9",
+    "source": "physical-treatment",
+    "section": "简答题",
+    "number": 9,
+    "prompt": "格栅是一种最简单的过滤设备,用来截留污水中粗大的悬浮物和漂浮物。请说明格栅的组成及相关参数。",
+    "options": [],
+    "answer": "（1）组成：格栅由栅条、支撑框架、清渣装置及相关附属设施组成。栅条截留污物，框架固定栅条，清渣装置防止堵塞。\n（2）参数：粗格栅50～100 mm，中格栅10～40 mm，细格栅3～10 mm；过栅流速一般为0.6～1.0 m/s。其他参数包括栅条宽度、格栅倾角、过栅水头损失、格栅渠道宽度和清渣方式等。\n（3）工程要求：有效截留较大杂物，保持水流通畅，便于清渣和维护。",
+    "grading": "self",
+    "correct": "",
+    "note": "格栅间距等数值采用修订版课堂口径，实际设计应以现行规范和具体工况为准。",
+    "courseSource": "用户提供《物理法习题参考答案_修订版》；结合《水污染控制工程》第一、二章课件。"
+  },
+  {
+    "id": "physical-treatment-简答题-10",
+    "source": "physical-treatment",
+    "section": "简答题",
+    "number": 10,
+    "prompt": "什么是热污染?热污染的危害有哪些?",
+    "options": [],
+    "answer": "热污染是指工业生产或其他人为活动排放高温废水，使天然水体温度异常变化，影响水质、水生生物和生态系统正常功能的现象。\n主要危害：（1）降低水中氧气溶解度，造成缺氧；（2）影响水生生物的新陈代谢、生长和繁殖，严重时导致死亡；（3）可能加速有机物分解和耗氧；（4）改变水生生物群落结构，破坏生态平衡。",
+    "grading": "self",
+    "correct": "",
+    "note": "",
+    "courseSource": "用户提供《物理法习题参考答案_修订版》；结合《水污染控制工程》第一、二章课件。"
+  },
+  {
+    "id": "physical-treatment-论述题-1",
+    "source": "physical-treatment",
+    "section": "论述题",
+    "number": 1,
+    "prompt": "试述沉淀的类型、特点、发生条件及举例。",
+    "options": [],
+    "answer": "根据悬浮颗粒浓度、颗粒之间的相互作用和絮凝性能，沉淀分为自由沉淀、絮凝沉淀、区域沉淀（拥挤沉淀）和压缩沉淀四种基本类型。\n（1）自由沉淀\n悬浮物浓度较低，颗粒之间基本没有碰撞和干扰，各颗粒独立沉降，大小、形状和密度基本不变，达到终端沉速后近似匀速下沉。典型场合：沉砂池、低浓度初沉池。\n（2）絮凝沉淀\n悬浮物浓度适中且具有絮凝性能，颗粒在沉降过程中相互碰撞、黏附、聚集，粒径和质量增大，沉速通常随之增大。课件以约500 mg/L为例。典型场合：二沉池上部。\n（3）区域沉淀（拥挤沉淀）\n悬浮物浓度较高，颗粒相互干扰，不能独立自由沉降，而是形成颗粒群整体成层下沉，具有较明显的泥水分界面。典型场合：二沉池下部、污泥浓缩池初始阶段。\n（4）压缩沉淀\n悬浮物浓度很高，颗粒相互接触、支撑，形成污泥层。上层污泥在重力作用下挤压下层污泥，排出颗粒间隙水，使污泥进一步浓缩。典型场合：二沉池泥斗、污泥浓缩池下部。\n实际污水处理设施中，四种沉淀类型可能同时存在于不同区域。",
+    "grading": "self",
+    "correct": "",
+    "note": "",
+    "courseSource": "用户提供《物理法习题参考答案_修订版》；结合《水污染控制工程》第一、二章课件。"
+  },
+  {
+    "id": "physical-treatment-计算题-1",
+    "source": "physical-treatment",
+    "section": "计算题",
+    "number": 1,
+    "prompt": "采用平流式沉淀池处理废水,已知处理水量为20m3/h,表面负荷2.0m3/(m2•h),沉淀时间1.5h,试确定沉淀池的有效高度。",
+    "options": [],
+    "answer": "已知：处理水量 Q = 20 m³/h，表面负荷 q = 2.0 m³/(m²·h)，沉淀时间 t = 1.5 h。\n（1）有效表面积：A = Q/q = 20/2.0 = 10 m²。\n（2）有效容积：V = Qt = 20 × 1.5 = 30 m³。\n（3）有效高度：h = V/A = 30/10 = 3.0 m。\n简便公式：h = qt = 2.0 × 1.5 = 3.0 m。\n答：该沉淀池的有效高度为 3.0 m。",
+    "grading": "self",
+    "correct": "",
+    "note": "",
+    "courseSource": "用户提供《物理法习题参考答案_修订版》；结合《水污染控制工程》第一、二章课件。"
   }
 ];
