@@ -1,0 +1,1729 @@
+﻿pollutant,season,zone,hour,station_n,hourly_n,level
+NO2,Spring,Utsunomiya branch,0,3,805,7
+OX,Spring,Utsunomiya branch,0,3,785,30
+PM25,Spring,Utsunomiya branch,0,2,543,8
+NO2,Spring,Utsunomiya branch,1,3,809,7
+OX,Spring,Utsunomiya branch,1,3,824,27
+NO2,Spring,Utsunomiya branch,2,3,788,7
+OX,Spring,Utsunomiya branch,2,3,824,25
+PM25,Spring,Utsunomiya branch,2,2,544,8
+NO2,Spring,Utsunomiya branch,3,3,788,7
+OX,Spring,Utsunomiya branch,3,3,745,24
+NO2,Spring,Utsunomiya branch,4,3,826,8
+OX,Spring,Utsunomiya branch,4,3,824,21
+PM25,Spring,Utsunomiya branch,4,2,550,8.5
+NO2,Spring,Utsunomiya branch,5,3,826,9
+OX,Spring,Utsunomiya branch,5,3,824,18
+PM25,Spring,Utsunomiya branch,5,2,544,8.5
+NO2,Spring,Utsunomiya branch,6,3,826,9
+OX,Spring,Utsunomiya branch,6,3,823,20
+PM25,Spring,Utsunomiya branch,6,2,541,8
+NO2,Spring,Utsunomiya branch,7,3,826,8
+OX,Spring,Utsunomiya branch,7,3,823,27
+PM25,Spring,Utsunomiya branch,7,2,538,8.5
+NO2,Spring,Utsunomiya branch,8,3,826,7
+OX,Spring,Utsunomiya branch,8,3,823,34
+PM25,Spring,Utsunomiya branch,8,2,540,8.5
+NO2,Spring,Utsunomiya branch,9,3,818,7
+OX,Spring,Utsunomiya branch,9,3,815,39
+PM25,Spring,Utsunomiya branch,9,2,539,8.25
+NO2,Spring,Utsunomiya branch,10,3,808,6
+OX,Spring,Utsunomiya branch,10,3,804,44
+PM25,Spring,Utsunomiya branch,10,2,538,8.5
+NO2,Spring,Utsunomiya branch,11,3,803,6
+OX,Spring,Utsunomiya branch,11,3,797,48
+PM25,Spring,Utsunomiya branch,11,2,535,8
+NO2,Spring,Utsunomiya branch,12,3,812,5
+OX,Spring,Utsunomiya branch,12,3,803,51
+PM25,Spring,Utsunomiya branch,12,2,532,8.5
+NO2,Spring,Utsunomiya branch,13,3,821,5
+OX,Spring,Utsunomiya branch,13,3,818,52
+PM25,Spring,Utsunomiya branch,13,2,541,8
+NO2,Spring,Utsunomiya branch,14,3,826,5
+OX,Spring,Utsunomiya branch,14,3,821,52
+PM25,Spring,Utsunomiya branch,14,2,546,8
+NO2,Spring,Utsunomiya branch,15,3,827,5
+OX,Spring,Utsunomiya branch,15,3,823,52
+PM25,Spring,Utsunomiya branch,15,2,544,8
+NO2,Spring,Utsunomiya branch,16,3,827,5
+OX,Spring,Utsunomiya branch,16,3,824,51
+PM25,Spring,Utsunomiya branch,16,2,544,8
+NO2,Spring,Utsunomiya branch,17,3,827,6
+OX,Spring,Utsunomiya branch,17,3,824,48
+PM25,Spring,Utsunomiya branch,17,2,549,8
+NO2,Spring,Utsunomiya branch,18,3,827,6
+OX,Spring,Utsunomiya branch,18,3,824,45
+PM25,Spring,Utsunomiya branch,18,2,549,7
+NO2,Spring,Utsunomiya branch,19,3,827,6
+OX,Spring,Utsunomiya branch,19,3,824,43
+PM25,Spring,Utsunomiya branch,19,2,547,7.5
+NO2,Spring,Utsunomiya branch,20,3,826,7
+OX,Spring,Utsunomiya branch,20,3,823,40
+PM25,Spring,Utsunomiya branch,20,2,543,7.5
+NO2,Spring,Utsunomiya branch,21,3,827,7
+OX,Spring,Utsunomiya branch,21,3,824,37
+PM25,Spring,Utsunomiya branch,21,2,546,7.5
+NO2,Spring,Utsunomiya branch,22,3,827,7
+OX,Spring,Utsunomiya branch,22,3,824,35
+PM25,Spring,Utsunomiya branch,22,2,545,8
+NO2,Spring,Utsunomiya branch,23,3,827,7
+OX,Spring,Utsunomiya branch,23,3,824,33
+PM25,Spring,Utsunomiya branch,23,2,544,7.5
+PM25,Spring,Utsunomiya branch,1,2,544,8
+PM25,Spring,Utsunomiya branch,3,2,548,8.5
+NO2,Summer,Utsunomiya branch,0,3,801,7
+PM25,Summer,Utsunomiya branch,0,2,548,6
+NO2,Summer,Utsunomiya branch,1,3,815,7
+OX,Summer,Utsunomiya branch,1,3,828,17
+PM25,Summer,Utsunomiya branch,1,2,548,5.5
+NO2,Summer,Utsunomiya branch,2,3,788,7
+OX,Summer,Utsunomiya branch,2,3,828,15
+PM25,Summer,Utsunomiya branch,2,2,551,5.5
+NO2,Summer,Utsunomiya branch,3,3,789,7
+OX,Summer,Utsunomiya branch,3,3,750,12
+PM25,Summer,Utsunomiya branch,3,2,550,5.5
+NO2,Summer,Utsunomiya branch,4,3,828,8
+OX,Summer,Utsunomiya branch,4,3,828,10
+PM25,Summer,Utsunomiya branch,4,2,548,6
+NO2,Summer,Utsunomiya branch,5,3,828,8
+OX,Summer,Utsunomiya branch,5,3,828,10
+PM25,Summer,Utsunomiya branch,5,2,550,6.5
+NO2,Summer,Utsunomiya branch,6,3,828,7
+OX,Summer,Utsunomiya branch,6,3,828,14
+PM25,Summer,Utsunomiya branch,6,2,550,7.5
+NO2,Summer,Utsunomiya branch,7,3,828,7
+OX,Summer,Utsunomiya branch,7,3,828,21
+PM25,Summer,Utsunomiya branch,7,2,549,8.5
+NO2,Summer,Utsunomiya branch,8,3,828,6
+OX,Summer,Utsunomiya branch,8,3,828,28
+PM25,Summer,Utsunomiya branch,8,2,550,9
+NO2,Summer,Utsunomiya branch,9,3,824,6
+OX,Summer,Utsunomiya branch,9,3,825,34
+PM25,Summer,Utsunomiya branch,9,2,549,9
+NO2,Summer,Utsunomiya branch,10,3,812,5
+OX,Summer,Utsunomiya branch,10,3,811,42
+PM25,Summer,Utsunomiya branch,10,2,538,9
+NO2,Summer,Utsunomiya branch,11,3,804,5
+OX,Summer,Utsunomiya branch,11,3,803,47
+PM25,Summer,Utsunomiya branch,11,2,537,9
+NO2,Summer,Utsunomiya branch,12,3,807,4
+OX,Summer,Utsunomiya branch,12,3,812,50.5
+PM25,Summer,Utsunomiya branch,12,2,538,9
+NO2,Summer,Utsunomiya branch,13,3,820,4
+OX,Summer,Utsunomiya branch,13,3,821,52
+PM25,Summer,Utsunomiya branch,13,2,538,9
+NO2,Summer,Utsunomiya branch,14,3,823,4
+OX,Summer,Utsunomiya branch,14,3,823,53
+PM25,Summer,Utsunomiya branch,14,2,541,8.5
+NO2,Summer,Utsunomiya branch,15,3,824,5
+OX,Summer,Utsunomiya branch,15,3,826,51
+PM25,Summer,Utsunomiya branch,15,2,547,8.5
+NO2,Summer,Utsunomiya branch,16,3,825,5
+OX,Summer,Utsunomiya branch,16,3,826,48
+PM25,Summer,Utsunomiya branch,16,2,546,8
+NO2,Summer,Utsunomiya branch,17,3,827,5
+OX,Summer,Utsunomiya branch,17,3,827,43
+PM25,Summer,Utsunomiya branch,17,2,550,7.5
+NO2,Summer,Utsunomiya branch,18,3,828,6
+OX,Summer,Utsunomiya branch,18,3,828,37.5
+PM25,Summer,Utsunomiya branch,18,2,547,6.5
+NO2,Summer,Utsunomiya branch,19,3,828,6
+OX,Summer,Utsunomiya branch,19,3,828,32
+PM25,Summer,Utsunomiya branch,19,2,548,6
+NO2,Summer,Utsunomiya branch,20,3,828,6
+OX,Summer,Utsunomiya branch,20,3,828,28
+PM25,Summer,Utsunomiya branch,20,2,551,6.5
+NO2,Summer,Utsunomiya branch,21,3,827,6
+OX,Summer,Utsunomiya branch,21,3,827,26
+PM25,Summer,Utsunomiya branch,21,2,551,6
+NO2,Summer,Utsunomiya branch,22,3,828,6
+OX,Summer,Utsunomiya branch,22,3,828,23
+PM25,Summer,Utsunomiya branch,22,2,548,6
+NO2,Summer,Utsunomiya branch,23,3,828,6.5
+OX,Summer,Utsunomiya branch,23,3,828,21
+PM25,Summer,Utsunomiya branch,23,2,549,6
+OX,Summer,Utsunomiya branch,0,3,788,19
+OX,Autumn,Utsunomiya branch,0,3,779,14
+PM25,Autumn,Utsunomiya branch,0,2,534,6
+NO2,Autumn,Utsunomiya branch,1,3,805,7
+OX,Autumn,Utsunomiya branch,1,3,818,12
+PM25,Autumn,Utsunomiya branch,1,2,532,6.5
+NO2,Autumn,Utsunomiya branch,2,3,780,7
+OX,Autumn,Utsunomiya branch,2,3,818,10
+PM25,Autumn,Utsunomiya branch,2,2,535,5.5
+NO2,Autumn,Utsunomiya branch,3,3,779,8
+OX,Autumn,Utsunomiya branch,3,3,740,9
+PM25,Autumn,Utsunomiya branch,3,2,532,5.5
+NO2,Autumn,Utsunomiya branch,4,3,818,8
+OX,Autumn,Utsunomiya branch,4,3,818,8
+PM25,Autumn,Utsunomiya branch,4,2,536,6
+NO2,Autumn,Utsunomiya branch,5,3,818,8
+OX,Autumn,Utsunomiya branch,5,3,818,6
+PM25,Autumn,Utsunomiya branch,5,2,538,5.5
+NO2,Autumn,Utsunomiya branch,6,3,818,8
+OX,Autumn,Utsunomiya branch,6,3,818,7
+PM25,Autumn,Utsunomiya branch,6,2,537,6.5
+NO2,Autumn,Utsunomiya branch,7,3,818,8
+OX,Autumn,Utsunomiya branch,7,3,818,12
+PM25,Autumn,Utsunomiya branch,7,2,532,6.5
+NO2,Autumn,Utsunomiya branch,8,3,818,7
+OX,Autumn,Utsunomiya branch,8,3,818,19
+PM25,Autumn,Utsunomiya branch,8,2,532,7.5
+NO2,Autumn,Utsunomiya branch,9,3,811,7
+OX,Autumn,Utsunomiya branch,9,3,815,24.5
+PM25,Autumn,Utsunomiya branch,9,2,537,7
+NO2,Autumn,Utsunomiya branch,10,3,798,6
+OX,Autumn,Utsunomiya branch,10,3,797,31
+PM25,Autumn,Utsunomiya branch,10,2,525,6.5
+NO2,Autumn,Utsunomiya branch,11,3,795,5
+OX,Autumn,Utsunomiya branch,11,3,790,36
+PM25,Autumn,Utsunomiya branch,11,2,524,6.5
+NO2,Autumn,Utsunomiya branch,12,3,796,4
+OX,Autumn,Utsunomiya branch,12,3,798,39
+PM25,Autumn,Utsunomiya branch,12,2,524,6
+NO2,Autumn,Utsunomiya branch,13,3,808,4
+OX,Autumn,Utsunomiya branch,13,3,811,40
+PM25,Autumn,Utsunomiya branch,13,2,525,6
+NO2,Autumn,Utsunomiya branch,14,3,812,4
+OX,Autumn,Utsunomiya branch,14,3,813,41
+PM25,Autumn,Utsunomiya branch,14,2,519,6
+NO2,Autumn,Utsunomiya branch,15,3,813,5
+OX,Autumn,Utsunomiya branch,15,3,816,39
+PM25,Autumn,Utsunomiya branch,15,2,529,6
+NO2,Autumn,Utsunomiya branch,16,3,818,6
+OX,Autumn,Utsunomiya branch,16,3,819,35
+PM25,Autumn,Utsunomiya branch,16,2,530,6
+NO2,Autumn,Utsunomiya branch,17,3,818,7.5
+OX,Autumn,Utsunomiya branch,17,3,819,29
+PM25,Autumn,Utsunomiya branch,17,2,536,7
+NO2,Autumn,Utsunomiya branch,18,3,818,8
+OX,Autumn,Utsunomiya branch,18,3,819,25
+PM25,Autumn,Utsunomiya branch,18,2,538,7
+NO2,Autumn,Utsunomiya branch,19,3,817,8
+OX,Autumn,Utsunomiya branch,19,3,818,23
+PM25,Autumn,Utsunomiya branch,19,2,537,6.5
+NO2,Autumn,Utsunomiya branch,20,3,818,8
+OX,Autumn,Utsunomiya branch,20,3,819,21
+PM25,Autumn,Utsunomiya branch,20,2,537,6
+NO2,Autumn,Utsunomiya branch,21,3,818,8
+OX,Autumn,Utsunomiya branch,21,3,819,19
+PM25,Autumn,Utsunomiya branch,21,2,534,6
+NO2,Autumn,Utsunomiya branch,22,3,818,8
+OX,Autumn,Utsunomiya branch,22,3,819,17
+PM25,Autumn,Utsunomiya branch,22,2,534,6
+NO2,Autumn,Utsunomiya branch,23,3,818,8
+OX,Autumn,Utsunomiya branch,23,3,819,15
+PM25,Autumn,Utsunomiya branch,23,2,537,5.75
+NO2,Autumn,Utsunomiya branch,0,3,792,7
+OX,Winter,Utsunomiya branch,0,3,774,19
+PM25,Winter,Utsunomiya branch,0,2,535,7
+NO2,Winter,Utsunomiya branch,1,3,773,8
+OX,Winter,Utsunomiya branch,1,3,812,18
+PM25,Winter,Utsunomiya branch,1,2,537,7
+NO2,Winter,Utsunomiya branch,2,3,754,9
+OX,Winter,Utsunomiya branch,2,3,812,16
+PM25,Winter,Utsunomiya branch,2,2,531,7
+NO2,Winter,Utsunomiya branch,3,3,754,9
+OX,Winter,Utsunomiya branch,3,3,735,14
+PM25,Winter,Utsunomiya branch,3,2,533,7
+NO2,Winter,Utsunomiya branch,4,3,793,9
+OX,Winter,Utsunomiya branch,4,3,812,11
+PM25,Winter,Utsunomiya branch,4,2,535,7
+NO2,Winter,Utsunomiya branch,5,3,793,12
+OX,Winter,Utsunomiya branch,5,3,812,9
+PM25,Winter,Utsunomiya branch,5,2,531,7.5
+NO2,Winter,Utsunomiya branch,6,3,793,12
+OX,Winter,Utsunomiya branch,6,3,812,7
+PM25,Winter,Utsunomiya branch,6,2,536,8
+NO2,Winter,Utsunomiya branch,7,3,793,15
+OX,Winter,Utsunomiya branch,7,3,812,8
+PM25,Winter,Utsunomiya branch,7,2,509,8.5
+NO2,Winter,Utsunomiya branch,8,3,792,14
+OX,Winter,Utsunomiya branch,8,3,811,15
+PM25,Winter,Utsunomiya branch,8,2,486,7
+NO2,Winter,Utsunomiya branch,9,3,781,11
+OX,Winter,Utsunomiya branch,9,3,799,22
+PM25,Winter,Utsunomiya branch,9,2,517,7.5
+NO2,Winter,Utsunomiya branch,10,3,781,9
+OX,Winter,Utsunomiya branch,10,3,791,30
+PM25,Winter,Utsunomiya branch,10,2,509,6.75
+NO2,Winter,Utsunomiya branch,11,3,774,6
+OX,Winter,Utsunomiya branch,11,3,781,34
+PM25,Winter,Utsunomiya branch,11,2,522,6
+NO2,Winter,Utsunomiya branch,12,3,781,6
+OX,Winter,Utsunomiya branch,12,3,788,37
+PM25,Winter,Utsunomiya branch,12,2,512,6
+NO2,Winter,Utsunomiya branch,13,3,786,5
+OX,Winter,Utsunomiya branch,13,3,797,38
+PM25,Winter,Utsunomiya branch,13,2,522,6
+NO2,Winter,Utsunomiya branch,14,3,788,5
+OX,Winter,Utsunomiya branch,14,3,799,38
+PM25,Winter,Utsunomiya branch,14,2,531,6.5
+NO2,Winter,Utsunomiya branch,15,3,790,5
+OX,Winter,Utsunomiya branch,15,3,804,37
+PM25,Winter,Utsunomiya branch,15,2,507,5.5
+NO2,Winter,Utsunomiya branch,16,3,791,7
+OX,Winter,Utsunomiya branch,16,3,810,35
+PM25,Winter,Utsunomiya branch,16,2,527,6.5
+NO2,Winter,Utsunomiya branch,17,3,793,10
+OX,Winter,Utsunomiya branch,17,3,812,30
+PM25,Winter,Utsunomiya branch,17,2,532,7.5
+NO2,Winter,Utsunomiya branch,18,3,793,10
+OX,Winter,Utsunomiya branch,18,3,812,28
+PM25,Winter,Utsunomiya branch,18,2,528,7.75
+NO2,Winter,Utsunomiya branch,19,3,793,11
+OX,Winter,Utsunomiya branch,19,3,812,26
+PM25,Winter,Utsunomiya branch,19,2,531,7.5
+NO2,Winter,Utsunomiya branch,20,3,793,11
+OX,Winter,Utsunomiya branch,20,3,812,24
+NO2,Winter,Utsunomiya branch,21,3,793,11
+OX,Winter,Utsunomiya branch,21,3,812,22
+PM25,Winter,Utsunomiya branch,21,2,530,6.75
+NO2,Winter,Utsunomiya branch,22,3,793,11
+OX,Winter,Utsunomiya branch,22,3,812,21
+PM25,Winter,Utsunomiya branch,22,2,537,7
+NO2,Winter,Utsunomiya branch,23,3,793,10
+OX,Winter,Utsunomiya branch,23,3,812,21
+PM25,Winter,Utsunomiya branch,23,2,531,7
+NO2,Winter,Utsunomiya branch,0,3,776,9
+PM25,Winter,Utsunomiya branch,20,2,530,6.5
+NO2,Spring,Takasaki branch,0,3,790,6
+OX,Spring,Takasaki branch,0,3,707,34
+NO2,Spring,Takasaki branch,1,3,828,6
+OX,Spring,Takasaki branch,1,3,821,32
+NO2,Spring,Takasaki branch,2,3,828,6
+OX,Spring,Takasaki branch,2,3,821,30
+NO2,Spring,Takasaki branch,3,3,828,6
+OX,Spring,Takasaki branch,3,3,821,28
+NO2,Spring,Takasaki branch,4,3,828,7
+OX,Spring,Takasaki branch,4,3,821,27
+NO2,Spring,Takasaki branch,5,3,828,7
+OX,Spring,Takasaki branch,5,3,821,25
+NO2,Spring,Takasaki branch,6,3,828,7
+OX,Spring,Takasaki branch,6,3,821,27
+NO2,Spring,Takasaki branch,7,3,828,7
+OX,Spring,Takasaki branch,7,3,821,31
+NO2,Spring,Takasaki branch,8,3,828,6.5
+OX,Spring,Takasaki branch,8,3,821,37
+NO2,Spring,Takasaki branch,9,3,817,6
+OX,Spring,Takasaki branch,9,3,810,42
+NO2,Spring,Takasaki branch,10,3,812,5
+OX,Spring,Takasaki branch,10,3,809,47
+NO2,Spring,Takasaki branch,11,3,817,5
+OX,Spring,Takasaki branch,11,3,814,50
+NO2,Spring,Takasaki branch,12,3,823,5
+OX,Spring,Takasaki branch,12,3,819,52
+NO2,Spring,Takasaki branch,13,3,816,5
+OX,Spring,Takasaki branch,13,3,816,54
+NO2,Spring,Takasaki branch,14,3,805,5
+OX,Spring,Takasaki branch,14,3,804,55
+NO2,Spring,Takasaki branch,15,3,805,5
+OX,Spring,Takasaki branch,15,3,804,55
+NO2,Spring,Takasaki branch,16,3,817,5
+OX,Spring,Takasaki branch,16,3,815,54
+NO2,Spring,Takasaki branch,17,3,826,5.5
+OX,Spring,Takasaki branch,17,3,821,52
+NO2,Spring,Takasaki branch,18,3,828,6
+OX,Spring,Takasaki branch,18,3,821,48
+NO2,Spring,Takasaki branch,19,3,828,6
+OX,Spring,Takasaki branch,19,3,821,45
+NO2,Spring,Takasaki branch,20,3,828,6
+OX,Spring,Takasaki branch,20,3,821,43
+NO2,Spring,Takasaki branch,21,3,828,6
+OX,Spring,Takasaki branch,21,3,821,41
+NO2,Spring,Takasaki branch,22,3,828,6
+OX,Spring,Takasaki branch,22,3,821,38
+NO2,Spring,Takasaki branch,23,3,828,6
+OX,Spring,Takasaki branch,23,3,821,35
+NO2,Summer,Takasaki branch,0,3,786,5
+OX,Summer,Takasaki branch,0,3,710,23
+NO2,Summer,Takasaki branch,1,3,828,5
+OX,Summer,Takasaki branch,1,3,828,22
+NO2,Summer,Takasaki branch,2,3,827,5
+OX,Summer,Takasaki branch,2,3,827,19
+NO2,Summer,Takasaki branch,3,3,828,6
+OX,Summer,Takasaki branch,3,3,828,17
+NO2,Summer,Takasaki branch,4,3,828,6
+OX,Summer,Takasaki branch,4,3,828,16
+NO2,Summer,Takasaki branch,5,3,828,6
+OX,Summer,Takasaki branch,5,3,828,15
+NO2,Summer,Takasaki branch,6,3,828,6
+OX,Summer,Takasaki branch,6,3,828,17
+NO2,Summer,Takasaki branch,7,3,828,6
+OX,Summer,Takasaki branch,7,3,828,20.5
+NO2,Summer,Takasaki branch,8,3,827,5
+OX,Summer,Takasaki branch,8,3,827,27
+NO2,Summer,Takasaki branch,9,3,819,5
+OX,Summer,Takasaki branch,9,3,819,35
+NO2,Summer,Takasaki branch,10,3,810,5
+OX,Summer,Takasaki branch,10,3,814,43
+NO2,Summer,Takasaki branch,11,3,814,4
+OX,Summer,Takasaki branch,11,3,821,50
+NO2,Summer,Takasaki branch,12,3,818,4
+OX,Summer,Takasaki branch,12,3,821,52
+NO2,Summer,Takasaki branch,13,3,823,4
+OX,Summer,Takasaki branch,13,3,826,53
+NO2,Summer,Takasaki branch,14,3,803,4
+OX,Summer,Takasaki branch,14,3,812,55
+NO2,Summer,Takasaki branch,15,3,805,4
+OX,Summer,Takasaki branch,15,3,819,55
+NO2,Summer,Takasaki branch,16,3,821,4
+OX,Summer,Takasaki branch,16,3,825,54
+NO2,Summer,Takasaki branch,17,3,823,5
+OX,Summer,Takasaki branch,17,3,825,50
+NO2,Summer,Takasaki branch,18,3,826,5
+OX,Summer,Takasaki branch,18,3,827,44
+NO2,Summer,Takasaki branch,19,3,825,5
+OX,Summer,Takasaki branch,19,3,826,39
+NO2,Summer,Takasaki branch,20,3,827,5
+OX,Summer,Takasaki branch,20,3,828,34
+NO2,Summer,Takasaki branch,21,3,827,5
+OX,Summer,Takasaki branch,21,3,828,30
+NO2,Summer,Takasaki branch,22,3,826,5
+OX,Summer,Takasaki branch,22,3,827,28
+NO2,Summer,Takasaki branch,23,3,827,5
+OX,Summer,Takasaki branch,23,3,828,26
+NO2,Autumn,Takasaki branch,0,3,780,5
+NO2,Autumn,Takasaki branch,1,3,819,5
+OX,Autumn,Takasaki branch,1,3,819,17
+NO2,Autumn,Takasaki branch,2,3,819,5
+OX,Autumn,Takasaki branch,2,3,818,16
+NO2,Autumn,Takasaki branch,3,3,819,6
+OX,Autumn,Takasaki branch,3,3,818,15
+NO2,Autumn,Takasaki branch,4,3,819,6
+OX,Autumn,Takasaki branch,4,3,817,14
+NO2,Autumn,Takasaki branch,5,3,819,7
+OX,Autumn,Takasaki branch,5,3,817,13
+NO2,Autumn,Takasaki branch,6,3,819,7
+OX,Autumn,Takasaki branch,6,3,817,13
+NO2,Autumn,Takasaki branch,7,3,819,7
+OX,Autumn,Takasaki branch,7,3,818,15
+NO2,Autumn,Takasaki branch,8,3,819,6
+OX,Autumn,Takasaki branch,8,3,818,20
+OX,Autumn,Takasaki branch,9,3,807,26
+NO2,Autumn,Takasaki branch,11,3,808,4
+OX,Autumn,Takasaki branch,11,3,803,38
+NO2,Autumn,Takasaki branch,12,3,814,4
+OX,Autumn,Takasaki branch,12,3,808,41
+NO2,Autumn,Takasaki branch,13,3,814,4
+OX,Autumn,Takasaki branch,13,3,807,42
+NO2,Autumn,Takasaki branch,14,3,805,4
+OX,Autumn,Takasaki branch,14,3,804,43
+NO2,Autumn,Takasaki branch,15,3,800,4
+OX,Autumn,Takasaki branch,15,3,801,42
+NO2,Autumn,Takasaki branch,16,3,808,5
+OX,Autumn,Takasaki branch,16,3,808,39
+NO2,Autumn,Takasaki branch,17,3,816,7
+OX,Autumn,Takasaki branch,17,3,815,34
+NO2,Autumn,Takasaki branch,18,3,819,8
+OX,Autumn,Takasaki branch,18,3,817,28
+NO2,Autumn,Takasaki branch,19,3,818,7
+OX,Autumn,Takasaki branch,19,3,816,26
+NO2,Autumn,Takasaki branch,20,3,819,7
+OX,Autumn,Takasaki branch,20,3,817,23
+NO2,Autumn,Takasaki branch,21,3,819,6
+OX,Autumn,Takasaki branch,21,3,817,22
+NO2,Autumn,Takasaki branch,22,3,819,6
+OX,Autumn,Takasaki branch,22,3,817,21
+NO2,Autumn,Takasaki branch,23,3,819,6
+OX,Autumn,Takasaki branch,23,3,818,19
+OX,Autumn,Takasaki branch,0,3,701,18
+NO2,Autumn,Takasaki branch,9,3,807,5
+NO2,Autumn,Takasaki branch,10,3,796,5
+OX,Autumn,Takasaki branch,10,3,792,33
+NO2,Winter,Takasaki branch,0,3,774,7
+OX,Winter,Takasaki branch,0,3,696,26
+NO2,Winter,Takasaki branch,1,3,813,6
+OX,Winter,Takasaki branch,1,3,813,26
+NO2,Winter,Takasaki branch,2,3,813,6
+OX,Winter,Takasaki branch,2,3,813,25
+NO2,Winter,Takasaki branch,3,3,813,6
+OX,Winter,Takasaki branch,3,3,813,25
+NO2,Winter,Takasaki branch,4,3,813,7
+OX,Winter,Takasaki branch,4,3,813,23
+NO2,Winter,Takasaki branch,5,3,813,8
+OX,Winter,Takasaki branch,5,3,813,22
+NO2,Winter,Takasaki branch,6,3,813,10
+OX,Winter,Takasaki branch,6,3,813,21
+NO2,Winter,Takasaki branch,7,3,813,12
+OX,Winter,Takasaki branch,7,3,813,20
+NO2,Winter,Takasaki branch,8,3,813,9
+OX,Winter,Takasaki branch,8,3,813,24
+OX,Winter,Takasaki branch,9,3,808,31
+OX,Winter,Takasaki branch,10,3,794,35
+NO2,Winter,Takasaki branch,11,3,792,3
+OX,Winter,Takasaki branch,11,3,800,38
+NO2,Winter,Takasaki branch,12,3,803,3
+OX,Winter,Takasaki branch,12,3,802,40
+NO2,Winter,Takasaki branch,13,3,811,3
+OX,Winter,Takasaki branch,13,3,811,41
+NO2,Winter,Takasaki branch,14,3,801,3
+OX,Winter,Takasaki branch,14,3,803,41
+NO2,Winter,Takasaki branch,15,3,800,4
+OX,Winter,Takasaki branch,15,3,805,40
+NO2,Winter,Takasaki branch,16,3,805,5
+OX,Winter,Takasaki branch,16,3,807,38
+NO2,Winter,Takasaki branch,17,3,813,6
+OX,Winter,Takasaki branch,17,3,812,35
+NO2,Winter,Takasaki branch,18,3,813,7
+OX,Winter,Takasaki branch,18,3,813,33
+NO2,Winter,Takasaki branch,19,3,813,8
+OX,Winter,Takasaki branch,19,3,813,31
+NO2,Winter,Takasaki branch,20,3,813,8
+OX,Winter,Takasaki branch,20,3,813,29
+NO2,Winter,Takasaki branch,21,3,813,8
+OX,Winter,Takasaki branch,21,3,813,28
+NO2,Winter,Takasaki branch,22,3,813,7
+OX,Winter,Takasaki branch,22,3,813,28
+NO2,Winter,Takasaki branch,23,3,813,7
+OX,Winter,Takasaki branch,23,3,813,27
+NO2,Winter,Takasaki branch,9,3,805,6
+NO2,Winter,Takasaki branch,10,3,788,4
+NO2,Spring,Omiya,0,1,234,7
+OX,Spring,Omiya,0,1,238,36
+NO2,Spring,Omiya,1,1,271,7
+OX,Spring,Omiya,1,1,273,36
+NO2,Spring,Omiya,2,1,273,7
+OX,Spring,Omiya,2,1,273,34
+PM25,Spring,Omiya,2,1,251,7
+NO2,Spring,Omiya,3,1,273,7
+OX,Spring,Omiya,3,1,273,33
+NO2,Spring,Omiya,4,1,273,7
+OX,Spring,Omiya,4,1,273,31
+NO2,Spring,Omiya,5,1,273,9
+OX,Spring,Omiya,5,1,273,27
+NO2,Spring,Omiya,6,1,273,10
+OX,Spring,Omiya,6,1,273,28
+NO2,Spring,Omiya,7,1,273,10
+OX,Spring,Omiya,7,1,273,31
+PM25,Spring,Omiya,7,1,257,9
+NO2,Spring,Omiya,8,1,273,9
+OX,Spring,Omiya,8,1,273,36
+PM25,Spring,Omiya,8,1,258,9
+NO2,Spring,Omiya,9,1,273,8
+OX,Spring,Omiya,9,1,273,41
+NO2,Spring,Omiya,10,1,265,7
+OX,Spring,Omiya,10,1,265,45
+PM25,Spring,Omiya,10,1,257,11
+NO2,Spring,Omiya,11,1,269,7
+OX,Spring,Omiya,11,1,269,48
+PM25,Spring,Omiya,11,1,264,10
+NO2,Spring,Omiya,12,1,272,6
+OX,Spring,Omiya,12,1,270,50
+PM25,Spring,Omiya,12,1,264,10
+NO2,Spring,Omiya,13,1,270,6
+OX,Spring,Omiya,13,1,268,53
+PM25,Spring,Omiya,13,1,260,10
+NO2,Spring,Omiya,14,1,273,7
+OX,Spring,Omiya,14,1,272,53.5
+PM25,Spring,Omiya,14,1,265,10
+NO2,Spring,Omiya,15,1,274,7
+OX,Spring,Omiya,15,1,274,52.5
+PM25,Spring,Omiya,15,1,262,9
+NO2,Spring,Omiya,16,1,274,7
+OX,Spring,Omiya,16,1,274,50
+PM25,Spring,Omiya,16,1,262,9
+NO2,Spring,Omiya,17,1,274,8
+OX,Spring,Omiya,17,1,274,48
+PM25,Spring,Omiya,17,1,260,8
+NO2,Spring,Omiya,18,1,274,8
+OX,Spring,Omiya,18,1,274,46
+PM25,Spring,Omiya,18,1,255,8
+NO2,Spring,Omiya,19,1,274,8
+OX,Spring,Omiya,19,1,274,43
+PM25,Spring,Omiya,19,1,251,8
+NO2,Spring,Omiya,20,1,274,8.5
+OX,Spring,Omiya,20,1,274,42
+PM25,Spring,Omiya,20,1,250,8
+NO2,Spring,Omiya,21,1,274,9
+OX,Spring,Omiya,21,1,274,39.5
+PM25,Spring,Omiya,21,1,246,7
+NO2,Spring,Omiya,22,1,274,8
+OX,Spring,Omiya,22,1,274,38
+PM25,Spring,Omiya,22,1,250,7
+NO2,Spring,Omiya,23,1,274,8
+OX,Spring,Omiya,23,1,274,37
+PM25,Spring,Omiya,23,1,249,7
+PM25,Spring,Omiya,0,1,248,7.5
+PM25,Spring,Omiya,1,1,250,8
+PM25,Spring,Omiya,3,1,249,7
+PM25,Spring,Omiya,4,1,252,8
+PM25,Spring,Omiya,5,1,254,8
+PM25,Spring,Omiya,6,1,253,8
+PM25,Spring,Omiya,9,1,259,10
+NO2,Summer,Omiya,0,1,237,6
+OX,Summer,Omiya,0,1,237,24
+PM25,Summer,Omiya,0,1,237,6
+NO2,Summer,Omiya,1,1,275,6
+OX,Summer,Omiya,1,1,276,21.5
+PM25,Summer,Omiya,1,1,247,6
+NO2,Summer,Omiya,2,1,276,6
+OX,Summer,Omiya,2,1,276,21
+PM25,Summer,Omiya,2,1,241,6
+NO2,Summer,Omiya,3,1,276,7
+OX,Summer,Omiya,3,1,276,20
+PM25,Summer,Omiya,3,1,252,7
+NO2,Summer,Omiya,4,1,276,7
+OX,Summer,Omiya,4,1,276,18
+PM25,Summer,Omiya,4,1,243,7
+NO2,Summer,Omiya,5,1,276,8
+OX,Summer,Omiya,5,1,276,17
+PM25,Summer,Omiya,5,1,253,7
+NO2,Summer,Omiya,6,1,276,8
+OX,Summer,Omiya,6,1,276,19
+NO2,Summer,Omiya,7,1,276,8
+OX,Summer,Omiya,7,1,276,23
+PM25,Summer,Omiya,7,1,257,8
+NO2,Summer,Omiya,8,1,276,7
+OX,Summer,Omiya,8,1,276,30
+PM25,Summer,Omiya,8,1,260,9
+NO2,Summer,Omiya,9,1,276,6
+OX,Summer,Omiya,9,1,276,36
+PM25,Summer,Omiya,9,1,261,11
+NO2,Summer,Omiya,10,1,270,6
+OX,Summer,Omiya,10,1,272,43
+PM25,Summer,Omiya,10,1,260,12
+NO2,Summer,Omiya,11,1,270,6
+OX,Summer,Omiya,11,1,272,49
+PM25,Summer,Omiya,11,1,259,13
+NO2,Summer,Omiya,12,1,274,5
+OX,Summer,Omiya,12,1,276,53
+PM25,Summer,Omiya,12,1,262,13
+NO2,Summer,Omiya,13,1,273,5
+OX,Summer,Omiya,13,1,275,54
+PM25,Summer,Omiya,13,1,263,13
+NO2,Summer,Omiya,14,1,272,5
+OX,Summer,Omiya,14,1,273,54
+PM25,Summer,Omiya,14,1,259,12
+NO2,Summer,Omiya,15,1,275,6
+OX,Summer,Omiya,15,1,276,51
+PM25,Summer,Omiya,15,1,262,11
+NO2,Summer,Omiya,16,1,276,6
+OX,Summer,Omiya,16,1,276,47
+PM25,Summer,Omiya,16,1,260,9
+NO2,Summer,Omiya,17,1,275,6
+OX,Summer,Omiya,17,1,275,43
+PM25,Summer,Omiya,17,1,254,9
+NO2,Summer,Omiya,18,1,276,7
+OX,Summer,Omiya,18,1,276,38.5
+PM25,Summer,Omiya,18,1,249,8
+NO2,Summer,Omiya,19,1,276,7
+OX,Summer,Omiya,19,1,276,34
+PM25,Summer,Omiya,19,1,235,7
+NO2,Summer,Omiya,20,1,276,7
+OX,Summer,Omiya,20,1,276,31
+PM25,Summer,Omiya,20,1,234,6.5
+NO2,Summer,Omiya,21,1,276,7
+OX,Summer,Omiya,21,1,276,28
+PM25,Summer,Omiya,21,1,225,7
+NO2,Summer,Omiya,22,1,276,7
+OX,Summer,Omiya,22,1,276,27
+PM25,Summer,Omiya,22,1,230,6
+NO2,Summer,Omiya,23,1,276,7
+OX,Summer,Omiya,23,1,276,24
+PM25,Summer,Omiya,23,1,230,6
+PM25,Summer,Omiya,6,1,253,7
+NO2,Autumn,Omiya,0,1,234,9
+OX,Autumn,Omiya,0,1,234,20
+NO2,Autumn,Omiya,1,1,273,8
+OX,Autumn,Omiya,1,1,273,20
+PM25,Autumn,Omiya,1,1,248,7
+NO2,Autumn,Omiya,2,1,273,7
+OX,Autumn,Omiya,2,1,273,18
+PM25,Autumn,Omiya,2,1,244,6
+NO2,Autumn,Omiya,3,1,273,8
+OX,Autumn,Omiya,3,1,273,17
+PM25,Autumn,Omiya,3,1,249,6
+NO2,Autumn,Omiya,4,1,273,8
+OX,Autumn,Omiya,4,1,273,16
+NO2,Autumn,Omiya,5,1,273,10
+OX,Autumn,Omiya,5,1,273,14
+PM25,Autumn,Omiya,5,1,250,6
+NO2,Autumn,Omiya,6,1,273,11
+OX,Autumn,Omiya,6,1,273,13
+PM25,Autumn,Omiya,6,1,247,6
+NO2,Autumn,Omiya,7,1,273,10
+OX,Autumn,Omiya,7,1,273,16
+PM25,Autumn,Omiya,7,1,243,7
+NO2,Autumn,Omiya,8,1,273,10
+OX,Autumn,Omiya,8,1,273,20
+PM25,Autumn,Omiya,8,1,251,7
+NO2,Autumn,Omiya,9,1,273,9
+OX,Autumn,Omiya,9,1,273,25
+PM25,Autumn,Omiya,9,1,258,8
+NO2,Autumn,Omiya,10,1,266,7
+OX,Autumn,Omiya,10,1,263,32
+PM25,Autumn,Omiya,10,1,247,8
+NO2,Autumn,Omiya,11,1,267,7
+OX,Autumn,Omiya,11,1,267,36
+PM25,Autumn,Omiya,11,1,254,10
+NO2,Autumn,Omiya,12,1,272,6
+OX,Autumn,Omiya,12,1,269,39
+PM25,Autumn,Omiya,12,1,256,9
+NO2,Autumn,Omiya,13,1,273,6
+OX,Autumn,Omiya,13,1,270,40
+PM25,Autumn,Omiya,13,1,258,8
+NO2,Autumn,Omiya,14,1,272,6
+OX,Autumn,Omiya,14,1,272,40
+PM25,Autumn,Omiya,14,1,255,8
+NO2,Autumn,Omiya,15,1,273,6
+OX,Autumn,Omiya,15,1,273,39
+PM25,Autumn,Omiya,15,1,257,8
+NO2,Autumn,Omiya,16,1,273,8
+OX,Autumn,Omiya,16,1,273,36
+PM25,Autumn,Omiya,16,1,253,7
+NO2,Autumn,Omiya,17,1,273,9
+OX,Autumn,Omiya,17,1,273,31
+PM25,Autumn,Omiya,17,1,253,7
+NO2,Autumn,Omiya,18,1,273,9
+OX,Autumn,Omiya,18,1,273,28
+NO2,Autumn,Omiya,19,1,273,9
+OX,Autumn,Omiya,19,1,273,27
+NO2,Autumn,Omiya,20,1,273,9
+OX,Autumn,Omiya,20,1,273,25
+NO2,Autumn,Omiya,21,1,273,9
+OX,Autumn,Omiya,21,1,273,24
+NO2,Autumn,Omiya,22,1,273,9
+OX,Autumn,Omiya,22,1,273,23
+PM25,Autumn,Omiya,22,1,242,7
+NO2,Autumn,Omiya,23,1,273,9
+OX,Autumn,Omiya,23,1,273,22
+PM25,Autumn,Omiya,23,1,238,7
+PM25,Autumn,Omiya,0,1,239,8
+PM25,Autumn,Omiya,4,1,247,6
+PM25,Autumn,Omiya,18,1,250,7
+PM25,Autumn,Omiya,19,1,240,6.5
+PM25,Autumn,Omiya,20,1,237,7
+PM25,Autumn,Omiya,21,1,240,7
+NO2,Winter,Omiya,0,1,223,11
+OX,Winter,Omiya,0,1,223,25
+NO2,Winter,Omiya,1,1,258,9
+OX,Winter,Omiya,1,1,261,25
+NO2,Winter,Omiya,2,1,261,9
+OX,Winter,Omiya,2,1,261,24
+NO2,Winter,Omiya,3,1,261,9
+OX,Winter,Omiya,3,1,261,23
+NO2,Winter,Omiya,4,1,261,10
+OX,Winter,Omiya,4,1,261,21
+PM25,Winter,Omiya,4,1,226,6
+NO2,Winter,Omiya,5,1,261,12
+OX,Winter,Omiya,5,1,261,20
+NO2,Winter,Omiya,6,1,261,15
+OX,Winter,Omiya,6,1,261,16
+PM25,Winter,Omiya,6,1,233,6
+NO2,Winter,Omiya,7,1,261,17
+OX,Winter,Omiya,7,1,261,16
+NO2,Winter,Omiya,8,1,261,16
+OX,Winter,Omiya,8,1,261,18
+PM25,Winter,Omiya,8,1,237,6
+NO2,Winter,Omiya,9,1,261,14
+OX,Winter,Omiya,9,1,261,22
+NO2,Winter,Omiya,10,1,254,10.5
+OX,Winter,Omiya,10,1,254,28
+NO2,Winter,Omiya,11,1,259,9
+OX,Winter,Omiya,11,1,259,33
+NO2,Winter,Omiya,12,1,260,8
+OX,Winter,Omiya,12,1,259,36
+PM25,Winter,Omiya,12,1,235,7
+NO2,Winter,Omiya,13,1,259,8
+OX,Winter,Omiya,13,1,260,37
+PM25,Winter,Omiya,13,1,242,7
+NO2,Winter,Omiya,14,1,256,8
+OX,Winter,Omiya,14,1,256,37
+PM25,Winter,Omiya,14,1,244,7
+NO2,Winter,Omiya,15,1,260,8
+OX,Winter,Omiya,15,1,260,37
+PM25,Winter,Omiya,15,1,239,6
+NO2,Winter,Omiya,16,1,260,10
+OX,Winter,Omiya,16,1,260,34
+PM25,Winter,Omiya,16,1,237,6
+NO2,Winter,Omiya,17,1,260,13
+OX,Winter,Omiya,17,1,260,31
+PM25,Winter,Omiya,17,1,238,6.5
+NO2,Winter,Omiya,18,1,260,14
+OX,Winter,Omiya,18,1,260,28
+PM25,Winter,Omiya,18,1,231,7
+NO2,Winter,Omiya,19,1,260,15
+OX,Winter,Omiya,19,1,260,25
+PM25,Winter,Omiya,19,1,226,8
+NO2,Winter,Omiya,20,1,260,14
+OX,Winter,Omiya,20,1,260,26
+PM25,Winter,Omiya,20,1,224,8.5
+NO2,Winter,Omiya,21,1,260,13
+OX,Winter,Omiya,21,1,260,26
+PM25,Winter,Omiya,21,1,225,7
+NO2,Winter,Omiya,22,1,260,12
+OX,Winter,Omiya,22,1,260,26
+PM25,Winter,Omiya,22,1,228,7
+NO2,Winter,Omiya,23,1,260,11
+OX,Winter,Omiya,23,1,260,26
+PM25,Winter,Omiya,23,1,229,6
+PM25,Winter,Omiya,0,1,223,6
+PM25,Winter,Omiya,1,1,222,6
+PM25,Winter,Omiya,2,1,232,5.5
+PM25,Winter,Omiya,3,1,224,5
+PM25,Winter,Omiya,5,1,232,5
+PM25,Winter,Omiya,7,1,238,5
+PM25,Winter,Omiya,9,1,231,6
+PM25,Winter,Omiya,10,1,231,6
+PM25,Winter,Omiya,11,1,237,8
+PM25,Spring,Takasaki branch,0,1,276,12
+PM25,Spring,Takasaki branch,1,1,275,11
+PM25,Spring,Takasaki branch,2,1,276,12
+PM25,Spring,Takasaki branch,3,1,275,11
+PM25,Spring,Takasaki branch,4,1,276,11
+PM25,Spring,Takasaki branch,5,1,276,12
+PM25,Spring,Takasaki branch,6,1,276,12
+PM25,Spring,Takasaki branch,7,1,276,11
+PM25,Spring,Takasaki branch,8,1,275,11
+PM25,Spring,Takasaki branch,9,1,273,11
+PM25,Spring,Takasaki branch,10,1,274,11
+PM25,Spring,Takasaki branch,11,1,271,12
+PM25,Spring,Takasaki branch,12,1,273,12
+PM25,Spring,Takasaki branch,13,1,274,12
+PM25,Spring,Takasaki branch,14,1,272,12
+PM25,Spring,Takasaki branch,15,1,271,12
+PM25,Spring,Takasaki branch,16,1,275,12
+PM25,Spring,Takasaki branch,17,1,275,13
+PM25,Spring,Takasaki branch,18,1,275,12
+PM25,Spring,Takasaki branch,19,1,276,12
+PM25,Spring,Takasaki branch,20,1,276,12
+PM25,Spring,Takasaki branch,21,1,276,11
+PM25,Spring,Takasaki branch,22,1,276,11
+PM25,Spring,Takasaki branch,23,1,276,11
+PM25,Summer,Takasaki branch,0,1,257,9
+PM25,Summer,Takasaki branch,1,1,257,9
+PM25,Summer,Takasaki branch,2,1,257,9
+PM25,Summer,Takasaki branch,3,1,257,9
+PM25,Summer,Takasaki branch,4,1,257,9
+PM25,Summer,Takasaki branch,5,1,257,9
+PM25,Summer,Takasaki branch,6,1,257,10
+PM25,Summer,Takasaki branch,7,1,257,11
+PM25,Summer,Takasaki branch,8,1,257,11
+PM25,Summer,Takasaki branch,9,1,256,12
+PM25,Summer,Takasaki branch,10,1,255,12
+PM25,Summer,Takasaki branch,11,1,258,12
+PM25,Summer,Takasaki branch,12,1,258,13
+PM25,Summer,Takasaki branch,13,1,259,12
+PM25,Summer,Takasaki branch,14,1,255,12
+PM25,Summer,Takasaki branch,15,1,255,11
+PM25,Summer,Takasaki branch,16,1,257,11
+PM25,Summer,Takasaki branch,17,1,256,10
+PM25,Summer,Takasaki branch,18,1,257,11
+PM25,Summer,Takasaki branch,19,1,256,10
+PM25,Summer,Takasaki branch,20,1,257,9
+PM25,Summer,Takasaki branch,21,1,257,9
+PM25,Summer,Takasaki branch,22,1,257,9
+PM25,Summer,Takasaki branch,23,1,257,8
+PM25,Autumn,Takasaki branch,0,1,261,9
+PM25,Autumn,Takasaki branch,1,1,260,9
+PM25,Autumn,Takasaki branch,2,1,261,8
+PM25,Autumn,Takasaki branch,3,1,260,8
+PM25,Autumn,Takasaki branch,4,1,261,8
+PM25,Autumn,Takasaki branch,5,1,261,8
+PM25,Autumn,Takasaki branch,6,1,261,8
+PM25,Autumn,Takasaki branch,7,1,261,8
+PM25,Autumn,Takasaki branch,8,1,256,8
+PM25,Autumn,Takasaki branch,9,1,255,8
+PM25,Autumn,Takasaki branch,10,1,253,9
+PM25,Autumn,Takasaki branch,11,1,260,9
+PM25,Autumn,Takasaki branch,12,1,259,9
+PM25,Autumn,Takasaki branch,13,1,260,9
+PM25,Autumn,Takasaki branch,14,1,256,9
+PM25,Autumn,Takasaki branch,15,1,253,9
+PM25,Autumn,Takasaki branch,16,1,259,11
+PM25,Autumn,Takasaki branch,17,1,261,12
+PM25,Autumn,Takasaki branch,18,1,261,11
+PM25,Autumn,Takasaki branch,19,1,260,10.5
+PM25,Autumn,Takasaki branch,20,1,261,10
+PM25,Autumn,Takasaki branch,21,1,261,10
+PM25,Autumn,Takasaki branch,22,1,261,9
+PM25,Autumn,Takasaki branch,23,1,260,9
+PM25,Winter,Takasaki branch,0,1,270,8
+PM25,Winter,Takasaki branch,1,1,269,7
+PM25,Winter,Takasaki branch,2,1,270,7
+PM25,Winter,Takasaki branch,3,1,270,7
+PM25,Winter,Takasaki branch,4,1,270,7
+PM25,Winter,Takasaki branch,5,1,269,7
+PM25,Winter,Takasaki branch,6,1,270,7
+PM25,Winter,Takasaki branch,7,1,270,8
+PM25,Winter,Takasaki branch,8,1,270,8
+PM25,Winter,Takasaki branch,9,1,269,8
+PM25,Winter,Takasaki branch,10,1,264,7
+PM25,Winter,Takasaki branch,11,1,265,6
+PM25,Winter,Takasaki branch,12,1,264,6
+PM25,Winter,Takasaki branch,13,1,267,6
+PM25,Winter,Takasaki branch,14,1,264,7
+PM25,Winter,Takasaki branch,15,1,265,8
+PM25,Winter,Takasaki branch,16,1,267,9
+PM25,Winter,Takasaki branch,17,1,270,9
+PM25,Winter,Takasaki branch,18,1,270,8
+PM25,Winter,Takasaki branch,19,1,270,9
+PM25,Winter,Takasaki branch,20,1,269,8
+PM25,Winter,Takasaki branch,21,1,270,8
+PM25,Winter,Takasaki branch,22,1,269,8
+PM25,Winter,Takasaki branch,23,1,270,8
+NO2,Spring,Tokyo core,0,3,683,8
+OX,Spring,Tokyo core,0,3,686,39
+PM25,Spring,Tokyo core,0,3,810,8
+NO2,Spring,Tokyo core,1,3,817,7
+OX,Spring,Tokyo core,1,3,826,39
+PM25,Spring,Tokyo core,1,3,811,8
+NO2,Spring,Tokyo core,2,3,817,7
+OX,Spring,Tokyo core,2,3,826,38.5
+PM25,Spring,Tokyo core,2,3,814,8
+NO2,Spring,Tokyo core,3,3,817,7
+OX,Spring,Tokyo core,3,3,826,37
+PM25,Spring,Tokyo core,3,3,812,8
+NO2,Spring,Tokyo core,4,3,817,8
+OX,Spring,Tokyo core,4,3,826,36
+PM25,Spring,Tokyo core,4,3,812,8
+NO2,Spring,Tokyo core,5,3,817,9
+OX,Spring,Tokyo core,5,3,826,34
+PM25,Spring,Tokyo core,5,3,812,8
+NO2,Spring,Tokyo core,6,3,817,11
+OX,Spring,Tokyo core,6,3,826,34
+PM25,Spring,Tokyo core,6,3,804,8
+NO2,Spring,Tokyo core,7,3,817,11
+OX,Spring,Tokyo core,7,3,826,35
+PM25,Spring,Tokyo core,7,3,802,9
+NO2,Spring,Tokyo core,8,3,798,11
+OX,Spring,Tokyo core,8,3,807,37
+PM25,Spring,Tokyo core,8,3,797,9
+NO2,Spring,Tokyo core,9,3,783,12
+OX,Spring,Tokyo core,9,3,802,40
+PM25,Spring,Tokyo core,9,3,796,9
+NO2,Spring,Tokyo core,10,3,780,11
+OX,Spring,Tokyo core,10,3,793,43
+PM25,Spring,Tokyo core,10,3,796,10
+NO2,Spring,Tokyo core,11,3,791,11
+OX,Spring,Tokyo core,11,3,804,46
+PM25,Spring,Tokyo core,11,3,796,11
+NO2,Spring,Tokyo core,12,3,797,10
+OX,Spring,Tokyo core,12,3,808,49
+PM25,Spring,Tokyo core,12,3,808,11
+NO2,Spring,Tokyo core,13,3,803,10
+OX,Spring,Tokyo core,13,3,810,52
+PM25,Spring,Tokyo core,13,3,806,11
+NO2,Spring,Tokyo core,14,3,802,10
+OX,Spring,Tokyo core,14,3,811,51
+PM25,Spring,Tokyo core,14,3,799,11
+NO2,Spring,Tokyo core,15,3,813,10
+OX,Spring,Tokyo core,15,3,822,51
+PM25,Spring,Tokyo core,15,3,810,11
+NO2,Spring,Tokyo core,16,3,819,10
+OX,Spring,Tokyo core,16,3,826,50
+PM25,Spring,Tokyo core,16,3,813,11
+NO2,Spring,Tokyo core,17,3,819,10
+OX,Spring,Tokyo core,17,3,827,47
+PM25,Spring,Tokyo core,17,3,814,10
+NO2,Spring,Tokyo core,18,3,819,10
+OX,Spring,Tokyo core,18,3,827,44
+PM25,Spring,Tokyo core,18,3,813,10
+NO2,Spring,Tokyo core,19,3,819,10
+OX,Spring,Tokyo core,19,3,827,43
+PM25,Spring,Tokyo core,19,3,816,9.5
+NO2,Spring,Tokyo core,20,3,819,10.5
+OX,Spring,Tokyo core,20,3,827,41
+PM25,Spring,Tokyo core,20,3,813,9
+NO2,Spring,Tokyo core,21,3,819,11
+OX,Spring,Tokyo core,21,3,827,41
+PM25,Spring,Tokyo core,21,3,814,9
+NO2,Spring,Tokyo core,22,3,819,10
+OX,Spring,Tokyo core,22,3,827,40
+PM25,Spring,Tokyo core,22,3,814,9
+NO2,Spring,Tokyo core,23,3,819,9
+OX,Spring,Tokyo core,23,3,827,40
+PM25,Spring,Tokyo core,23,3,812,9
+NO2,Summer,Tokyo core,0,3,692,8
+OX,Summer,Tokyo core,0,3,693,23
+PM25,Summer,Tokyo core,0,3,818,7
+NO2,Summer,Tokyo core,1,3,828,7
+OX,Summer,Tokyo core,1,3,828,23
+PM25,Summer,Tokyo core,1,3,818,7
+NO2,Summer,Tokyo core,2,3,828,7
+OX,Summer,Tokyo core,2,3,828,23
+PM25,Summer,Tokyo core,2,3,818,7
+NO2,Summer,Tokyo core,3,3,828,7
+OX,Summer,Tokyo core,3,3,828,22
+PM25,Summer,Tokyo core,3,3,818,7
+NO2,Summer,Tokyo core,4,3,828,7.5
+OX,Summer,Tokyo core,4,3,828,20
+PM25,Summer,Tokyo core,4,3,818,7
+NO2,Summer,Tokyo core,5,3,828,8.5
+OX,Summer,Tokyo core,5,3,828,20
+PM25,Summer,Tokyo core,5,3,818,7
+NO2,Summer,Tokyo core,6,3,827,9
+OX,Summer,Tokyo core,6,3,827,21
+PM25,Summer,Tokyo core,6,3,817,7
+NO2,Summer,Tokyo core,7,3,828,9
+OX,Summer,Tokyo core,7,3,828,25
+PM25,Summer,Tokyo core,7,3,818,8
+NO2,Summer,Tokyo core,8,3,809,10
+OX,Summer,Tokyo core,8,3,808,29
+PM25,Summer,Tokyo core,8,3,806,10
+NO2,Summer,Tokyo core,9,3,799,12
+OX,Summer,Tokyo core,9,3,804,32
+PM25,Summer,Tokyo core,9,3,806,11
+NO2,Summer,Tokyo core,10,3,788,12
+OX,Summer,Tokyo core,10,3,808,38
+PM25,Summer,Tokyo core,10,3,801,11
+NO2,Summer,Tokyo core,11,3,797,12
+OX,Summer,Tokyo core,11,3,811,44
+PM25,Summer,Tokyo core,11,3,804,11
+NO2,Summer,Tokyo core,12,3,814,11
+OX,Summer,Tokyo core,12,3,826,48
+PM25,Summer,Tokyo core,12,3,811,11
+NO2,Summer,Tokyo core,13,3,816,10
+OX,Summer,Tokyo core,13,3,820,49
+PM25,Summer,Tokyo core,13,3,808,12
+NO2,Summer,Tokyo core,14,3,814,10
+OX,Summer,Tokyo core,14,3,818,47
+PM25,Summer,Tokyo core,14,3,809,11
+NO2,Summer,Tokyo core,15,3,816,10
+OX,Summer,Tokyo core,15,3,821,46
+PM25,Summer,Tokyo core,15,3,813,10
+NO2,Summer,Tokyo core,16,3,824,10
+OX,Summer,Tokyo core,16,3,827,41
+PM25,Summer,Tokyo core,16,3,815,9
+NO2,Summer,Tokyo core,17,3,828,10
+OX,Summer,Tokyo core,17,3,828,36.5
+PM25,Summer,Tokyo core,17,3,818,9
+NO2,Summer,Tokyo core,18,3,828,11
+OX,Summer,Tokyo core,18,3,828,33
+PM25,Summer,Tokyo core,18,3,817,8
+NO2,Summer,Tokyo core,19,3,828,11
+OX,Summer,Tokyo core,19,3,828,28
+PM25,Summer,Tokyo core,19,3,818,8
+NO2,Summer,Tokyo core,20,3,828,10
+OX,Summer,Tokyo core,20,3,828,26
+PM25,Summer,Tokyo core,20,3,817,8
+NO2,Summer,Tokyo core,21,3,828,9.5
+OX,Summer,Tokyo core,21,3,828,24.5
+PM25,Summer,Tokyo core,21,3,818,8
+NO2,Summer,Tokyo core,22,3,828,9
+OX,Summer,Tokyo core,22,3,828,24
+PM25,Summer,Tokyo core,22,3,818,8
+NO2,Summer,Tokyo core,23,3,828,8.5
+OX,Summer,Tokyo core,23,3,828,22
+PM25,Summer,Tokyo core,23,3,818,8
+PM25,Autumn,Tokyo core,0,3,803,6.5
+NO2,Autumn,Tokyo core,1,3,809,8
+OX,Autumn,Tokyo core,1,3,813,23
+PM25,Autumn,Tokyo core,1,3,804,6
+NO2,Autumn,Tokyo core,2,3,809,9
+OX,Autumn,Tokyo core,2,3,813,23
+PM25,Autumn,Tokyo core,2,3,805,6
+NO2,Autumn,Tokyo core,3,3,809,8
+OX,Autumn,Tokyo core,3,3,812,23
+PM25,Autumn,Tokyo core,3,3,804,6
+NO2,Autumn,Tokyo core,4,3,809,8
+OX,Autumn,Tokyo core,4,3,811,22
+PM25,Autumn,Tokyo core,4,3,801,6
+NO2,Autumn,Tokyo core,5,3,809,9
+OX,Autumn,Tokyo core,5,3,813,21
+PM25,Autumn,Tokyo core,5,3,804,6
+NO2,Autumn,Tokyo core,6,3,809,11
+OX,Autumn,Tokyo core,6,3,812,19
+PM25,Autumn,Tokyo core,6,3,800,6
+NO2,Autumn,Tokyo core,7,3,809,13
+OX,Autumn,Tokyo core,7,3,813,19
+PM25,Autumn,Tokyo core,7,3,803,7
+NO2,Autumn,Tokyo core,8,3,800,13
+OX,Autumn,Tokyo core,8,3,802,21
+PM25,Autumn,Tokyo core,8,3,799,10
+NO2,Autumn,Tokyo core,9,3,781,12
+OX,Autumn,Tokyo core,9,3,786,26
+PM25,Autumn,Tokyo core,9,3,793,9
+NO2,Autumn,Tokyo core,10,3,768,12
+OX,Autumn,Tokyo core,10,3,776,30.5
+PM25,Autumn,Tokyo core,10,3,789,9
+NO2,Autumn,Tokyo core,11,3,771,12
+OX,Autumn,Tokyo core,11,3,780,34
+PM25,Autumn,Tokyo core,11,3,779,8
+NO2,Autumn,Tokyo core,12,3,781,11
+OX,Autumn,Tokyo core,12,3,795,37
+PM25,Autumn,Tokyo core,12,3,798,9
+NO2,Autumn,Tokyo core,13,3,792,11
+OX,Autumn,Tokyo core,13,3,802,39
+PM25,Autumn,Tokyo core,13,3,802,8
+NO2,Autumn,Tokyo core,14,3,794,11
+OX,Autumn,Tokyo core,14,3,804,38
+PM25,Autumn,Tokyo core,14,3,799,8
+NO2,Autumn,Tokyo core,15,3,801,12
+OX,Autumn,Tokyo core,15,3,808,37
+PM25,Autumn,Tokyo core,15,3,807,7.5
+NO2,Autumn,Tokyo core,16,3,806,11
+OX,Autumn,Tokyo core,16,3,812,36
+PM25,Autumn,Tokyo core,16,3,804,7
+NO2,Autumn,Tokyo core,17,3,809,11
+OX,Autumn,Tokyo core,17,3,813,32
+PM25,Autumn,Tokyo core,17,3,803,7
+NO2,Autumn,Tokyo core,18,3,809,11
+OX,Autumn,Tokyo core,18,3,813,30
+NO2,Autumn,Tokyo core,19,3,809,11
+OX,Autumn,Tokyo core,19,3,813,28
+PM25,Autumn,Tokyo core,19,3,804,7
+NO2,Autumn,Tokyo core,20,3,809,10
+OX,Autumn,Tokyo core,20,3,813,27
+PM25,Autumn,Tokyo core,20,3,808,7
+NO2,Autumn,Tokyo core,21,3,809,10
+OX,Autumn,Tokyo core,21,3,813,26
+PM25,Autumn,Tokyo core,21,3,805,7
+NO2,Autumn,Tokyo core,22,3,809,10
+OX,Autumn,Tokyo core,22,3,813,26
+PM25,Autumn,Tokyo core,22,3,807,7
+NO2,Autumn,Tokyo core,23,3,809,10
+OX,Autumn,Tokyo core,23,3,813,25
+PM25,Autumn,Tokyo core,23,3,807,7
+NO2,Autumn,Tokyo core,0,3,673,9
+OX,Autumn,Tokyo core,0,3,677,24
+PM25,Autumn,Tokyo core,18,3,802,7
+NO2,Winter,Tokyo core,0,3,670,11
+OX,Winter,Tokyo core,0,3,667,28
+PM25,Winter,Tokyo core,0,3,793,7
+NO2,Winter,Tokyo core,1,3,803,11
+OX,Winter,Tokyo core,1,3,803,27
+PM25,Winter,Tokyo core,1,3,797,6
+NO2,Winter,Tokyo core,2,3,803,10
+OX,Winter,Tokyo core,2,3,803,27
+PM25,Winter,Tokyo core,2,3,791,6
+NO2,Winter,Tokyo core,3,3,803,10
+OX,Winter,Tokyo core,3,3,803,28
+PM25,Winter,Tokyo core,3,3,795,5
+NO2,Winter,Tokyo core,4,3,803,10
+OX,Winter,Tokyo core,4,3,803,27
+PM25,Winter,Tokyo core,4,3,795,5
+NO2,Winter,Tokyo core,5,3,803,11
+OX,Winter,Tokyo core,5,3,803,27
+PM25,Winter,Tokyo core,5,3,791,5
+NO2,Winter,Tokyo core,6,3,803,14
+OX,Winter,Tokyo core,6,3,803,23
+PM25,Winter,Tokyo core,6,3,797,6
+NO2,Winter,Tokyo core,7,3,803,18
+OX,Winter,Tokyo core,7,3,803,21
+PM25,Winter,Tokyo core,7,3,785,6
+NO2,Winter,Tokyo core,8,3,793,18
+OX,Winter,Tokyo core,8,3,788,22
+PM25,Winter,Tokyo core,8,3,731,6
+NO2,Winter,Tokyo core,9,3,781,16
+OX,Winter,Tokyo core,9,3,785,25
+PM25,Winter,Tokyo core,9,3,785,6
+NO2,Winter,Tokyo core,10,3,768,13
+OX,Winter,Tokyo core,10,3,771,29
+PM25,Winter,Tokyo core,10,3,776,7
+NO2,Winter,Tokyo core,11,3,766,13
+OX,Winter,Tokyo core,11,3,776,32
+PM25,Winter,Tokyo core,11,3,772,8
+NO2,Winter,Tokyo core,12,3,780,11
+OX,Winter,Tokyo core,12,3,784,35.5
+PM25,Winter,Tokyo core,12,3,789,7
+NO2,Winter,Tokyo core,13,3,784,13
+OX,Winter,Tokyo core,13,3,787,36
+PM25,Winter,Tokyo core,13,3,794,8
+NO2,Winter,Tokyo core,14,3,786,14
+OX,Winter,Tokyo core,14,3,787,37
+PM25,Winter,Tokyo core,14,3,792,8
+NO2,Winter,Tokyo core,15,3,796,13
+OX,Winter,Tokyo core,15,3,794,36
+PM25,Winter,Tokyo core,15,3,796,8
+NO2,Winter,Tokyo core,16,3,802,14
+OX,Winter,Tokyo core,16,3,801,34
+PM25,Winter,Tokyo core,16,3,799,7
+NO2,Winter,Tokyo core,17,3,804,15
+OX,Winter,Tokyo core,17,3,803,31
+PM25,Winter,Tokyo core,17,3,790,8
+NO2,Winter,Tokyo core,18,3,804,15
+OX,Winter,Tokyo core,18,3,803,29
+PM25,Winter,Tokyo core,18,3,794,7
+NO2,Winter,Tokyo core,19,3,804,16
+OX,Winter,Tokyo core,19,3,803,27
+PM25,Winter,Tokyo core,19,3,793,8
+NO2,Winter,Tokyo core,20,3,804,15
+OX,Winter,Tokyo core,20,3,803,28
+PM25,Winter,Tokyo core,20,3,792,7
+NO2,Winter,Tokyo core,21,3,804,14
+OX,Winter,Tokyo core,21,3,803,28
+PM25,Winter,Tokyo core,21,3,798,7
+NO2,Winter,Tokyo core,22,3,804,14
+OX,Winter,Tokyo core,22,3,803,27
+PM25,Winter,Tokyo core,22,3,796,7
+NO2,Winter,Tokyo core,23,3,804,13
+OX,Winter,Tokyo core,23,3,803,27
+PM25,Winter,Tokyo core,23,3,799,6
+NO2,Spring,Other trunk,0,3,828,9
+OX,Spring,Other trunk,0,3,828,38
+NO2,Spring,Other trunk,1,3,828,8
+OX,Spring,Other trunk,1,3,828,37
+NO2,Spring,Other trunk,2,3,828,8
+OX,Spring,Other trunk,2,3,828,35.5
+NO2,Spring,Other trunk,3,3,828,8
+OX,Spring,Other trunk,3,3,828,34
+NO2,Spring,Other trunk,4,3,828,9
+OX,Spring,Other trunk,4,3,827,32.5
+NO2,Spring,Other trunk,5,3,828,11
+OX,Spring,Other trunk,5,3,827,29
+NO2,Spring,Other trunk,6,3,828,12.5
+OX,Spring,Other trunk,6,3,828,30
+NO2,Spring,Other trunk,7,3,828,12
+OX,Spring,Other trunk,7,3,828,32
+NO2,Spring,Other trunk,8,3,828,12
+OX,Spring,Other trunk,8,3,828,36
+NO2,Spring,Other trunk,9,3,822,13
+OX,Spring,Other trunk,9,3,818,38
+NO2,Spring,Other trunk,10,3,802,13
+OX,Spring,Other trunk,10,3,810,41
+NO2,Spring,Other trunk,11,3,808,12
+OX,Spring,Other trunk,11,3,815,44
+NO2,Spring,Other trunk,12,3,784,11
+OX,Spring,Other trunk,12,3,803,46
+NO2,Spring,Other trunk,13,3,791,11
+OX,Spring,Other trunk,13,3,813,48
+NO2,Spring,Other trunk,14,3,821,10
+OX,Spring,Other trunk,14,3,824,49
+NO2,Spring,Other trunk,15,3,824,9.5
+OX,Spring,Other trunk,15,3,823,48
+NO2,Spring,Other trunk,16,3,828,8
+OX,Spring,Other trunk,16,3,826,47
+NO2,Spring,Other trunk,17,3,828,9
+OX,Spring,Other trunk,17,3,827,46
+NO2,Spring,Other trunk,18,3,828,9
+OX,Spring,Other trunk,18,3,828,45
+NO2,Spring,Other trunk,19,3,828,10
+OX,Spring,Other trunk,19,3,828,42
+NO2,Spring,Other trunk,20,3,828,10
+OX,Spring,Other trunk,20,3,828,41
+NO2,Spring,Other trunk,21,3,828,10
+OX,Spring,Other trunk,21,3,828,40
+NO2,Spring,Other trunk,22,3,828,10
+OX,Spring,Other trunk,22,3,828,39
+NO2,Spring,Other trunk,23,3,828,9
+OX,Spring,Other trunk,23,3,828,38
+NO2,Summer,Other trunk,0,3,828,6.5
+OX,Summer,Other trunk,0,3,828,22.5
+NO2,Summer,Other trunk,1,3,828,7
+OX,Summer,Other trunk,1,3,828,22
+NO2,Summer,Other trunk,2,3,828,7
+OX,Summer,Other trunk,2,3,828,21
+NO2,Summer,Other trunk,3,3,828,7
+OX,Summer,Other trunk,3,3,828,20
+NO2,Summer,Other trunk,4,3,828,8
+OX,Summer,Other trunk,4,3,828,17.5
+NO2,Summer,Other trunk,5,3,828,9
+OX,Summer,Other trunk,5,3,828,17
+NO2,Summer,Other trunk,6,3,828,10
+OX,Summer,Other trunk,6,3,828,19
+NO2,Summer,Other trunk,7,3,828,10
+OX,Summer,Other trunk,7,3,828,23
+NO2,Summer,Other trunk,8,3,828,10
+OX,Summer,Other trunk,8,3,828,26
+NO2,Summer,Other trunk,9,3,821,12
+OX,Summer,Other trunk,9,3,825,30
+NO2,Summer,Other trunk,10,3,782,11
+OX,Summer,Other trunk,10,3,804,34
+NO2,Summer,Other trunk,11,3,803,11
+OX,Summer,Other trunk,11,3,822,39
+NO2,Summer,Other trunk,12,3,790,9
+OX,Summer,Other trunk,12,3,820,42
+NO2,Summer,Other trunk,13,3,793,8
+OX,Summer,Other trunk,13,3,814,43
+NO2,Summer,Other trunk,14,3,821,8
+OX,Summer,Other trunk,14,3,823,44
+NO2,Summer,Other trunk,15,3,822,7
+OX,Summer,Other trunk,15,3,826,43
+NO2,Summer,Other trunk,16,3,826,6
+OX,Summer,Other trunk,16,3,828,38.5
+NO2,Summer,Other trunk,17,3,828,6
+OX,Summer,Other trunk,17,3,828,37
+NO2,Summer,Other trunk,18,3,828,6
+OX,Summer,Other trunk,18,3,828,32.5
+NO2,Summer,Other trunk,19,3,828,6
+OX,Summer,Other trunk,19,3,828,29.5
+NO2,Summer,Other trunk,20,3,828,7
+OX,Summer,Other trunk,20,3,828,28.5
+NO2,Summer,Other trunk,21,3,828,7
+OX,Summer,Other trunk,21,3,828,25
+NO2,Summer,Other trunk,22,3,828,7
+OX,Summer,Other trunk,22,3,828,24
+NO2,Summer,Other trunk,23,3,828,7
+OX,Summer,Other trunk,23,3,828,23
+NO2,Autumn,Other trunk,0,3,819,9
+OX,Autumn,Other trunk,0,3,819,22
+NO2,Autumn,Other trunk,1,3,819,9
+OX,Autumn,Other trunk,1,3,819,21
+NO2,Autumn,Other trunk,2,3,819,9
+OX,Autumn,Other trunk,2,3,819,20
+NO2,Autumn,Other trunk,3,3,819,9
+OX,Autumn,Other trunk,3,3,819,20
+NO2,Autumn,Other trunk,4,3,819,9
+OX,Autumn,Other trunk,4,3,819,18
+NO2,Autumn,Other trunk,5,3,819,11
+OX,Autumn,Other trunk,5,3,819,17
+NO2,Autumn,Other trunk,6,3,819,12
+OX,Autumn,Other trunk,6,3,819,15
+NO2,Autumn,Other trunk,7,3,819,12
+OX,Autumn,Other trunk,7,3,819,18
+NO2,Autumn,Other trunk,8,3,818,12
+OX,Autumn,Other trunk,8,3,818,22
+NO2,Autumn,Other trunk,9,3,805,11
+OX,Autumn,Other trunk,9,3,811,26
+NO2,Autumn,Other trunk,10,3,784,11
+OX,Autumn,Other trunk,10,3,810,30
+NO2,Autumn,Other trunk,11,3,794,11
+OX,Autumn,Other trunk,11,3,806,33
+NO2,Autumn,Other trunk,12,3,778,10
+OX,Autumn,Other trunk,12,3,804,35
+NO2,Autumn,Other trunk,13,3,787,10
+OX,Autumn,Other trunk,13,3,806,37
+NO2,Autumn,Other trunk,14,3,803,11
+OX,Autumn,Other trunk,14,3,809,37
+NO2,Autumn,Other trunk,15,3,814,11
+OX,Autumn,Other trunk,15,3,812,36
+NO2,Autumn,Other trunk,16,3,815,11
+OX,Autumn,Other trunk,16,3,816,32
+NO2,Autumn,Other trunk,17,3,819,11
+OX,Autumn,Other trunk,17,3,819,30
+NO2,Autumn,Other trunk,18,3,819,12
+OX,Autumn,Other trunk,18,3,819,28
+NO2,Autumn,Other trunk,19,3,819,11
+OX,Autumn,Other trunk,19,3,819,26
+NO2,Autumn,Other trunk,20,3,819,12
+OX,Autumn,Other trunk,20,3,819,25
+NO2,Autumn,Other trunk,21,3,819,11
+OX,Autumn,Other trunk,21,3,819,24
+NO2,Autumn,Other trunk,22,3,819,11
+OX,Autumn,Other trunk,22,3,819,23
+NO2,Autumn,Other trunk,23,3,819,9
+OX,Autumn,Other trunk,23,3,819,23
+NO2,Winter,Other trunk,0,3,813,13
+OX,Winter,Other trunk,0,3,813,24
+NO2,Winter,Other trunk,1,3,813,12
+OX,Winter,Other trunk,1,3,813,24
+NO2,Winter,Other trunk,2,3,813,11
+OX,Winter,Other trunk,2,3,813,23
+NO2,Winter,Other trunk,3,3,813,10
+OX,Winter,Other trunk,3,3,813,23
+NO2,Winter,Other trunk,4,3,813,11
+OX,Winter,Other trunk,4,3,813,22
+NO2,Winter,Other trunk,5,3,813,14
+OX,Winter,Other trunk,5,3,813,19
+NO2,Winter,Other trunk,6,3,813,18
+OX,Winter,Other trunk,6,3,813,15
+NO2,Winter,Other trunk,7,3,813,19
+OX,Winter,Other trunk,7,3,813,15
+NO2,Winter,Other trunk,8,3,813,18
+OX,Winter,Other trunk,8,3,813,18
+NO2,Winter,Other trunk,9,3,803,16
+OX,Winter,Other trunk,9,3,806,23
+OX,Winter,Other trunk,10,3,803,28
+NO2,Winter,Other trunk,11,3,789,12
+OX,Winter,Other trunk,11,3,806,31
+NO2,Winter,Other trunk,12,3,775,13
+OX,Winter,Other trunk,12,3,801,32
+NO2,Winter,Other trunk,13,3,773,13
+OX,Winter,Other trunk,13,3,803,34
+NO2,Winter,Other trunk,14,3,801,13
+OX,Winter,Other trunk,14,3,807,34
+NO2,Winter,Other trunk,15,3,807,14
+OX,Winter,Other trunk,15,3,809,33
+NO2,Winter,Other trunk,16,3,812,15
+OX,Winter,Other trunk,16,3,812,31
+NO2,Winter,Other trunk,17,3,813,16
+OX,Winter,Other trunk,17,3,813,28
+NO2,Winter,Other trunk,18,3,813,16
+OX,Winter,Other trunk,18,3,813,26
+NO2,Winter,Other trunk,19,3,813,16
+OX,Winter,Other trunk,19,3,813,25
+NO2,Winter,Other trunk,20,3,813,15
+OX,Winter,Other trunk,20,3,813,25
+NO2,Winter,Other trunk,21,3,813,15
+OX,Winter,Other trunk,21,3,813,25
+NO2,Winter,Other trunk,22,3,813,15
+OX,Winter,Other trunk,22,3,813,25
+NO2,Winter,Other trunk,23,3,813,14
+OX,Winter,Other trunk,23,3,813,24
+NO2,Winter,Other trunk,10,3,785,13
+PM25,Spring,Other trunk,0,2,533,7.5
+PM25,Spring,Other trunk,1,2,540,7.5
+PM25,Spring,Other trunk,2,2,538,7.5
+PM25,Spring,Other trunk,3,2,537,7.5
+PM25,Spring,Other trunk,4,2,536,8
+PM25,Spring,Other trunk,5,2,540,8
+PM25,Spring,Other trunk,6,2,541,7.5
+PM25,Spring,Other trunk,7,2,537,8
+PM25,Spring,Other trunk,8,2,532,7.5
+PM25,Spring,Other trunk,9,2,533,8.5
+PM25,Spring,Other trunk,10,2,527,9.25
+PM25,Spring,Other trunk,11,2,530,10
+PM25,Spring,Other trunk,12,2,522,10
+PM25,Spring,Other trunk,13,2,506,9.5
+PM25,Spring,Other trunk,14,2,527,9.5
+PM25,Spring,Other trunk,15,2,539,9.5
+PM25,Spring,Other trunk,16,2,543,10
+PM25,Spring,Other trunk,17,2,540,9
+PM25,Spring,Other trunk,18,2,543,8.5
+PM25,Spring,Other trunk,19,2,542,8.5
+PM25,Spring,Other trunk,20,2,541,8.5
+PM25,Spring,Other trunk,21,2,541,8
+PM25,Spring,Other trunk,22,2,542,8
+PM25,Spring,Other trunk,23,2,543,7.5
+PM25,Summer,Other trunk,0,2,544,7
+PM25,Summer,Other trunk,1,2,546,6.5
+PM25,Summer,Other trunk,2,2,544,7
+PM25,Summer,Other trunk,3,2,544,7
+PM25,Summer,Other trunk,4,2,542,7
+PM25,Summer,Other trunk,5,2,545,7
+PM25,Summer,Other trunk,6,2,546,7
+PM25,Summer,Other trunk,7,2,546,7.5
+PM25,Summer,Other trunk,8,2,546,8.5
+PM25,Summer,Other trunk,9,2,544,9
+PM25,Summer,Other trunk,10,2,529,10
+PM25,Summer,Other trunk,11,2,532,10.5
+PM25,Summer,Other trunk,12,2,527,9.5
+PM25,Summer,Other trunk,13,2,519,9.5
+PM25,Summer,Other trunk,14,2,540,9.5
+PM25,Summer,Other trunk,15,2,541,9
+PM25,Summer,Other trunk,16,2,544,8.5
+PM25,Summer,Other trunk,17,2,543,7.5
+PM25,Summer,Other trunk,18,2,547,7.5
+PM25,Summer,Other trunk,19,2,546,7.5
+PM25,Summer,Other trunk,20,2,544,7.5
+PM25,Summer,Other trunk,21,2,547,7.5
+PM25,Summer,Other trunk,22,2,545,6.5
+PM25,Summer,Other trunk,23,2,545,6.5
+PM25,Autumn,Other trunk,0,2,532,6.25
+PM25,Autumn,Other trunk,1,2,534,6.5
+PM25,Autumn,Other trunk,2,2,531,6
+PM25,Autumn,Other trunk,3,2,530,6.5
+PM25,Autumn,Other trunk,4,2,526,6
+PM25,Autumn,Other trunk,5,2,534,6
+PM25,Autumn,Other trunk,6,2,531,6
+PM25,Autumn,Other trunk,7,2,530,6.5
+PM25,Autumn,Other trunk,8,2,521,6
+PM25,Autumn,Other trunk,9,2,520,7
+PM25,Autumn,Other trunk,10,2,507,7.5
+PM25,Autumn,Other trunk,11,2,518,7.5
+PM25,Autumn,Other trunk,12,2,507,7.5
+PM25,Autumn,Other trunk,13,2,513,8
+PM25,Autumn,Other trunk,14,2,522,8
+PM25,Autumn,Other trunk,15,2,530,8
+PM25,Autumn,Other trunk,16,2,535,7
+PM25,Autumn,Other trunk,17,2,533,7
+PM25,Autumn,Other trunk,18,2,531,7
+PM25,Autumn,Other trunk,19,2,534,6.5
+PM25,Autumn,Other trunk,20,2,529,6.5
+PM25,Autumn,Other trunk,21,2,537,7
+PM25,Autumn,Other trunk,22,2,531,7
+PM25,Autumn,Other trunk,23,2,531,6.5
+PM25,Winter,Other trunk,0,2,514,5.5
+PM25,Winter,Other trunk,1,2,509,5.5
+PM25,Winter,Other trunk,2,2,505,5.5
+PM25,Winter,Other trunk,3,2,509,5
+PM25,Winter,Other trunk,4,2,508,5
+PM25,Winter,Other trunk,5,2,517,5.25
+PM25,Winter,Other trunk,6,2,515,5.5
+PM25,Winter,Other trunk,7,2,524,5.5
+PM25,Winter,Other trunk,8,2,473,5.5
+PM25,Winter,Other trunk,9,2,476,6
+PM25,Winter,Other trunk,10,2,470,5.5
+PM25,Winter,Other trunk,13,2,490,6.5
+PM25,Winter,Other trunk,14,2,522,6
+PM25,Winter,Other trunk,15,2,533,7
+PM25,Winter,Other trunk,16,2,520,7
+PM25,Winter,Other trunk,17,2,525,6
+PM25,Winter,Other trunk,18,2,530,6
+PM25,Winter,Other trunk,19,2,520,6.5
+PM25,Winter,Other trunk,20,2,530,6.5
+PM25,Winter,Other trunk,21,2,516,6
+PM25,Winter,Other trunk,22,2,524,6
+PM25,Winter,Other trunk,23,2,527,5.5
+PM25,Winter,Other trunk,11,2,466,5.5
+PM25,Winter,Other trunk,12,2,481,6
+NO2,Spring,Shonan coast,0,5,1371,6
+OX,Spring,Shonan coast,0,5,1378,37
+PM25,Spring,Shonan coast,0,4,1057,7
+NO2,Spring,Shonan coast,1,5,1379,6
+OX,Spring,Shonan coast,1,5,1378,36
+PM25,Spring,Shonan coast,1,4,1070,7
+NO2,Spring,Shonan coast,2,5,1379,6
+OX,Spring,Shonan coast,2,5,1378,34.5
+PM25,Spring,Shonan coast,2,4,1067,7
+NO2,Spring,Shonan coast,3,5,1378,6
+OX,Spring,Shonan coast,3,5,1378,33
+PM25,Spring,Shonan coast,3,4,1059,7
+NO2,Spring,Shonan coast,4,5,1379,6
+OX,Spring,Shonan coast,4,5,1378,31
+PM25,Spring,Shonan coast,4,4,1060,7
+NO2,Spring,Shonan coast,5,5,1379,7
+OX,Spring,Shonan coast,5,5,1378,29
+PM25,Spring,Shonan coast,5,4,1061,7.5
+NO2,Spring,Shonan coast,6,5,1379,9
+OX,Spring,Shonan coast,6,5,1378,28
+PM25,Spring,Shonan coast,6,4,1060,7.5
+NO2,Spring,Shonan coast,7,5,1379,10
+OX,Spring,Shonan coast,7,5,1378,32.5
+PM25,Spring,Shonan coast,7,4,1067,8
+NO2,Spring,Shonan coast,8,5,1343,8
+OX,Spring,Shonan coast,8,5,1344,38
+NO2,Spring,Shonan coast,9,5,1369,7
+OX,Spring,Shonan coast,9,5,1370,42.5
+PM25,Spring,Shonan coast,9,4,1059,8
+NO2,Spring,Shonan coast,10,5,1323,6
+OX,Spring,Shonan coast,10,5,1337,46
+PM25,Spring,Shonan coast,10,4,1038,8.5
+NO2,Spring,Shonan coast,11,5,1296,6
+OX,Spring,Shonan coast,11,5,1313,49
+PM25,Spring,Shonan coast,11,4,1044,8.5
+NO2,Spring,Shonan coast,12,5,1309,5
+OX,Spring,Shonan coast,12,5,1332,51
+PM25,Spring,Shonan coast,12,4,1048,8.75
+NO2,Spring,Shonan coast,13,5,1342,5
+OX,Spring,Shonan coast,13,5,1355,53
+PM25,Spring,Shonan coast,13,4,1065,8.5
+NO2,Spring,Shonan coast,14,5,1366,5
+OX,Spring,Shonan coast,14,5,1363,54
+PM25,Spring,Shonan coast,14,4,1064,8.5
+NO2,Spring,Shonan coast,15,5,1374,4
+OX,Spring,Shonan coast,15,5,1371,54
+PM25,Spring,Shonan coast,15,4,1078,8.5
+NO2,Spring,Shonan coast,16,5,1375,5
+OX,Spring,Shonan coast,16,5,1376,53.5
+PM25,Spring,Shonan coast,16,4,1070,8.5
+NO2,Spring,Shonan coast,17,5,1378,5
+OX,Spring,Shonan coast,17,5,1377,52
+PM25,Spring,Shonan coast,17,4,1066,9
+NO2,Spring,Shonan coast,18,5,1377,6
+OX,Spring,Shonan coast,18,5,1376,48
+PM25,Spring,Shonan coast,18,4,1071,9
+NO2,Spring,Shonan coast,19,5,1377,6
+OX,Spring,Shonan coast,19,5,1376,45.5
+PM25,Spring,Shonan coast,19,4,1065,8.5
+NO2,Spring,Shonan coast,20,5,1378,7
+OX,Spring,Shonan coast,20,5,1378,44
+PM25,Spring,Shonan coast,20,4,1072,8.5
+NO2,Spring,Shonan coast,21,5,1378,7
+OX,Spring,Shonan coast,21,5,1377,42
+PM25,Spring,Shonan coast,21,4,1062,7.5
+NO2,Spring,Shonan coast,22,5,1379,7
+OX,Spring,Shonan coast,22,5,1377,41
+PM25,Spring,Shonan coast,22,4,1071,7.5
+NO2,Spring,Shonan coast,23,5,1379,6
+OX,Spring,Shonan coast,23,5,1378,39
+PM25,Spring,Shonan coast,23,4,1067,7.5
+PM25,Spring,Shonan coast,8,4,1037,8
+NO2,Summer,Shonan coast,0,5,1284,4
+OX,Summer,Shonan coast,0,5,1377,25
+PM25,Summer,Shonan coast,0,4,1050,7
+NO2,Summer,Shonan coast,1,5,1317,4.5
+OX,Summer,Shonan coast,1,5,1377,23
+PM25,Summer,Shonan coast,1,4,1067,7
+NO2,Summer,Shonan coast,2,5,1317,5
+OX,Summer,Shonan coast,2,5,1376,21.5
+PM25,Summer,Shonan coast,2,4,1071,7
+NO2,Summer,Shonan coast,3,5,1317,5
+OX,Summer,Shonan coast,3,5,1376,19
+PM25,Summer,Shonan coast,3,4,1071,7
+NO2,Summer,Shonan coast,4,5,1316,5
+OX,Summer,Shonan coast,4,5,1375,17
+PM25,Summer,Shonan coast,4,4,1065,7.5
+NO2,Summer,Shonan coast,5,5,1317,6
+OX,Summer,Shonan coast,5,5,1376,16
+PM25,Summer,Shonan coast,5,4,1063,7.5
+NO2,Summer,Shonan coast,6,5,1317,6
+OX,Summer,Shonan coast,6,5,1376,18
+PM25,Summer,Shonan coast,6,4,1066,8
+NO2,Summer,Shonan coast,7,5,1317,6
+OX,Summer,Shonan coast,7,5,1376,22.5
+PM25,Summer,Shonan coast,7,4,1079,8
+NO2,Summer,Shonan coast,8,5,1285,5
+OX,Summer,Shonan coast,8,5,1344,28
+PM25,Summer,Shonan coast,8,4,1061,9
+NO2,Summer,Shonan coast,9,5,1298,5
+OX,Summer,Shonan coast,9,5,1366,34
+PM25,Summer,Shonan coast,9,4,1074,9.25
+NO2,Summer,Shonan coast,10,5,1261,4
+OX,Summer,Shonan coast,10,5,1335,38
+PM25,Summer,Shonan coast,10,4,1048,9
+NO2,Summer,Shonan coast,11,5,1235,4
+OX,Summer,Shonan coast,11,5,1325,42
+PM25,Summer,Shonan coast,11,4,1060,9.5
+NO2,Summer,Shonan coast,12,5,1246,3
+OX,Summer,Shonan coast,12,5,1336,43.5
+PM25,Summer,Shonan coast,12,4,1065,9
+NO2,Summer,Shonan coast,13,5,1272,3
+OX,Summer,Shonan coast,13,5,1345,45
+PM25,Summer,Shonan coast,13,4,1073,9
+NO2,Summer,Shonan coast,14,5,1297,3
+OX,Summer,Shonan coast,14,5,1365,46
+PM25,Summer,Shonan coast,14,4,1063,9
+NO2,Summer,Shonan coast,15,5,1314,3
+OX,Summer,Shonan coast,15,5,1376,45
+PM25,Summer,Shonan coast,15,4,1071,9
+NO2,Summer,Shonan coast,16,5,1315,3
+OX,Summer,Shonan coast,16,5,1375,44
+PM25,Summer,Shonan coast,16,4,1068,8.5
+NO2,Summer,Shonan coast,17,5,1316,3
+OX,Summer,Shonan coast,17,5,1377,41
+PM25,Summer,Shonan coast,17,4,1069,8
+NO2,Summer,Shonan coast,18,5,1316,4
+OX,Summer,Shonan coast,18,5,1377,38
+PM25,Summer,Shonan coast,18,4,1056,8
+NO2,Summer,Shonan coast,19,5,1315,4
+OX,Summer,Shonan coast,19,5,1377,34
+PM25,Summer,Shonan coast,19,4,1053,7.5
+NO2,Summer,Shonan coast,20,5,1317,4
+OX,Summer,Shonan coast,20,5,1378,31
+PM25,Summer,Shonan coast,20,4,1052,7.5
+NO2,Summer,Shonan coast,21,5,1317,4
+OX,Summer,Shonan coast,21,5,1378,29.5
+PM25,Summer,Shonan coast,21,4,1055,7.5
+NO2,Summer,Shonan coast,22,5,1317,4
+OX,Summer,Shonan coast,22,5,1378,26
+PM25,Summer,Shonan coast,22,4,1055,7.5
+NO2,Summer,Shonan coast,23,5,1317,4
+OX,Summer,Shonan coast,23,5,1378,25.5
+PM25,Summer,Shonan coast,23,4,1055,7
+NO2,Autumn,Shonan coast,0,5,1356,7
+OX,Autumn,Shonan coast,0,5,1352,22.5
+PM25,Autumn,Shonan coast,0,4,1030,6
+NO2,Autumn,Shonan coast,1,5,1360,7
+OX,Autumn,Shonan coast,1,5,1359,21
+PM25,Autumn,Shonan coast,1,4,1045,5.5
+NO2,Autumn,Shonan coast,2,5,1360,7
+OX,Autumn,Shonan coast,2,5,1359,21
+PM25,Autumn,Shonan coast,2,4,1041,6
+NO2,Autumn,Shonan coast,3,5,1360,7
+OX,Autumn,Shonan coast,3,5,1359,19
+PM25,Autumn,Shonan coast,3,4,1036,5.5
+NO2,Autumn,Shonan coast,4,5,1360,7
+OX,Autumn,Shonan coast,4,5,1359,16.5
+PM25,Autumn,Shonan coast,4,4,1038,5.5
+NO2,Autumn,Shonan coast,5,5,1360,8
+OX,Autumn,Shonan coast,5,5,1359,15
+PM25,Autumn,Shonan coast,5,4,1049,5.5
+NO2,Autumn,Shonan coast,6,5,1360,10
+OX,Autumn,Shonan coast,6,5,1359,15
+PM25,Autumn,Shonan coast,6,4,1045,6
+NO2,Autumn,Shonan coast,7,5,1360,9
+OX,Autumn,Shonan coast,7,5,1359,17
+PM25,Autumn,Shonan coast,7,4,1026,6.25
+NO2,Autumn,Shonan coast,8,5,1327,9
+OX,Autumn,Shonan coast,8,5,1326,22
+PM25,Autumn,Shonan coast,8,4,1018,7
+NO2,Autumn,Shonan coast,9,5,1350,7
+OX,Autumn,Shonan coast,9,5,1352,28
+PM25,Autumn,Shonan coast,9,4,1051,6.5
+NO2,Autumn,Shonan coast,10,5,1301,6
+OX,Autumn,Shonan coast,10,5,1316,33
+PM25,Autumn,Shonan coast,10,4,1030,6.5
+NO2,Autumn,Shonan coast,11,5,1272,5
+OX,Autumn,Shonan coast,11,5,1295,37
+PM25,Autumn,Shonan coast,11,4,1019,6.5
+NO2,Autumn,Shonan coast,12,5,1286,5
+OX,Autumn,Shonan coast,12,5,1310,40
+PM25,Autumn,Shonan coast,12,4,1041,6.5
+NO2,Autumn,Shonan coast,13,5,1319,5
+OX,Autumn,Shonan coast,13,5,1328,41
+PM25,Autumn,Shonan coast,13,4,1053,6.75
+NO2,Autumn,Shonan coast,15,5,1353,6
+OX,Autumn,Shonan coast,15,5,1351,40
+PM25,Autumn,Shonan coast,15,4,1055,7
+NO2,Autumn,Shonan coast,16,5,1359,7
+OX,Autumn,Shonan coast,16,5,1358,37
+PM25,Autumn,Shonan coast,16,4,1059,7
+NO2,Autumn,Shonan coast,17,5,1360,8
+OX,Autumn,Shonan coast,17,5,1359,32
+PM25,Autumn,Shonan coast,17,4,1049,6.5
+NO2,Autumn,Shonan coast,18,5,1360,9
+OX,Autumn,Shonan coast,18,5,1359,29
+PM25,Autumn,Shonan coast,18,4,1022,6.5
+NO2,Autumn,Shonan coast,19,5,1360,9
+OX,Autumn,Shonan coast,19,5,1359,27
+PM25,Autumn,Shonan coast,19,4,1035,6.5
+NO2,Autumn,Shonan coast,20,5,1360,9
+OX,Autumn,Shonan coast,20,5,1359,26
+PM25,Autumn,Shonan coast,20,4,1042,6.5
+NO2,Autumn,Shonan coast,21,5,1360,9
+OX,Autumn,Shonan coast,21,5,1359,25
+PM25,Autumn,Shonan coast,21,4,1034,6.5
+NO2,Autumn,Shonan coast,22,5,1360,8
+OX,Autumn,Shonan coast,22,5,1359,23
+PM25,Autumn,Shonan coast,22,4,1044,6.25
+NO2,Autumn,Shonan coast,23,5,1360,7
+OX,Autumn,Shonan coast,23,5,1359,23
+PM25,Autumn,Shonan coast,23,4,1043,5.5
+NO2,Autumn,Shonan coast,14,5,1343,5
+OX,Autumn,Shonan coast,14,5,1342,42
+PM25,Autumn,Shonan coast,14,4,1049,7
+NO2,Winter,Shonan coast,0,5,1337,13
+OX,Winter,Shonan coast,0,5,1329,23
+PM25,Winter,Shonan coast,0,4,1003,4.5
+NO2,Winter,Shonan coast,1,5,1350,13
+OX,Winter,Shonan coast,1,5,1350,21
+PM25,Winter,Shonan coast,1,4,995,4.5
+NO2,Winter,Shonan coast,2,5,1350,12
+OX,Winter,Shonan coast,2,5,1350,21
+NO2,Winter,Shonan coast,3,5,1350,12
+OX,Winter,Shonan coast,3,5,1350,20
+NO2,Winter,Shonan coast,4,5,1350,13
+OX,Winter,Shonan coast,4,5,1350,19
+PM25,Winter,Shonan coast,4,4,1014,4.5
+NO2,Winter,Shonan coast,5,5,1350,14
+OX,Winter,Shonan coast,5,5,1350,17
+NO2,Winter,Shonan coast,6,5,1350,17
+OX,Winter,Shonan coast,6,5,1350,12
+NO2,Winter,Shonan coast,7,5,1350,19
+OX,Winter,Shonan coast,7,5,1350,12
+PM25,Winter,Shonan coast,7,4,1008,5.5
+NO2,Winter,Shonan coast,8,5,1320,17
+OX,Winter,Shonan coast,8,5,1320,16
+PM25,Winter,Shonan coast,8,4,993,6.5
+NO2,Winter,Shonan coast,9,5,1332,13
+OX,Winter,Shonan coast,9,5,1336,25
+PM25,Winter,Shonan coast,9,4,973,5.5
+NO2,Winter,Shonan coast,10,5,1287,10
+OX,Winter,Shonan coast,10,5,1300,31
+PM25,Winter,Shonan coast,10,4,975,5.5
+NO2,Winter,Shonan coast,11,5,1266,8
+OX,Winter,Shonan coast,11,5,1283,35
+PM25,Winter,Shonan coast,11,4,958,4.5
+NO2,Winter,Shonan coast,12,5,1288,6
+OX,Winter,Shonan coast,12,5,1320,38.5
+PM25,Winter,Shonan coast,12,4,993,4
+NO2,Winter,Shonan coast,13,5,1305,6
+OX,Winter,Shonan coast,13,5,1321,39
+PM25,Winter,Shonan coast,13,4,1007,4.25
+NO2,Winter,Shonan coast,14,5,1333,6
+OX,Winter,Shonan coast,14,5,1340,40
+PM25,Winter,Shonan coast,14,4,1034,4.5
+NO2,Winter,Shonan coast,15,5,1342,7
+OX,Winter,Shonan coast,15,5,1346,40
+PM25,Winter,Shonan coast,15,4,1041,4.5
+NO2,Winter,Shonan coast,16,5,1346,9
+OX,Winter,Shonan coast,16,5,1346,36
+PM25,Winter,Shonan coast,16,4,1039,5
+NO2,Winter,Shonan coast,17,5,1350,12
+OX,Winter,Shonan coast,17,5,1350,31.5
+PM25,Winter,Shonan coast,17,4,1037,6
+NO2,Winter,Shonan coast,18,5,1350,14
+OX,Winter,Shonan coast,18,5,1350,27
+PM25,Winter,Shonan coast,18,4,1036,6
+NO2,Winter,Shonan coast,19,5,1350,15
+OX,Winter,Shonan coast,19,5,1350,24
+PM25,Winter,Shonan coast,19,4,1036,6.25
+NO2,Winter,Shonan coast,20,5,1350,15
+OX,Winter,Shonan coast,20,5,1350,23.5
+PM25,Winter,Shonan coast,20,4,1026,6.5
+NO2,Winter,Shonan coast,21,5,1350,14
+OX,Winter,Shonan coast,21,5,1350,24
+PM25,Winter,Shonan coast,21,4,1020,6
+NO2,Winter,Shonan coast,22,5,1350,14
+OX,Winter,Shonan coast,22,5,1350,24
+PM25,Winter,Shonan coast,22,4,1012,5
+NO2,Winter,Shonan coast,23,5,1350,14
+OX,Winter,Shonan coast,23,5,1350,23
+PM25,Winter,Shonan coast,23,4,1014,4.5
+PM25,Winter,Shonan coast,2,4,999,4.5
+PM25,Winter,Shonan coast,3,4,987,4.5
+PM25,Winter,Shonan coast,5,4,1011,4.5
+PM25,Winter,Shonan coast,6,4,1007,5

@@ -1,0 +1,16 @@
+file_code,pollutant,unit_expected,unit,scale
+01,SO2,PPB,ppb,1
+02,NO,PPB,ppb,1
+03,NO2,PPB,ppb,1
+04,NOX,PPB,ppb,1
+05,CO,0.1PPM,ppm,0.1
+06,OX,PPB,ppb,1
+10,SPM,UG/M3,ug/m3,1
+12,PM25,UG/M3,ug/m3,1
+21,WD,16DIRC,degree,1
+22,WS,0.1M/S,m/s,0.1
+23,TEMP,0.1'C,degC,0.1
+24,HUM,%,percent,1
+25,SUN,0.01MJ,MJ/m2,0.01
+26,RAIN,MM,mm/h,1
+42,O3,PPB,ppb,1

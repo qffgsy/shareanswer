@@ -1,0 +1,23 @@
+﻿topic,pollutant,algorithm,cohort,sample_scope,full_n,cohort_n,full_clusters,cohort_clusters,cohort_noise,ari,ari_no_noise
+A,OX,Kmeans shape,typical_proxy,all eligible A station-days,16285,15317,2,2,0,0.991542171424459,0.991542171424459
+A,OX,Kmeans raw_level,typical_proxy,all eligible A station-days,16285,15317,2,2,0,0.983614082836539,0.983614082836539
+A,OX,Kmeans shape,typical_proxy_narrow,all eligible A station-days,16285,15329,2,2,0,0.985020486608668,0.985020486608668
+A,OX,Kmeans raw_level,typical_proxy_narrow,all eligible A station-days,16285,15329,2,2,0,0.983368046791935,0.983368046791935
+A,NO2,Kmeans shape,typical_proxy,all eligible A station-days,16146,15181,2,2,0,0.993422840743428,0.993422840743428
+A,NO2,Kmeans raw_level,typical_proxy,all eligible A station-days,16146,15181,2,2,0,0.983883473294283,0.983883473294283
+A,NO2,Kmeans shape,typical_proxy_narrow,all eligible A station-days,16146,15191,2,2,0,0.993427166919921,0.993427166919921
+A,NO2,Kmeans raw_level,typical_proxy_narrow,all eligible A station-days,16146,15191,2,2,0,0.983893766231144,0.983893766231144
+A,PM25,Kmeans shape,typical_proxy,all eligible A station-days,10296,9731,2,2,0,0.996303459659026,0.996303459659026
+A,PM25,Kmeans raw_level,typical_proxy,all eligible A station-days,10296,9731,2,2,0,0.970500911080888,0.970500911080888
+A,PM25,Kmeans shape,typical_proxy_narrow,all eligible A station-days,10296,9731,2,2,0,0.996303459659026,0.996303459659026
+A,PM25,Kmeans raw_level,typical_proxy_narrow,all eligible A station-days,10296,9731,2,2,0,0.970500911080888,0.970500911080888
+B,OX/NO2/SPM,Kmeans,typical_proxy,same stratified B benchmark,2160,2022,3,3,0,0.985223420879734,0.985223420879734
+B,OX/NO2/SPM,Ward,typical_proxy,same stratified B benchmark,2160,2022,2,2,0,-0.0834942749935009,-0.0834942749935009
+B,OX/NO2/SPM,DBSCAN,typical_proxy,same stratified B benchmark,2160,2022,2,2,0.0415430267062315,0.951134857889721,1
+B,OX/NO2/SPM,Kmeans,typical_proxy_narrow,same stratified B benchmark,2160,2024,3,3,0,0.985238400832061,0.985238400832061
+B,OX/NO2/SPM,Ward,typical_proxy_narrow,same stratified B benchmark,2160,2024,2,2,0,0.594013711624736,0.594013711624736
+B,OX/NO2/SPM,DBSCAN,typical_proxy_narrow,same stratified B benchmark,2160,2024,2,2,0.041501976284585,0.96331930546848,1
+B,OX/NO2/SPM,Kmeans,typical_proxy,all eligible B station-days,19292,18223,3,3,0,0.964408567438937,0.964408567438937
+B,OX/NO2/SPM,DBSCAN,typical_proxy,all eligible B station-days,19292,18223,3,4,0.0571256104922351,0.959357747514818,1
+B,OX/NO2/SPM,Kmeans,typical_proxy_narrow,all eligible B station-days,19292,18235,3,3,0,0.965110008072852,0.965110008072852
+B,OX/NO2/SPM,DBSCAN,typical_proxy_narrow,all eligible B station-days,19292,18235,3,4,0.0571976967370441,0.95942169960082,1

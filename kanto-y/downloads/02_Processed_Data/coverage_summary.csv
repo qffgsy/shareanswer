@@ -1,0 +1,7 @@
+﻿stage,radius_km,denominator,nodes,rate,trunk,northwest,northeast,omiya,geography_ok
+geographic,5,18,18,1,12,3,3,TRUE,TRUE
+effective_hourly,5,18,17,0.944444444444444,12,2,3,TRUE,TRUE
+AB_common,5,18,14,0.777777777777778,11,0,3,TRUE,FALSE
+geographic,10,18,18,1,12,3,3,TRUE,TRUE
+effective_hourly,10,18,18,1,12,3,3,TRUE,TRUE
+AB_common,10,18,18,1,12,3,3,TRUE,TRUE

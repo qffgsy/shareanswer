@@ -1,0 +1,7 @@
+event_id,category,start,end,node_ids,scope_basis,description,source_url,source_url_secondary
+HND23,road,2023-05-27,2023-06-10,08|09,川崎—品川沿线代表区段,高速1号羽田线大師橋施工双向封闭；运营方实测周边国道15号等交通集中与拥堵增加,https://www.shutoko.co.jp/news/press-update/update/2023/06/10-haneda-line-lift/,https://www.shutoko.co.jp/company/interview/~/media/pdf/responsive/corporate/company/interview/2023/0927_shiryo.pdf
+OFU23,rail,2023-08-05,2023-08-05,04|05|06,邻近大船事故区段节点,21:24起东海道线等停驶；扩大地理影响范围未经证实,https://www.jreast.co.jp/press/2023/20231005_ho01.pdf,
+SNOW24,road,2024-02-05,2024-02-06,07|08|09|10|11,首都高覆盖的临海及核心节点区域代理,首都圈降雪期间首都高部分路段长时间封闭；天气和交通同步,https://www.shutoko.co.jp/news/press-update/press/2024/02/20-countermeasures/,
+NANKAI24,rail,2024-08-08,2024-08-15,01|02,大磯至熱海的样带交集,地震临时信息期间东海道线限速；按最保守稳定重叠节点；端点天为部分时段,https://www.jreast.co.jp/info/2024/20240809_ho01.pdf,https://www.mlit.go.jp/common/001759286.pdf
+KAN24,road,2024-08-30,2024-09-09,02|03,秦野及伊势原交通影响的邻近沿海代理节点,国道246号塌方封闭与高速免费绕行；不等于两个测定局旁车流均改变,https://www.c-nexco.co.jp/corporate/pressroom/news_release/6175.html,https://www.c-nexco.co.jp/corporate/pressroom/news_release/6174.html
+JFE23,production_transition,2023-09-16,2023-09-16,08,川崎节点区域事件,京浜地区炼铁炼钢上工序和热轧设备停产；其他下游仍继续；敏感窗口代码预设前后7天,https://www.city.kawasaki.jp/590/cmsfiles/contents/0000154/154441/shityoucomment.pdf,https://www.city.kawasaki.jp/280/cmsfiles/contents/0000139/139420/siryouissiki.pdf

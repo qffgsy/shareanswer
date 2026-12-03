@@ -1,0 +1,26 @@
+<!doctype html>
+<html lang="zh-CN">
+<head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><meta name="theme-color" content="#2a180e">
+<meta name="description" content="使用站点与日期关联两个专题，再按季节、空间分段和可用气象条件解释共同变化。">
+<title>综合分析 · KANTO-Y | ShareAnswer</title>
+<link rel="icon" href="../nnu-emblem.png"><link rel="stylesheet" href="../station.css"><link rel="stylesheet" href="../air-quality-research/study.css"><link rel="stylesheet" href="kanto-y.css">
+<script defer src="actual-data.js"></script><script defer src="kanto-y.js"></script></head>
+<body class="ky-study" data-page="integrated"><a class="study-skip" href="#main">跳至正文</a>
+<header class="site-header"><div class="header-inner wrap"><a class="identity study-identity" href="../index.html#papers"><img src="../nnu-emblem.png" width="50" height="52" alt=""><span><strong>ShareAnswer</strong><small>返回课程首页</small></span></a><p class="study-local">课程研究成果</p></div></header>
+<nav class="study-nav" aria-label="KANTO-Y 研究导航"><div class="wrap"><a href="index.html">研究总览</a><a href="map.html">Y 形研究地图</a><a href="diurnal.html">专题 A</a><a href="machine-learning.html">专题 B</a><a href="integrated.html" aria-current="page">综合分析</a><a href="methods.html">方法与数据</a><a href="learning.html">互动学习</a><a href="downloads.html">成果下载</a></div></nav>
+<section class="study-top" aria-labelledby="page-title"><div class="wrap"><div><p class="study-kicker">环境大数据分析 · KANTO-Y</p><h1 id="page-title" class="study-title">沿海、都市核心与双支线的时空分异</h1><p class="study-subtitle">使用站点与日期关联两个专题，再按季节、空间分段和可用气象条件解释共同变化。</p></div></div></section>
+<main id="main" class="study-main wrap" tabindex="-1"><section class="study-section ky-branch-feature" aria-labelledby="branch-evidence-title">
+  <h2 class="study-h2" id="branch-evidence-title">从湘南到大宫，再比较两条支线</h2>
+  <p>左图沿共用主轴转向高崎，右图转向宇都宫。并排查看 Ox 的距离—小时剖面时，先找两图共有的沿海与东京区段，再分别看过了大宫之后的变化。</p>
+  <div class="ky-branch-figures" data-evidence="C02_OX_northwest.png C02_OX_northeast.png"></div>
+  <p>在夏季、同日期且同为南风来向的有效配对中，高崎和宇都宫方向的峰时中位数分别比沿海晚 1.50 和 0.75 小时。两个方向的四分位范围均跨过零。峰时差提供了进一步检查风场和区域输送的线索。</p>
+</section>
+<section class="study-section"><h2 class="study-h2">日内形态与多污染物组合</h2>
+<p>按测定局和 JST 日期连接专题 A、B，记录匹配样本与行百分比的分母。两专题可能共享污染物，关联可受到共同输入影响。</p>
+<div id="topic-results" data-group="C"></div><div id="topic-figures" data-group="C"></div><div id="topic-downloads" data-group="C"></div></section>
+<section class="study-section"><h2 class="study-h2">城市运行日期的敏感性</h2><p>对照全部质控合格日与剔除预先标注事件的普通运行代理子集。解释比较时同时核对样本量、站点、季节及事件所在区段。<a href="methods.html#operations">查看日期标注规则</a></p><p id="operations-findings" hidden></p><div id="operations-sensitivity"></div></section>
+<section class="study-section"><h2 class="study-h2">风场与输送假设</h2>
+<p>海风、边界层与区域输送是解释日变化与空间分异的候选机制。结合风速风向、温度、相同日期和缺测情况比较两个方向，保留传播机制的其他解释。</p><div id="wind-peak-offsets"></div></section>
+</main>
+<footer class="site-footer"><div class="wrap footer"><div><strong>ShareAnswer</strong><p>环境大数据分析课程研究 · 课程研究成果</p></div><div class="footer-links"><a href="../index.html#papers">课程大屏</a><a href="../air-quality-research/index.html">此前空气质量聚类研究</a></div></div></footer>
+</body></html>

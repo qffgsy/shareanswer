@@ -1,0 +1,54 @@
+<!doctype html>
+<html lang="zh-CN">
+<head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><meta name="theme-color" content="#2a180e">
+<meta name="description" content="沿东海道线从湘南海岸进入东京，经大宫分赴两个内陆方向。小组在 18 个铁路节点附近查找大气监测站，比较污染峰时、日内曲线与多污染物组合。">
+<title>研究总览 · KANTO-Y | ShareAnswer</title>
+<link rel="icon" href="../nnu-emblem.png"><link rel="stylesheet" href="../station.css"><link rel="stylesheet" href="../air-quality-research/study.css"><link rel="stylesheet" href="kanto-y.css">
+<script defer src="actual-data.js"></script><script defer src="kanto-y.js"></script></head>
+<body class="ky-study" data-page="index"><a class="study-skip" href="#main">跳至正文</a>
+<header class="site-header"><div class="header-inner wrap"><a class="identity study-identity" href="../index.html#papers"><img src="../nnu-emblem.png" width="50" height="52" alt=""><span><strong>ShareAnswer</strong><small>返回课程首页</small></span></a><p class="study-local">课程研究成果</p></div></header>
+<nav class="study-nav" aria-label="KANTO-Y 研究导航"><div class="wrap"><a href="index.html" aria-current="page">研究总览</a><a href="map.html">Y 形研究地图</a><a href="diurnal.html">专题 A</a><a href="machine-learning.html">专题 B</a><a href="integrated.html">综合分析</a><a href="methods.html">方法与数据</a><a href="learning.html">互动学习</a><a href="downloads.html">成果下载</a></div></nav>
+<section class="study-top" aria-labelledby="page-title"><div class="wrap ky-hero-layout"><div><p class="study-kicker">东海道线起笔 · 环境大数据分析</p><h1 id="page-title" class="study-title">KANTO-Y｜关东平原 <wbr><span>Y 形城市走廊</span>大气污染研究</h1><p class="study-subtitle">沿东海道线从湘南海岸进入东京，经大宫分赴两个内陆方向。小组在 18 个铁路节点附近查找大气监测站，比较污染峰时、日内曲线与多污染物组合。</p></div><figure class="ky-route-diagram">
+  <svg viewBox="0 0 430 205" width="430" height="205" role="img" aria-labelledby="route-title">
+    <title id="route-title">研究地理轴从湘南经东京到大宫，再分往高崎和宇都宫</title>
+    <path class="ky-route-main" d="M24 107H290"/>
+    <path class="ky-route-west" d="M290 107l49-58h75"/>
+    <path class="ky-route-east" d="M290 107l49 59h75"/>
+    <circle cx="25" cy="107" r="5"/><circle cx="145" cy="107" r="5"/>
+    <circle class="ky-route-junction" cx="290" cy="107" r="8"/>
+    <circle cx="409" cy="49" r="5"/><circle cx="409" cy="166" r="5"/>
+    <text x="24" y="86">湘南沿海</text><text x="145" y="86" text-anchor="middle">东京核心区</text>
+    <text x="286" y="84" text-anchor="end">大宫</text>
+    <text x="409" y="30" text-anchor="end">高崎方向</text>
+    <text x="409" y="150" text-anchor="end">宇都宫方向</text>
+    <text class="ky-route-secondary" x="24" y="136">东海道线</text>
+    <text class="ky-route-secondary" x="145" y="136">上野东京线</text>
+  </svg>
+  <figcaption>地理采样轴示意 · 配色灵感来自 JR 东日本</figcaption>
+</figure></div></section>
+<main id="main" class="study-main wrap" tabindex="-1"><section class="study-section ky-map-feature" aria-labelledby="route-inspiration">
+  <div class="ky-feature-copy">
+    <h2 class="study-h2" id="route-inspiration">从东海道线出发</h2>
+    <p>东海道线把小田原一带、湘南沿海与横滨、东京串在同一条通勤轴上。列车经上野东京线到大宫，再向高崎线和宇都宫线两个方向延伸。这一条共用主轴和两条内陆支线给了小组 Y 形取样的灵感。</p>
+    <p>沿海到都市核心提供对照，两个内陆方向则可在同一时间口径下比较峰时与风向。铁路在研究中用来固定站点和测量车站至监测站的距离。污染峰是否沿走廊先后出现，须依观测和气象条件判断。</p>
+    <p><a href="map.html">查看大宫分岔与监测站配对</a></p>
+  </div>
+  <div id="overview-map"></div>
+</section>
+<section class="study-section" aria-labelledby="overview-coverage-title">
+<h2 class="study-h2" id="overview-coverage-title">18 个节点，经过三道覆盖检查</h2>
+<p>先看车站附近有没有一般局，再核查小时数据是否有效，最后检查两专题共用的站点日。这样能看出为什么地理上可配对的节点，在正式分析中仍可能缺席。</p>
+<div id="overview-coverage" aria-live="polite"></div>
+<p id="overview-status" class="study-callout"></p>
+<p id="overview-study" hidden></p>
+<a href="map.html">查看各节点与测定局</a>
+</section>
+<div class="study-jumps" aria-label="研究专题">
+  <a href="diurnal.html"><strong>专题 A · 一天里的峰谷</strong><span>从 24 小时曲线读出典型形态、峰时与季节差异。</span></a>
+  <a href="machine-learning.html"><strong>专题 B · 多污染物组合</strong><span>在同一批站点日比较三种聚类的表现与局限。</span></a>
+  <a href="integrated.html"><strong>综合分析 · 大宫以北</strong><span>在相同日期和来风条件下，比较两支线相对沿海的峰时。</span></a>
+</div>
+<section class="study-section" id="overview-results" hidden><h2 class="study-h2">研究结果</h2><ul id="overview-result-list"></ul></section>
+</main>
+<footer class="site-footer"><div class="wrap footer"><div><strong>ShareAnswer</strong><p>环境大数据分析课程研究 · 课程研究成果</p></div><div class="footer-links"><a href="../index.html#papers">课程大屏</a><a href="../air-quality-research/index.html">此前空气质量聚类研究</a></div></div></footer>
+</body></html>

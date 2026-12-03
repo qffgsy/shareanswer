@@ -1,0 +1,4 @@
+﻿algorithm,features_three,features_four,n_total_b_station_days,n_total_b_sites,n_pm25_eligible_station_days,n_pm25_eligible_sites,n_shared,n_shared_sites,k_fixed,min_pts,eps_quantile,eps_three,eps_four,classes_three,classes_four,noise_three,noise_four,noise_switched,n_both_nonnoise,ari_all,ari_both_nonnoise
+Kmeans,OX+NO2+SPM,OX+NO2+SPM+PM25,19292,18,13544,13,1560,13,3,,,,,3,3,0,0,0,1560,0.667989658004092,0.667989658004092
+Ward,OX+NO2+SPM,OX+NO2+SPM+PM25,19292,18,13544,13,1560,13,2,,,,,2,2,0,0,0,1560,0.00181820453227862,0.00181820453227862
+DBSCAN,OX+NO2+SPM,OX+NO2+SPM+PM25,19292,18,13544,13,1560,13,,12,0.9,0.64560279510631,0.903039499934152,1,1,66,58,26,1485,0.767564875137066,

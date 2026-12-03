@@ -1,0 +1,28 @@
+<!doctype html>
+<html lang="zh-CN">
+<head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><meta name="theme-color" content="#2a180e">
+<meta name="description" content="使用同样的站点日和标准化特征比较 K-means、DBSCAN 与 Ward.D2。">
+<title>专题 B · KANTO-Y | ShareAnswer</title>
+<link rel="icon" href="../nnu-emblem.png"><link rel="stylesheet" href="../station.css"><link rel="stylesheet" href="../air-quality-research/study.css"><link rel="stylesheet" href="kanto-y.css">
+<script defer src="actual-data.js"></script><script defer src="kanto-y.js"></script></head>
+<body class="ky-study" data-page="machine-learning"><a class="study-skip" href="#main">跳至正文</a>
+<header class="site-header"><div class="header-inner wrap"><a class="identity study-identity" href="../index.html#papers"><img src="../nnu-emblem.png" width="50" height="52" alt=""><span><strong>ShareAnswer</strong><small>返回课程首页</small></span></a><p class="study-local">课程研究成果</p></div></header>
+<nav class="study-nav" aria-label="KANTO-Y 研究导航"><div class="wrap"><a href="index.html">研究总览</a><a href="map.html">Y 形研究地图</a><a href="diurnal.html">专题 A</a><a href="machine-learning.html" aria-current="page">专题 B</a><a href="integrated.html">综合分析</a><a href="methods.html">方法与数据</a><a href="learning.html">互动学习</a><a href="downloads.html">成果下载</a></div></nav>
+<section class="study-top" aria-labelledby="page-title"><div class="wrap"><div><p class="study-kicker">环境大数据分析 · KANTO-Y</p><h1 id="page-title" class="study-title">专题 B｜多污染物模式识别</h1><p class="study-subtitle">使用同样的站点日和标准化特征比较 K-means、DBSCAN 与 Ward.D2。</p></div></div></section>
+<main id="main" class="study-main wrap" tabindex="-1"><section class="study-section ky-evidence" aria-labelledby="fingerprint-title">
+  <div class="ky-feature-copy">
+    <h2 class="study-h2" id="fingerprint-title">同一天的污染物组合</h2>
+    <p>一行样本包含同一天、同一测定局的 Ox、NO₂ 与 SPM 日均浓度。小组在同一批样本上标准化，再用各类别的标准化浓度中位数，观察哪些指标往往同时偏高或偏低。</p>
+    <p>在共同非噪声样本中，DBSCAN 的轮廓系数最高（0.356）。其中一类只有 8 个样本，全基准样本中另有 4.1% 被标记为噪声。K-means 在分块重抽样中的 ARI 中位数为 0.968，因此综合分析采用它作为参考。</p>
+  </div>
+  <div class="ky-evidence-figures" data-evidence="B06_fingerprints.png"></div>
+</section>
+<section class="study-section"><h2 class="study-h2">同样本三算法比较</h2>
+<p>对可比较的共同日均浓度做标准化。轮廓系数等指标须与样本范围、噪声比例、类规模和稳定性一起判断。PCA 图用于观察二维投影。</p>
+<div id="topic-results" data-group="B"></div><div id="topic-figures" data-group="B"></div><div id="topic-downloads" data-group="B"></div></section>
+<section class="study-section"><h2 class="study-h2">解读 DBSCAN 噪声</h2><p>噪声表示邻域密度未达到当前参数设定。结合该日的原单位浓度、数据质量和相邻站的时间变化，才能判读特殊观测。</p></section>
+
+<section id="b-pm-study" class="study-section" hidden><h2 class="study-h2">加用 PM₂.₅ 的同样本检验</h2><div id="b-pm-results"></div></section>
+</main>
+<footer class="site-footer"><div class="wrap footer"><div><strong>ShareAnswer</strong><p>环境大数据分析课程研究 · 课程研究成果</p></div><div class="footer-links"><a href="../index.html#papers">课程大屏</a><a href="../air-quality-research/index.html">此前空气质量聚类研究</a></div></div></footer>
+</body></html>

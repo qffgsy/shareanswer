@@ -1,0 +1,31 @@
+<!doctype html>
+<html lang="zh-CN">
+<head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><meta name="theme-color" content="#2a180e">
+<meta name="description" content="先预测结果，再改变规则、查看对应 R 代码，并用项目数据复算。">
+<title>互动学习 · KANTO-Y | ShareAnswer</title>
+<link rel="icon" href="../nnu-emblem.png"><link rel="stylesheet" href="../station.css"><link rel="stylesheet" href="../air-quality-research/study.css"><link rel="stylesheet" href="kanto-y.css">
+<script defer src="actual-data.js"></script><script defer src="kanto-y.js"></script></head>
+<body class="ky-study" data-page="learning"><a class="study-skip" href="#main">跳至正文</a>
+<header class="site-header"><div class="header-inner wrap"><a class="identity study-identity" href="../index.html#papers"><img src="../nnu-emblem.png" width="50" height="52" alt=""><span><strong>ShareAnswer</strong><small>返回课程首页</small></span></a><p class="study-local">课程研究成果</p></div></header>
+<nav class="study-nav" aria-label="KANTO-Y 研究导航"><div class="wrap"><a href="index.html">研究总览</a><a href="map.html">Y 形研究地图</a><a href="diurnal.html">专题 A</a><a href="machine-learning.html">专题 B</a><a href="integrated.html">综合分析</a><a href="methods.html">方法与数据</a><a href="learning.html" aria-current="page">互动学习</a><a href="downloads.html">成果下载</a></div></nav>
+<section class="study-top" aria-labelledby="page-title"><div class="wrap"><div><p class="study-kicker">环境大数据分析 · KANTO-Y</p><h1 id="page-title" class="study-title">用 R 理解审计与聚类</h1><p class="study-subtitle">先预测结果，再改变规则、查看对应 R 代码，并用项目数据复算。</p></div></div></section>
+<main id="main" class="study-main wrap" tabindex="-1"><section class="study-section"><h2 class="study-h2">练习一｜覆盖分母</h2>
+<p>先估计 12 个合格研究节点占 18 个固定节点的比例，再改变合格数。此控件是覆盖率算术练习。</p>
+<div class="study-filter"><label for="count">练习中的合格节点数</label><input id="count" type="range" min="0" max="18" value="12"><output id="count-label" for="count">12</output></div>
+<div id="coverage-exercise" aria-live="polite"></div>
+<details><summary>核对理由</summary><p>固定分母为 18。覆盖率通过只是最低条件，还要检查双支线、沿海、都市核心及大宫的代表性。共享测定局要先处理一对一关系。</p></details>
+</section>
+<section class="study-section"><h2 class="study-h2">练习二｜在审计表上筛选距离</h2>
+<p>先预测 5 km 与 10 km 的地理候选范围差异。计算使用页面有记录的最近一般局候选，逐节点去重。</p>
+<div class="study-filter"><label for="cutoff">一般局最大距离</label><select id="cutoff"><option value="5">5 km</option><option value="10">10 km</option></select></div>
+<div id="distance-exercise" aria-live="polite"></div>
+<details><summary>核对理由</summary><p>地理距离只回答站点是否邻近。共同可分析覆盖还要核对污染物、有效小时、两专题共同日、站型和一对一分配。</p></details>
+</section>
+<section class="study-section"><h2 class="study-h2">模拟答辩</h2>
+<details><summary>为什么按日标准化后还要画原单位曲线？</summary><p>逐日标准化移去每一天的日均与绝对尺度，让形态相似性主要由峰谷决定。回到原单位才能比较类别实际浓度和振幅。</p></details>
+<details><summary>DBSCAN 的轮廓系数能直接与 K-means 比较吗？</summary><p>先检查 DBSCAN 是否移除了噪声样本。若只对非噪声点计算内部指标，应在相同子集复算其他算法并报告每种算法的分群覆盖率。</p></details>
+<details><summary>峰时沿走廊推迟可以证明区域输送吗？</summary><p>需要同天气、同日期的可靠风场与峰时、重复站点和时间依赖校验，并考虑边界层、光化学和站点差异。</p></details>
+<div id="learning-downloads"></div></section>
+</main>
+<footer class="site-footer"><div class="wrap footer"><div><strong>ShareAnswer</strong><p>环境大数据分析课程研究 · 课程研究成果</p></div><div class="footer-links"><a href="../index.html#papers">课程大屏</a><a href="../air-quality-research/index.html">此前空气质量聚类研究</a></div></div></footer>
+</body></html>

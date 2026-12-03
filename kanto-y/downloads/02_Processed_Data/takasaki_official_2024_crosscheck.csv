@@ -1,0 +1,8 @@
+﻿pollutant,quantity,unit,parsed_nies,municipal_report,municipal_url,fiscal_year,station_id,matched
+OX,valid_hour_count,hours,5438,5438,https://www.city.takasaki.gunma.jp/uploaded/attachment/29965.pdf#page=1,2024,10202110,TRUE
+OX,maximum,ppb,123,123,https://www.city.takasaki.gunma.jp/uploaded/attachment/29965.pdf#page=1,2024,10202110,TRUE
+OX,mean_rounded,ppb,36,36,https://www.city.takasaki.gunma.jp/uploaded/attachment/29965.pdf#page=1,2024,10202110,TRUE
+OX,hours_above_60_ppb,hours,405,405,https://www.city.takasaki.gunma.jp/uploaded/attachment/29965.pdf#page=1,2024,10202110,TRUE
+SPM,valid_hour_count,hours,8712,8712,https://www.city.takasaki.gunma.jp/uploaded/attachment/29966.pdf#page=2,2024,10202110,TRUE
+SPM,maximum,ug/m3,87,87,https://www.city.takasaki.gunma.jp/uploaded/attachment/29966.pdf#page=2,2024,10202110,TRUE
+SPM,mean_rounded,ug/m3,12,12,https://www.city.takasaki.gunma.jp/uploaded/attachment/29966.pdf#page=2,2024,10202110,TRUE

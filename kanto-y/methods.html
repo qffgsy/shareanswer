@@ -1,0 +1,37 @@
+<!doctype html>
+<html lang="zh-CN">
+<head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><meta name="theme-color" content="#2a180e">
+<meta name="description" content="区分地理候选、质量合格与 A/B 共同可分析覆盖。">
+<title>方法与数据 · KANTO-Y | ShareAnswer</title>
+<link rel="icon" href="../nnu-emblem.png"><link rel="stylesheet" href="../station.css"><link rel="stylesheet" href="../air-quality-research/study.css"><link rel="stylesheet" href="kanto-y.css">
+<script defer src="actual-data.js"></script><script defer src="kanto-y.js"></script></head>
+<body class="ky-study" data-page="methods"><a class="study-skip" href="#main">跳至正文</a>
+<header class="site-header"><div class="header-inner wrap"><a class="identity study-identity" href="../index.html#papers"><img src="../nnu-emblem.png" width="50" height="52" alt=""><span><strong>ShareAnswer</strong><small>返回课程首页</small></span></a><p class="study-local">课程研究成果</p></div></header>
+<nav class="study-nav" aria-label="KANTO-Y 研究导航"><div class="wrap"><a href="index.html">研究总览</a><a href="map.html">Y 形研究地图</a><a href="diurnal.html">专题 A</a><a href="machine-learning.html">专题 B</a><a href="integrated.html">综合分析</a><a href="methods.html" aria-current="page">方法与数据</a><a href="learning.html">互动学习</a><a href="downloads.html">成果下载</a></div></nav>
+<section class="study-top" aria-labelledby="page-title"><div class="wrap"><div><p class="study-kicker">环境大数据分析 · KANTO-Y</p><h1 id="page-title" class="study-title">数据来源、质量审计与复现</h1><p class="study-subtitle">区分地理候选、质量合格与 A/B 共同可分析覆盖。</p></div></div></section>
+<main id="main" class="study-main wrap" tabindex="-1"><section class="study-section"><h2 class="study-h2">监测覆盖与日样本</h2>
+<p>距离优先 5 km，必要时 10 km。主结果优先用一般环境大气测定局，同一局只代表一个研究节点。主研究共同可分析覆盖至少为 12/18，并审查大宫、沿海、都市核心与两北支线的代表性。</p>
+<div id="coverage-table"></div><div id="audit-figure"></div>
+</section>
+<section class="study-section" id="operations"><h2 class="study-h2">城市运行代表性审计</h2>
+<p>先保留满足监测质量要求的所有日期，再按预先标注的运行事件划分普通运行代理子集。标记包括日本法定假日、相关区段有官方记录的公路和铁路异常，以及川崎相关生产转换窗口。常规周末以及满足质量要求的低浓度日继续计入。日期标记的依据是外部记录。<a href="https://www8.cao.go.jp/chosei/shukujitsu/syukujitsu.csv">日本内阁府历年法定假日 CSV</a></p>
+<p>较长的工业运行阶段是结构状态，用于分组解释。无法核实的停产、小范围扰动与未记录因素仍可能影响观测。铁路事件只代表运行背景。</p>
+<div id="operation-audit"></div>
+<div id="operation-events"></div>
+</section>
+<section class="study-section"><h2 class="study-h2">时间与定义</h2>
+<ul>
+<li>目标期间为 2022-04-01 至 2025-03-31（JST）。分析保留 NIES 的当地报告日和 1–24 原报时，再一对一编号为 0–23 日内时段，例如图上格 14 对应原报时 15。精确测定窗以原档和官方监测说明为依据。<a href="https://tenbou.nies.go.jp/download/explain_values.html">NIES 测定值说明</a></li>
+<li>Ox 指日本的光化学氧化剂指标，SPM 指日本规范定义的悬浮颗粒物。Ox 和 NO₂ 用 ppb，PM₂.₅ 和 SPM 用 µg/m³。</li>
+<li>先保留原档码，再识别 9997 错误、9998 未监测或填充、9999 缺测。真实零值保留，有效小时以实际记录和理论时数分别统计。</li>
+<li>一般环境局与道路自排局采用相应分组。地点、站型、数据年份、逐小时有效率及两专题纳入情况见站点审计。</li>
+<li>共同分析基于站点－日期连接，保持每个键唯一。季节、十进制经纬度、JST 小时以及 ppm、ppb 或 µg/m³ 的实际口径见报告与数据字典。</li></ul>
+</section>
+<section class="study-section"><h2 class="study-h2">官方入口</h2><ul>
+<li><a href="https://tenbou.nies.go.jp/download/index.html">国立环境研究所｜大气污染常时监视数据</a> · <a href="https://tenbou.nies.go.jp/download/explain_data.html">数据结构说明</a></li>
+<li><a href="https://nlftp.mlit.go.jp/ksj/gml/datalist/KsjTmplt-N02-2024.html">国土交通省｜2024 年铁路地理数据</a></li>
+<li><a href="https://ds.data.jma.go.jp/risk/obsdl/">日本气象厅｜历史气象数据</a></li>
+</ul><p>下载版本、气象匹配状态与清洗日志以本地 R 工程记录为准。<a href="downloads.html">查找审计表、报告和复现文件</a></p></section>
+</main>
+<footer class="site-footer"><div class="wrap footer"><div><strong>ShareAnswer</strong><p>环境大数据分析课程研究 · 课程研究成果</p></div><div class="footer-links"><a href="../index.html#papers">课程大屏</a><a href="../air-quality-research/index.html">此前空气质量聚类研究</a></div></div></footer>
+</body></html>

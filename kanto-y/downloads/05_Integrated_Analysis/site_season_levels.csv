@@ -1,0 +1,589 @@
+﻿pollutant,node_id,rail_station,segment,branch,season,day_type,n,median_level,median_amplitude,unique_peak_days
+OX,01,小田原,湘南沿海,trunk,Spring,Weekday,148,39.2083333333333,40,109
+OX,01,小田原,湘南沿海,trunk,Spring,Weekend,77,40.8333333333333,38,47
+OX,01,小田原,湘南沿海,trunk,Spring,Public holiday,16,44.6041666666667,40.5,9
+OX,01,小田原,湘南沿海,trunk,Summer,Weekday,153,30.4166666666667,43,117
+OX,01,小田原,湘南沿海,trunk,Summer,Weekend,78,32.2083333333333,44.5,64
+OX,01,小田原,湘南沿海,trunk,Summer,Public holiday,7,33.7916666666667,42,7
+OX,01,小田原,湘南沿海,trunk,Autumn,Weekday,142,25.1875,37.5,108
+OX,01,小田原,湘南沿海,trunk,Autumn,Weekend,72,26.75,37.5,57
+OX,01,小田原,湘南沿海,trunk,Autumn,Public holiday,16,25.4166666666667,29.5,14
+OX,01,小田原,湘南沿海,trunk,Winter,Weekday,139,24.8333333333333,34,75
+OX,01,小田原,湘南沿海,trunk,Winter,Weekend,72,26.8541666666667,32,43
+OX,01,小田原,湘南沿海,trunk,Winter,Public holiday,15,28.2916666666667,34,9
+NO2,01,小田原,湘南沿海,trunk,Spring,Weekday,146,6.97916666666667,9,99
+NO2,01,小田原,湘南沿海,trunk,Spring,Weekend,77,5.75,6,47
+NO2,01,小田原,湘南沿海,trunk,Spring,Public holiday,16,4.47916666666667,6,11
+NO2,01,小田原,湘南沿海,trunk,Summer,Weekday,150,5.04166666666667,6,93
+NO2,01,小田原,湘南沿海,trunk,Summer,Weekend,77,3.66666666666667,4,44
+NO2,01,小田原,湘南沿海,trunk,Summer,Public holiday,7,3.75,5,3
+NO2,01,小田原,湘南沿海,trunk,Autumn,Weekday,142,7.47916666666667,10,95
+NO2,01,小田原,湘南沿海,trunk,Autumn,Weekend,72,5.52083333333333,6,44
+NO2,01,小田原,湘南沿海,trunk,Autumn,Public holiday,16,5.5,7,11
+NO2,01,小田原,湘南沿海,trunk,Winter,Weekday,139,10.4166666666667,17,114
+NO2,01,小田原,湘南沿海,trunk,Winter,Weekend,72,8.08333333333333,11,53
+NO2,01,小田原,湘南沿海,trunk,Winter,Public holiday,15,7.41666666666667,11,11
+PM25,01,小田原,湘南沿海,trunk,Spring,Weekday,131,8.20833333333333,9,85
+PM25,01,小田原,湘南沿海,trunk,Spring,Weekend,58,8.75,9.5,38
+PM25,01,小田原,湘南沿海,trunk,Spring,Public holiday,12,8.35416666666667,9,9
+PM25,01,小田原,湘南沿海,trunk,Summer,Weekend,56,8.72916666666667,9,39
+PM25,01,小田原,湘南沿海,trunk,Summer,Weekday,128,9.22916666666667,10,86
+PM25,01,小田原,湘南沿海,trunk,Summer,Public holiday,6,12.125,6.5,2
+PM25,01,小田原,湘南沿海,trunk,Autumn,Weekday,113,6.41666666666667,8,79
+PM25,01,小田原,湘南沿海,trunk,Autumn,Public holiday,11,6.75,8,4
+PM25,01,小田原,湘南沿海,trunk,Autumn,Weekend,43,6.29166666666667,8,26
+PM25,01,小田原,湘南沿海,trunk,Winter,Weekend,36,5.625,10,25
+PM25,01,小田原,湘南沿海,trunk,Winter,Weekday,77,5.04166666666667,8,50
+PM25,01,小田原,湘南沿海,trunk,Winter,Public holiday,5,5.25,10,4
+OX,02,大磯,湘南沿海,trunk,Spring,Weekday,143,40.0833333333333,37,95
+OX,02,大磯,湘南沿海,trunk,Spring,Weekend,77,39.9583333333333,35,46
+OX,02,大磯,湘南沿海,trunk,Spring,Public holiday,16,49.3958333333333,42.5,11
+OX,02,大磯,湘南沿海,trunk,Summer,Weekday,145,32.2916666666667,39,111
+OX,02,大磯,湘南沿海,trunk,Summer,Weekend,77,32.7916666666667,39,61
+OX,02,大磯,湘南沿海,trunk,Summer,Public holiday,7,38.3333333333333,35,5
+OX,02,大磯,湘南沿海,trunk,Autumn,Weekday,140,24.7083333333333,35,109
+OX,02,大磯,湘南沿海,trunk,Autumn,Weekend,74,27.6041666666667,36,47
+OX,02,大磯,湘南沿海,trunk,Autumn,Public holiday,17,27.875,26,10
+OX,02,大磯,湘南沿海,trunk,Winter,Weekday,146,23.3333333333333,35,90
+OX,02,大磯,湘南沿海,trunk,Winter,Weekend,73,23.875,35,48
+OX,02,大磯,湘南沿海,trunk,Winter,Public holiday,15,28.5833333333333,39,9
+NO2,02,大磯,湘南沿海,trunk,Spring,Weekday,140,7.16666666666667,12,102
+NO2,02,大磯,湘南沿海,trunk,Spring,Weekend,77,5.75,8,50
+NO2,02,大磯,湘南沿海,trunk,Spring,Public holiday,16,4.14583333333333,6,9
+NO2,02,大磯,湘南沿海,trunk,Summer,Weekday,126,4.70833333333333,8,77
+NO2,02,大磯,湘南沿海,trunk,Summer,Weekend,67,3.29166666666667,6,41
+NO2,02,大磯,湘南沿海,trunk,Summer,Public holiday,6,3.375,6,4
+NO2,02,大磯,湘南沿海,trunk,Autumn,Weekday,139,8.625,13,94
+NO2,02,大磯,湘南沿海,trunk,Autumn,Weekend,74,6.20833333333333,10,54
+NO2,02,大磯,湘南沿海,trunk,Autumn,Public holiday,17,4.875,10,11
+NO2,02,大磯,湘南沿海,trunk,Winter,Weekday,146,13.5416666666667,23,112
+NO2,02,大磯,湘南沿海,trunk,Winter,Weekend,73,11.25,18,55
+NO2,02,大磯,湘南沿海,trunk,Winter,Public holiday,15,10.2083333333333,17,12
+PM25,02,大磯,湘南沿海,trunk,Spring,Weekend,65,10.1666666666667,21,57
+PM25,02,大磯,湘南沿海,trunk,Spring,Weekday,133,8.5,13,110
+PM25,02,大磯,湘南沿海,trunk,Spring,Public holiday,15,8.66666666666667,14,13
+PM25,02,大磯,湘南沿海,trunk,Summer,Weekday,163,8.54166666666667,12,125
+PM25,02,大磯,湘南沿海,trunk,Summer,Weekend,71,8.83333333333333,16,61
+PM25,02,大磯,湘南沿海,trunk,Summer,Public holiday,6,10.4791666666667,16,5
+PM25,02,大磯,湘南沿海,trunk,Autumn,Weekday,141,7.41666666666667,11,115
+PM25,02,大磯,湘南沿海,trunk,Autumn,Weekend,63,8.54166666666667,18,57
+PM25,02,大磯,湘南沿海,trunk,Autumn,Public holiday,12,7.79166666666667,13.5,9
+PM25,02,大磯,湘南沿海,trunk,Winter,Weekend,47,8.375,22,44
+PM25,02,大磯,湘南沿海,trunk,Winter,Weekday,102,7.125,15,85
+PM25,02,大磯,湘南沿海,trunk,Winter,Public holiday,7,6.875,20,5
+OX,03,平塚,湘南沿海,trunk,Spring,Weekday,142,41.7083333333333,35.5,101
+OX,03,平塚,湘南沿海,trunk,Spring,Weekend,77,42.5416666666667,33,51
+OX,03,平塚,湘南沿海,trunk,Spring,Public holiday,16,49.6041666666667,37.5,8
+OX,03,平塚,湘南沿海,trunk,Summer,Weekday,152,32.4375,38.5,121
+OX,03,平塚,湘南沿海,trunk,Summer,Weekend,78,33.625,36,63
+OX,03,平塚,湘南沿海,trunk,Summer,Public holiday,7,37.75,37,5
+OX,03,平塚,湘南沿海,trunk,Autumn,Weekday,141,27.125,35,94
+OX,03,平塚,湘南沿海,trunk,Autumn,Weekend,74,30.3541666666667,33,51
+OX,03,平塚,湘南沿海,trunk,Autumn,Public holiday,17,29,28,12
+OX,03,平塚,湘南沿海,trunk,Winter,Weekday,144,26.0833333333333,35,82
+OX,03,平塚,湘南沿海,trunk,Winter,Weekend,72,27.3125,33,41
+OX,03,平塚,湘南沿海,trunk,Winter,Public holiday,15,31.9166666666667,32,10
+NO2,03,平塚,湘南沿海,trunk,Spring,Weekday,142,7.85416666666667,14,106
+NO2,03,平塚,湘南沿海,trunk,Spring,Weekend,77,6.20833333333333,9,51
+NO2,03,平塚,湘南沿海,trunk,Spring,Public holiday,16,4.625,7,8
+NO2,03,平塚,湘南沿海,trunk,Summer,Weekday,137,5.54166666666667,9,88
+NO2,03,平塚,湘南沿海,trunk,Summer,Weekend,72,3.83333333333333,7,45
+NO2,03,平塚,湘南沿海,trunk,Summer,Public holiday,6,4.5625,6.5,3
+NO2,03,平塚,湘南沿海,trunk,Autumn,Weekday,141,9.125,14,104
+NO2,03,平塚,湘南沿海,trunk,Autumn,Weekend,74,6.29166666666667,9,57
+NO2,03,平塚,湘南沿海,trunk,Autumn,Public holiday,17,5.58333333333333,10,11
+NO2,03,平塚,湘南沿海,trunk,Winter,Weekday,144,14.2708333333333,25,124
+NO2,03,平塚,湘南沿海,trunk,Winter,Weekend,72,11.4583333333333,19,55
+NO2,03,平塚,湘南沿海,trunk,Winter,Public holiday,15,9.79166666666667,14,10
+OX,04,藤沢,湘南沿海,trunk,Spring,Weekend,77,43.0416666666667,32,59
+OX,04,藤沢,湘南沿海,trunk,Spring,Weekday,139,42.375,37,98
+OX,04,藤沢,湘南沿海,trunk,Spring,Public holiday,16,49.4375,41,10
+OX,04,藤沢,湘南沿海,trunk,Summer,Weekday,151,31.8333333333333,35,131
+OX,04,藤沢,湘南沿海,trunk,Summer,Weekend,78,34.6666666666667,40,64
+OX,04,藤沢,湘南沿海,trunk,Summer,Public holiday,7,42.375,42,5
+OX,04,藤沢,湘南沿海,trunk,Autumn,Weekday,137,28.25,36,96
+OX,04,藤沢,湘南沿海,trunk,Autumn,Weekend,72,28.8958333333333,32.5,47
+OX,04,藤沢,湘南沿海,trunk,Autumn,Public holiday,17,30.25,25,12
+OX,04,藤沢,湘南沿海,trunk,Winter,Weekday,130,24.75,34,73
+OX,04,藤沢,湘南沿海,trunk,Winter,Weekend,67,26.5416666666667,34,41
+OX,04,藤沢,湘南沿海,trunk,Winter,Public holiday,14,30.625,29,12
+NO2,04,藤沢,湘南沿海,trunk,Spring,Weekend,75,7,11,56
+NO2,04,藤沢,湘南沿海,trunk,Spring,Weekday,136,7.60416666666667,14,109
+NO2,04,藤沢,湘南沿海,trunk,Spring,Public holiday,16,4.85416666666667,11.5,9
+NO2,04,藤沢,湘南沿海,trunk,Summer,Weekday,127,5.16666666666667,9,89
+NO2,04,藤沢,湘南沿海,trunk,Summer,Weekend,68,4.39583333333333,7,41
+NO2,04,藤沢,湘南沿海,trunk,Summer,Public holiday,7,4.58333333333333,8,3
+NO2,04,藤沢,湘南沿海,trunk,Autumn,Weekday,140,10.0208333333333,18,107
+NO2,04,藤沢,湘南沿海,trunk,Autumn,Weekend,73,7.375,13,54
+NO2,04,藤沢,湘南沿海,trunk,Autumn,Public holiday,16,6.27083333333333,10,12
+NO2,04,藤沢,湘南沿海,trunk,Winter,Weekend,71,12.75,24,57
+NO2,04,藤沢,湘南沿海,trunk,Winter,Weekday,130,15.25,30.5,99
+NO2,04,藤沢,湘南沿海,trunk,Winter,Public holiday,14,8.9375,16.5,11
+PM25,04,藤沢,湘南沿海,trunk,Spring,Weekend,70,9.3125,11,51
+PM25,04,藤沢,湘南沿海,trunk,Spring,Weekday,139,9.33333333333333,10,106
+PM25,04,藤沢,湘南沿海,trunk,Spring,Public holiday,14,8.95833333333333,8,9
+PM25,04,藤沢,湘南沿海,trunk,Summer,Weekday,165,8.79166666666667,10,105
+PM25,04,藤沢,湘南沿海,trunk,Summer,Weekend,77,7.25,10,50
+PM25,04,藤沢,湘南沿海,trunk,Summer,Public holiday,6,10.9583333333333,11.5,1
+PM25,04,藤沢,湘南沿海,trunk,Autumn,Weekday,147,7.5,9,106
+PM25,04,藤沢,湘南沿海,trunk,Autumn,Weekend,63,7.91666666666667,9,42
+PM25,04,藤沢,湘南沿海,trunk,Autumn,Public holiday,13,5.79166666666667,9,10
+PM25,04,藤沢,湘南沿海,trunk,Winter,Weekday,137,7.70833333333333,12,101
+PM25,04,藤沢,湘南沿海,trunk,Winter,Weekend,62,8.20833333333333,12,48
+PM25,04,藤沢,湘南沿海,trunk,Winter,Public holiday,12,6.83333333333333,12,8
+OX,05,大船,湘南沿海,trunk,Spring,Weekday,157,42.8333333333333,32,111
+OX,05,大船,湘南沿海,trunk,Spring,Weekend,77,43.0416666666667,28,54
+OX,05,大船,湘南沿海,trunk,Spring,Public holiday,16,51.3125,28.5,10
+OX,05,大船,湘南沿海,trunk,Summer,Weekday,170,32.4166666666667,32,127
+OX,05,大船,湘南沿海,trunk,Summer,Weekend,78,33.5625,40,58
+OX,05,大船,湘南沿海,trunk,Summer,Public holiday,7,39.0416666666667,43,5
+OX,05,大船,湘南沿海,trunk,Autumn,Weekday,161,27.5833333333333,33,111
+OX,05,大船,湘南沿海,trunk,Autumn,Weekend,73,29.5416666666667,30,53
+OX,05,大船,湘南沿海,trunk,Autumn,Public holiday,16,29.5,25,11
+OX,05,大船,湘南沿海,trunk,Winter,Weekday,159,26.1666666666667,30,107
+OX,05,大船,湘南沿海,trunk,Winter,Weekend,73,28.0416666666667,29,37
+OX,05,大船,湘南沿海,trunk,Winter,Public holiday,15,33.875,28,11
+NO2,05,大船,湘南沿海,trunk,Spring,Weekday,148,8.33333333333333,13,112
+NO2,05,大船,湘南沿海,trunk,Spring,Weekend,77,7.70833333333333,11,59
+NO2,05,大船,湘南沿海,trunk,Spring,Public holiday,16,4.75,8,10
+NO2,05,大船,湘南沿海,trunk,Summer,Weekday,147,6.08333333333333,9,105
+NO2,05,大船,湘南沿海,trunk,Summer,Weekend,78,5.14583333333333,8,52
+NO2,05,大船,湘南沿海,trunk,Summer,Public holiday,7,4.25,8,4
+NO2,05,大船,湘南沿海,trunk,Autumn,Weekday,142,9.3125,14,114
+NO2,05,大船,湘南沿海,trunk,Autumn,Weekend,73,8,11,53
+NO2,05,大船,湘南沿海,trunk,Autumn,Public holiday,16,6.77083333333333,11,12
+NO2,05,大船,湘南沿海,trunk,Winter,Weekday,146,14.4583333333333,27.5,116
+NO2,05,大船,湘南沿海,trunk,Winter,Weekend,73,11,22,57
+NO2,05,大船,湘南沿海,trunk,Winter,Public holiday,15,9,13,12
+PM25,05,大船,湘南沿海,trunk,Spring,Weekend,46,8.1875,11,33
+PM25,05,大船,湘南沿海,trunk,Spring,Weekday,96,7.52083333333333,11,72
+PM25,05,大船,湘南沿海,trunk,Spring,Public holiday,10,7.1875,9.5,6
+PM25,05,大船,湘南沿海,trunk,Summer,Weekday,94,8.33333333333333,12,63
+PM25,05,大船,湘南沿海,trunk,Summer,Weekend,50,6.77083333333333,11,41
+PM25,05,大船,湘南沿海,trunk,Summer,Public holiday,6,9.47916666666667,12,5
+PM25,05,大船,湘南沿海,trunk,Autumn,Weekend,45,7.16666666666667,11,33
+PM25,05,大船,湘南沿海,trunk,Autumn,Weekday,74,6.97916666666667,11,48
+PM25,05,大船,湘南沿海,trunk,Autumn,Public holiday,6,7.60416666666667,14,6
+PM25,05,大船,湘南沿海,trunk,Winter,Weekday,29,7.95833333333333,13,20
+PM25,05,大船,湘南沿海,trunk,Winter,Weekend,19,7.29166666666667,12,13
+PM25,05,大船,湘南沿海,trunk,Winter,Public holiday,2,6.04166666666667,11.5,1
+OX,06,戸塚,都市过渡,trunk,Spring,Weekday,159,40.75,32,113
+OX,06,戸塚,都市过渡,trunk,Spring,Weekend,77,41.5,28,57
+OX,06,戸塚,都市过渡,trunk,Spring,Public holiday,16,49.4375,27.5,12
+OX,06,戸塚,都市过渡,trunk,Summer,Weekday,171,31.8333333333333,34,134
+OX,06,戸塚,都市过渡,trunk,Summer,Weekend,78,32.9791666666667,37,57
+OX,06,戸塚,都市过渡,trunk,Summer,Public holiday,7,35.4166666666667,41,6
+OX,06,戸塚,都市过渡,trunk,Autumn,Weekday,163,26.4583333333333,31,119
+OX,06,戸塚,都市过渡,trunk,Autumn,Weekend,74,27.8958333333333,28.5,52
+OX,06,戸塚,都市过渡,trunk,Autumn,Public holiday,17,27.7916666666667,23,15
+OX,06,戸塚,都市过渡,trunk,Winter,Weekday,160,25.0416666666667,30,110
+OX,06,戸塚,都市过渡,trunk,Winter,Weekend,73,27.0833333333333,30,41
+OX,06,戸塚,都市过渡,trunk,Winter,Public holiday,15,33.3333333333333,28,7
+NO2,06,戸塚,都市过渡,trunk,Spring,Weekday,148,10.1041666666667,15,113
+NO2,06,戸塚,都市过渡,trunk,Spring,Weekend,77,8.875,13,50
+NO2,06,戸塚,都市过渡,trunk,Spring,Public holiday,16,5.5625,8,7
+NO2,06,戸塚,都市过渡,trunk,Summer,Weekday,145,6.5,11,112
+NO2,06,戸塚,都市过渡,trunk,Summer,Weekend,78,5.41666666666667,9,52
+NO2,06,戸塚,都市过渡,trunk,Summer,Public holiday,7,5.58333333333333,9,2
+NO2,06,戸塚,都市过渡,trunk,Autumn,Weekday,143,10.8333333333333,16,112
+NO2,06,戸塚,都市过渡,trunk,Autumn,Weekend,74,8.625,12,55
+NO2,06,戸塚,都市过渡,trunk,Autumn,Public holiday,17,8.04166666666667,13,14
+NO2,06,戸塚,都市过渡,trunk,Winter,Weekday,147,15.8333333333333,27,121
+NO2,06,戸塚,都市过渡,trunk,Winter,Weekend,73,12.7083333333333,24,63
+NO2,06,戸塚,都市过渡,trunk,Winter,Public holiday,15,9.79166666666667,14,10
+PM25,06,戸塚,都市过渡,trunk,Spring,Weekend,57,8.5,11,38
+PM25,06,戸塚,都市过渡,trunk,Spring,Weekday,110,8.25,11,82
+PM25,06,戸塚,都市过渡,trunk,Spring,Public holiday,13,8.70833333333333,11,8
+PM25,06,戸塚,都市过渡,trunk,Summer,Weekday,118,7.95833333333333,12,89
+PM25,06,戸塚,都市过渡,trunk,Summer,Weekend,63,6.95833333333333,11,47
+PM25,06,戸塚,都市过渡,trunk,Summer,Public holiday,6,10.375,13,3
+PM25,06,戸塚,都市过渡,trunk,Autumn,Weekday,96,7.39583333333333,11,75
+PM25,06,戸塚,都市过渡,trunk,Autumn,Weekend,48,7.66666666666667,12,42
+PM25,06,戸塚,都市过渡,trunk,Autumn,Public holiday,10,7.22916666666667,11,8
+PM25,06,戸塚,都市过渡,trunk,Winter,Weekend,24,8.04166666666667,14,19
+PM25,06,戸塚,都市过渡,trunk,Winter,Weekday,48,7.125,13,41
+PM25,06,戸塚,都市过渡,trunk,Winter,Public holiday,3,10.1666666666667,15,3
+OX,07,横浜,临海都市,trunk,Spring,Weekday,167,39.0416666666667,33,115
+OX,07,横浜,临海都市,trunk,Spring,Weekend,77,39.75,30,57
+OX,07,横浜,临海都市,trunk,Spring,Public holiday,16,49.75,36.5,10
+OX,07,横浜,临海都市,trunk,Summer,Weekday,175,30.4583333333333,38,141
+OX,07,横浜,临海都市,trunk,Summer,Weekend,78,33.8541666666667,41,65
+OX,07,横浜,临海都市,trunk,Summer,Public holiday,7,30.625,39,6
+OX,07,横浜,临海都市,trunk,Autumn,Weekday,170,24.3333333333333,31.5,136
+OX,07,横浜,临海都市,trunk,Autumn,Weekend,71,25.8333333333333,30,55
+OX,07,横浜,临海都市,trunk,Autumn,Public holiday,17,25.5416666666667,25,9
+OX,07,横浜,临海都市,trunk,Winter,Weekday,173,21.2083333333333,30,110
+OX,07,横浜,临海都市,trunk,Winter,Weekend,73,25.125,31,50
+OX,07,横浜,临海都市,trunk,Winter,Public holiday,15,30.2083333333333,31,11
+NO2,07,横浜,临海都市,trunk,Spring,Weekday,142,12.9166666666667,22,121
+NO2,07,横浜,临海都市,trunk,Spring,Weekend,77,10.4166666666667,18,59
+NO2,07,横浜,临海都市,trunk,Spring,Public holiday,16,7.1875,9.5,12
+NO2,07,横浜,临海都市,trunk,Summer,Weekday,150,10.8125,19,112
+NO2,07,横浜,临海都市,trunk,Summer,Weekend,78,8.1875,16,62
+NO2,07,横浜,临海都市,trunk,Summer,Public holiday,7,6.83333333333333,13,4
+NO2,07,横浜,临海都市,trunk,Autumn,Weekday,143,14.125,21,115
+NO2,07,横浜,临海都市,trunk,Autumn,Weekend,71,10.5416666666667,14,57
+NO2,07,横浜,临海都市,trunk,Autumn,Public holiday,17,8.75,14,15
+NO2,07,横浜,临海都市,trunk,Winter,Weekday,146,18,31,109
+NO2,07,横浜,临海都市,trunk,Winter,Weekend,73,14.5416666666667,27,64
+NO2,07,横浜,临海都市,trunk,Winter,Public holiday,15,10.2916666666667,19,12
+PM25,07,横浜,临海都市,trunk,Spring,Weekday,130,10.1041666666667,11,104
+PM25,07,横浜,临海都市,trunk,Spring,Weekend,72,10.2916666666667,11.5,53
+PM25,07,横浜,临海都市,trunk,Spring,Public holiday,15,8.79166666666667,9,12
+PM25,07,横浜,临海都市,trunk,Summer,Weekday,151,9.125,12,110
+PM25,07,横浜,临海都市,trunk,Summer,Weekend,78,8,11,57
+PM25,07,横浜,临海都市,trunk,Summer,Public holiday,7,12.5,11,3
+PM25,07,横浜,临海都市,trunk,Autumn,Weekday,135,8.29166666666667,9,98
+PM25,07,横浜,临海都市,trunk,Autumn,Weekend,65,8.16666666666667,10,40
+PM25,07,横浜,临海都市,trunk,Autumn,Public holiday,15,8.125,11,12
+PM25,07,横浜,临海都市,trunk,Winter,Weekday,117,7.875,12,87
+PM25,07,横浜,临海都市,trunk,Winter,Weekend,63,8.04166666666667,14,50
+PM25,07,横浜,临海都市,trunk,Winter,Public holiday,11,5.5,9,10
+OX,08,川崎,临海都市,trunk,Spring,Weekday,165,37.9583333333333,32,126
+OX,08,川崎,临海都市,trunk,Spring,Weekend,77,40.0833333333333,28,43
+OX,08,川崎,临海都市,trunk,Spring,Public holiday,16,46.9791666666667,36,10
+OX,08,川崎,临海都市,trunk,Summer,Weekday,172,27.6041666666667,36,141
+OX,08,川崎,临海都市,trunk,Summer,Weekend,78,33.1666666666667,39.5,67
+OX,08,川崎,临海都市,trunk,Summer,Public holiday,7,32.25,46,5
+OX,08,川崎,临海都市,trunk,Autumn,Weekday,167,24.5833333333333,30,127
+OX,08,川崎,临海都市,trunk,Autumn,Weekend,74,27.7916666666667,31,46
+OX,08,川崎,临海都市,trunk,Autumn,Public holiday,17,25.2083333333333,26,11
+OX,08,川崎,临海都市,trunk,Winter,Weekday,174,22.1666666666667,30,114
+OX,08,川崎,临海都市,trunk,Winter,Weekend,73,25.9166666666667,30,56
+OX,08,川崎,临海都市,trunk,Winter,Public holiday,15,31.25,29,6
+NO2,08,川崎,临海都市,trunk,Spring,Weekday,145,14.2916666666667,21,123
+NO2,08,川崎,临海都市,trunk,Spring,Weekend,77,10,15,63
+NO2,08,川崎,临海都市,trunk,Spring,Public holiday,16,8.75,15,14
+NO2,08,川崎,临海都市,trunk,Summer,Weekday,149,12.625,19,118
+NO2,08,川崎,临海都市,trunk,Summer,Weekend,78,8.97916666666667,13.5,61
+NO2,08,川崎,临海都市,trunk,Summer,Public holiday,7,7.16666666666667,9,6
+NO2,08,川崎,临海都市,trunk,Autumn,Weekday,141,12.9583333333333,17,113
+NO2,08,川崎,临海都市,trunk,Autumn,Weekend,74,9.33333333333333,12,55
+NO2,08,川崎,临海都市,trunk,Autumn,Public holiday,17,8.54166666666667,11,13
+NO2,08,川崎,临海都市,trunk,Winter,Weekday,145,18.75,31,123
+NO2,08,川崎,临海都市,trunk,Winter,Weekend,73,14.1666666666667,27,63
+NO2,08,川崎,临海都市,trunk,Winter,Public holiday,15,9.41666666666667,15,10
+OX,09,品川,都市核心,trunk,Spring,Weekday,122,41.1041666666667,31.5,80
+OX,09,品川,都市核心,trunk,Spring,Weekend,62,43.4791666666667,25.5,45
+OX,09,品川,都市核心,trunk,Spring,Public holiday,12,52,34,8
+OX,09,品川,都市核心,trunk,Summer,Weekday,131,31.9583333333333,40,112
+OX,09,品川,都市核心,trunk,Summer,Weekend,65,34.2083333333333,43,55
+OX,09,品川,都市核心,trunk,Summer,Public holiday,6,40.8958333333333,41.5,4
+OX,09,品川,都市核心,trunk,Autumn,Weekend,60,30.8541666666667,29,46
+OX,09,品川,都市核心,trunk,Autumn,Weekday,118,28.0833333333333,30.5,89
+OX,09,品川,都市核心,trunk,Autumn,Public holiday,16,27.0208333333333,22,7
+OX,09,品川,都市核心,trunk,Winter,Weekend,60,28.0833333333333,29.5,32
+OX,09,品川,都市核心,trunk,Winter,Weekday,120,27.5,28,74
+OX,09,品川,都市核心,trunk,Winter,Public holiday,8,33,15,3
+NO2,09,品川,都市核心,trunk,Spring,Weekday,124,11.75,19,111
+NO2,09,品川,都市核心,trunk,Spring,Weekend,62,9.75,15,51
+NO2,09,品川,都市核心,trunk,Spring,Public holiday,12,7.3125,9,6
+NO2,09,品川,都市核心,trunk,Summer,Weekday,130,12.0416666666667,19,108
+NO2,09,品川,都市核心,trunk,Summer,Weekend,65,8.375,13,54
+NO2,09,品川,都市核心,trunk,Summer,Public holiday,6,6.29166666666667,8,5
+NO2,09,品川,都市核心,trunk,Autumn,Weekend,61,8.83333333333333,12,46
+NO2,09,品川,都市核心,trunk,Autumn,Weekday,120,14,25.5,104
+NO2,09,品川,都市核心,trunk,Autumn,Public holiday,15,8.95833333333333,17,10
+NO2,09,品川,都市核心,trunk,Winter,Weekend,61,14.7916666666667,28,46
+NO2,09,品川,都市核心,trunk,Winter,Weekday,123,16.25,32,110
+NO2,09,品川,都市核心,trunk,Winter,Public holiday,8,7.64583333333333,9,7
+PM25,09,品川,都市核心,trunk,Spring,Weekday,148,10,12,102
+PM25,09,品川,都市核心,trunk,Spring,Weekend,69,9.41666666666667,11,56
+PM25,09,品川,都市核心,trunk,Spring,Public holiday,15,10.5833333333333,11,10
+PM25,09,品川,都市核心,trunk,Summer,Weekday,157,8.91666666666667,12,121
+PM25,09,品川,都市核心,trunk,Summer,Weekend,78,8.375,12,56
+PM25,09,品川,都市核心,trunk,Summer,Public holiday,7,12.4583333333333,11,6
+PM25,09,品川,都市核心,trunk,Autumn,Weekday,150,7.08333333333333,9,110
+PM25,09,品川,都市核心,trunk,Autumn,Weekend,67,7.5,10,48
+PM25,09,品川,都市核心,trunk,Autumn,Public holiday,17,7.16666666666667,9,10
+PM25,09,品川,都市核心,trunk,Winter,Weekend,63,8.45833333333333,16,43
+PM25,09,品川,都市核心,trunk,Winter,Weekday,123,8.58333333333333,15,102
+PM25,09,品川,都市核心,trunk,Winter,Public holiday,11,6.70833333333333,10,7
+OX,10,東京,都市核心,trunk,Spring,Weekday,122,40.8958333333333,29,94
+OX,10,東京,都市核心,trunk,Spring,Weekend,66,41.2083333333333,23.5,44
+OX,10,東京,都市核心,trunk,Spring,Public holiday,11,46.7083333333333,38,11
+OX,10,東京,都市核心,trunk,Summer,Weekday,129,28.7916666666667,37,109
+OX,10,東京,都市核心,trunk,Summer,Weekend,64,33,41,58
+OX,10,東京,都市核心,trunk,Summer,Public holiday,7,36.375,44,7
+OX,10,東京,都市核心,trunk,Autumn,Weekday,114,24.8541666666667,28.5,96
+OX,10,東京,都市核心,trunk,Autumn,Weekend,61,28.1666666666667,27,45
+OX,10,東京,都市核心,trunk,Autumn,Public holiday,15,24.875,23,10
+OX,10,東京,都市核心,trunk,Winter,Weekday,123,24.7916666666667,26,81
+OX,10,東京,都市核心,trunk,Winter,Weekend,62,28.4375,25.5,36
+OX,10,東京,都市核心,trunk,Winter,Public holiday,10,34.0833333333333,26.5,3
+NO2,10,東京,都市核心,trunk,Spring,Weekday,121,13.5833333333333,21,96
+NO2,10,東京,都市核心,trunk,Spring,Weekend,66,10.5625,13,48
+NO2,10,東京,都市核心,trunk,Spring,Public holiday,11,8.83333333333333,16,10
+NO2,10,東京,都市核心,trunk,Summer,Weekday,127,12.3333333333333,19,103
+NO2,10,東京,都市核心,trunk,Summer,Weekend,64,9.625,13,52
+NO2,10,東京,都市核心,trunk,Summer,Public holiday,7,7.83333333333333,9,7
+NO2,10,東京,都市核心,trunk,Autumn,Weekday,116,15.0625,22,101
+NO2,10,東京,都市核心,trunk,Autumn,Weekend,59,10.4166666666667,14,46
+NO2,10,東京,都市核心,trunk,Autumn,Public holiday,14,8.04166666666667,15,12
+NO2,10,東京,都市核心,trunk,Winter,Weekday,122,17.8125,31,104
+NO2,10,東京,都市核心,trunk,Winter,Weekend,63,13.7916666666667,24,54
+NO2,10,東京,都市核心,trunk,Winter,Public holiday,10,9.83333333333333,17,8
+PM25,10,東京,都市核心,trunk,Spring,Weekday,132,9.66666666666667,12,99
+PM25,10,東京,都市核心,trunk,Spring,Weekend,71,9.41666666666667,12,48
+PM25,10,東京,都市核心,trunk,Spring,Public holiday,14,9.10416666666667,11.5,10
+PM25,10,東京,都市核心,trunk,Summer,Weekday,158,8.64583333333333,12,118
+PM25,10,東京,都市核心,trunk,Summer,Weekend,76,8.27083333333333,11,59
+PM25,10,東京,都市核心,trunk,Summer,Public holiday,7,12.25,12,5
+PM25,10,東京,都市核心,trunk,Autumn,Weekday,141,7.625,10,97
+PM25,10,東京,都市核心,trunk,Autumn,Weekend,67,7.79166666666667,10,54
+PM25,10,東京,都市核心,trunk,Autumn,Public holiday,15,7.5,9,11
+PM25,10,東京,都市核心,trunk,Winter,Weekday,114,8.6875,14,89
+PM25,10,東京,都市核心,trunk,Winter,Weekend,55,9.5,17,42
+PM25,10,東京,都市核心,trunk,Winter,Public holiday,8,6.64583333333333,14,7
+OX,11,上野,都市核心,trunk,Spring,Weekend,66,42.125,27,41
+OX,11,上野,都市核心,trunk,Spring,Weekday,116,41,31,83
+OX,11,上野,都市核心,trunk,Spring,Public holiday,13,48.625,37,11
+OX,11,上野,都市核心,trunk,Summer,Weekday,138,34.1875,42,113
+OX,11,上野,都市核心,trunk,Summer,Weekend,67,34.1666666666667,45,61
+OX,11,上野,都市核心,trunk,Autumn,Weekday,113,25.3333333333333,33,88
+OX,11,上野,都市核心,trunk,Autumn,Weekend,60,28.375,30.5,30
+OX,11,上野,都市核心,trunk,Autumn,Public holiday,14,24.8125,21,9
+OX,11,上野,都市核心,trunk,Winter,Weekday,121,25.5416666666667,29,66
+OX,11,上野,都市核心,trunk,Winter,Weekend,61,27.5416666666667,28,36
+OX,11,上野,都市核心,trunk,Winter,Public holiday,10,33.4791666666667,29,3
+OX,11,上野,都市核心,trunk,Summer,Public holiday,5,40.7083333333333,54,4
+NO2,11,上野,都市核心,trunk,Spring,Weekday,121,11.3333333333333,17,100
+NO2,11,上野,都市核心,trunk,Spring,Weekend,61,7.16666666666667,10,42
+NO2,11,上野,都市核心,trunk,Spring,Public holiday,12,10.125,13,10
+NO2,11,上野,都市核心,trunk,Summer,Weekday,124,10.75,15,95
+NO2,11,上野,都市核心,trunk,Summer,Weekend,66,8.04166666666667,13,49
+NO2,11,上野,都市核心,trunk,Summer,Public holiday,6,7.3125,9,4
+NO2,11,上野,都市核心,trunk,Autumn,Weekday,115,11.25,17,87
+NO2,11,上野,都市核心,trunk,Autumn,Weekend,63,8.20833333333333,12,48
+NO2,11,上野,都市核心,trunk,Autumn,Public holiday,13,6.75,10,12
+NO2,11,上野,都市核心,trunk,Winter,Weekday,116,16.4375,29,93
+NO2,11,上野,都市核心,trunk,Winter,Weekend,61,12.0416666666667,23,51
+NO2,11,上野,都市核心,trunk,Winter,Public holiday,12,7.29166666666667,14,7
+PM25,11,上野,都市核心,trunk,Spring,Weekend,69,10.4166666666667,11,42
+PM25,11,上野,都市核心,trunk,Spring,Weekday,142,10.4583333333333,11,100
+PM25,11,上野,都市核心,trunk,Spring,Public holiday,14,11.2291666666667,11,14
+PM25,11,上野,都市核心,trunk,Summer,Weekday,165,9.25,12,115
+PM25,11,上野,都市核心,trunk,Summer,Weekend,77,8.875,12,56
+PM25,11,上野,都市核心,trunk,Summer,Public holiday,7,11.9583333333333,13,5
+PM25,11,上野,都市核心,trunk,Autumn,Weekday,152,7.95833333333333,10,110
+PM25,11,上野,都市核心,trunk,Autumn,Weekend,64,8.77083333333333,10,51
+PM25,11,上野,都市核心,trunk,Autumn,Public holiday,15,8.08333333333333,9,12
+PM25,11,上野,都市核心,trunk,Winter,Weekday,116,9.22916666666667,14,85
+PM25,11,上野,都市核心,trunk,Winter,Weekend,52,11.0625,16.5,41
+PM25,11,上野,都市核心,trunk,Winter,Public holiday,8,5.79166666666667,10.5,5
+OX,12,大宮,共用主轴及分岔,trunk,Spring,Weekday,137,40.7083333333333,36,97
+OX,12,大宮,共用主轴及分岔,trunk,Spring,Weekend,75,40.5,26,53
+OX,12,大宮,共用主轴及分岔,trunk,Spring,Public holiday,14,46.3125,44,11
+OX,12,大宮,共用主轴及分岔,trunk,Summer,Weekday,149,34.5416666666667,45,126
+OX,12,大宮,共用主轴及分岔,trunk,Summer,Weekend,77,36.3333333333333,47,63
+OX,12,大宮,共用主轴及分岔,trunk,Summer,Public holiday,3,16.9166666666667,28,2
+OX,12,大宮,共用主轴及分岔,trunk,Autumn,Weekday,140,25.4791666666667,35.5,95
+OX,12,大宮,共用主轴及分岔,trunk,Autumn,Weekend,74,26.75,31,54
+OX,12,大宮,共用主轴及分岔,trunk,Autumn,Public holiday,9,30.0833333333333,23,7
+OX,12,大宮,共用主轴及分岔,trunk,Winter,Weekday,136,23.0833333333333,30,85
+OX,12,大宮,共用主轴及分岔,trunk,Winter,Weekend,72,26.4166666666667,28,39
+OX,12,大宮,共用主轴及分岔,trunk,Winter,Public holiday,7,33.4583333333333,28,4
+NO2,12,大宮,共用主轴及分岔,trunk,Spring,Weekday,135,9.41666666666667,12,105
+NO2,12,大宮,共用主轴及分岔,trunk,Spring,Weekend,75,6.625,8,50
+NO2,12,大宮,共用主轴及分岔,trunk,Spring,Public holiday,14,7.83333333333333,10.5,9
+NO2,12,大宮,共用主轴及分岔,trunk,Summer,Weekday,147,7.70833333333333,9,92
+NO2,12,大宮,共用主轴及分岔,trunk,Summer,Weekend,77,6.25,8,45
+NO2,12,大宮,共用主轴及分岔,trunk,Summer,Public holiday,3,4.79166666666667,6,2
+NO2,12,大宮,共用主轴及分岔,trunk,Autumn,Weekday,143,9.66666666666667,13,110
+NO2,12,大宮,共用主轴及分岔,trunk,Autumn,Weekend,74,7.52083333333333,9,45
+NO2,12,大宮,共用主轴及分岔,trunk,Autumn,Public holiday,9,6.66666666666667,11,7
+NO2,12,大宮,共用主轴及分岔,trunk,Winter,Weekday,136,15.8541666666667,24,108
+NO2,12,大宮,共用主轴及分岔,trunk,Winter,Weekend,72,11.6875,18,59
+NO2,12,大宮,共用主轴及分岔,trunk,Winter,Public holiday,7,7.29166666666667,14,6
+PM25,12,大宮,共用主轴及分岔,trunk,Spring,Weekday,113,9,10,83
+PM25,12,大宮,共用主轴及分岔,trunk,Spring,Weekend,53,9.54166666666667,10,36
+PM25,12,大宮,共用主轴及分岔,trunk,Spring,Public holiday,11,9.41666666666667,11,10
+PM25,12,大宮,共用主轴及分岔,trunk,Summer,Weekday,123,9.08333333333333,12,84
+PM25,12,大宮,共用主轴及分岔,trunk,Summer,Weekend,54,8.16666666666667,10,43
+PM25,12,大宮,共用主轴及分岔,trunk,Autumn,Weekday,114,7.97916666666667,10,75
+PM25,12,大宮,共用主轴及分岔,trunk,Autumn,Weekend,47,9.125,12,36
+PM25,12,大宮,共用主轴及分岔,trunk,Autumn,Public holiday,10,8.35416666666667,10,7
+PM25,12,大宮,共用主轴及分岔,trunk,Winter,Weekday,69,9.70833333333333,17,62
+PM25,12,大宮,共用主轴及分岔,trunk,Winter,Weekend,33,10,18,30
+PM25,12,大宮,共用主轴及分岔,trunk,Winter,Public holiday,4,8.9375,19.5,3
+PM25,12,大宮,共用主轴及分岔,trunk,Summer,Public holiday,5,8.83333333333333,10,3
+OX,13,熊谷,西北支线,northwest,Spring,Weekday,125,41.9583333333333,41,92
+OX,13,熊谷,西北支线,northwest,Spring,Weekend,75,42.625,33,51
+OX,13,熊谷,西北支线,northwest,Spring,Public holiday,15,47.2916666666667,54,12
+OX,13,熊谷,西北支线,northwest,Summer,Weekday,130,35.1666666666667,47.5,114
+OX,13,熊谷,西北支线,northwest,Summer,Weekend,77,37.5,45,62
+OX,13,熊谷,西北支线,northwest,Summer,Public holiday,6,28.2291666666667,36.5,5
+OX,13,熊谷,西北支线,northwest,Autumn,Weekday,128,26.875,37,94
+OX,13,熊谷,西北支线,northwest,Autumn,Weekend,74,27.3541666666667,32,52
+OX,13,熊谷,西北支线,northwest,Autumn,Public holiday,15,25.7916666666667,28,8
+OX,13,熊谷,西北支线,northwest,Winter,Weekday,131,28.625,31,72
+OX,13,熊谷,西北支线,northwest,Winter,Weekend,73,31.25,29,46
+OX,13,熊谷,西北支线,northwest,Winter,Public holiday,12,38.0208333333333,26,4
+NO2,13,熊谷,西北支线,northwest,Spring,Weekday,126,7.45833333333333,11,93
+NO2,13,熊谷,西北支线,northwest,Spring,Weekend,73,4.70833333333333,6,41
+NO2,13,熊谷,西北支线,northwest,Spring,Public holiday,13,5.5,8,9
+NO2,13,熊谷,西北支线,northwest,Summer,Weekday,130,5.70833333333333,7,82
+NO2,13,熊谷,西北支线,northwest,Summer,Weekend,76,3.72916666666667,6,46
+NO2,13,熊谷,西北支线,northwest,Summer,Public holiday,6,2.58333333333333,6,3
+NO2,13,熊谷,西北支线,northwest,Autumn,Weekday,122,7.375,10,97
+NO2,13,熊谷,西北支线,northwest,Autumn,Weekend,74,4.58333333333333,7,45
+NO2,13,熊谷,西北支线,northwest,Autumn,Public holiday,15,3.95833333333333,5,7
+NO2,13,熊谷,西北支线,northwest,Winter,Weekday,128,11.1458333333333,20,101
+NO2,13,熊谷,西北支线,northwest,Winter,Weekend,73,6.66666666666667,12,49
+NO2,13,熊谷,西北支线,northwest,Winter,Public holiday,14,4.14583333333333,10,12
+PM25,13,熊谷,西北支线,northwest,Spring,Weekday,165,12.0416666666667,12,123
+PM25,13,熊谷,西北支线,northwest,Spring,Weekend,76,11.1458333333333,11,59
+PM25,13,熊谷,西北支线,northwest,Spring,Public holiday,15,12.4166666666667,12,11
+PM25,13,熊谷,西北支线,northwest,Summer,Weekday,165,10.625,11,120
+PM25,13,熊谷,西北支线,northwest,Summer,Weekend,71,10.1666666666667,11,47
+PM25,13,熊谷,西北支线,northwest,Summer,Public holiday,7,8.29166666666667,12,6
+PM25,13,熊谷,西北支线,northwest,Autumn,Weekday,155,9.25,12,109
+PM25,13,熊谷,西北支线,northwest,Autumn,Weekend,64,9.5,11,52
+PM25,13,熊谷,西北支线,northwest,Autumn,Public holiday,15,9.04166666666667,11,12
+PM25,13,熊谷,西北支线,northwest,Winter,Weekday,159,8.5,12,116
+PM25,13,熊谷,西北支线,northwest,Winter,Weekend,68,9.95833333333333,14,51
+PM25,13,熊谷,西北支线,northwest,Winter,Public holiday,14,6.27083333333333,8.5,9
+OX,14,本庄,西北支线,northwest,Spring,Weekday,129,40.8333333333333,38,83
+OX,14,本庄,西北支线,northwest,Spring,Weekend,77,41.875,34,42
+OX,14,本庄,西北支线,northwest,Spring,Public holiday,13,46,51,12
+OX,14,本庄,西北支线,northwest,Summer,Weekday,130,34.6458333333333,48,107
+OX,14,本庄,西北支线,northwest,Summer,Weekend,77,35.8333333333333,47,59
+OX,14,本庄,西北支线,northwest,Summer,Public holiday,6,28.7083333333333,40.5,6
+OX,14,本庄,西北支线,northwest,Autumn,Weekday,122,27.2708333333333,38,83
+OX,14,本庄,西北支线,northwest,Autumn,Weekend,72,26.3958333333333,33,49
+OX,14,本庄,西北支线,northwest,Autumn,Public holiday,15,22.5833333333333,21,9
+OX,14,本庄,西北支线,northwest,Winter,Weekday,125,27.9583333333333,33,56
+OX,14,本庄,西北支线,northwest,Winter,Weekend,73,30.5,29,34
+OX,14,本庄,西北支线,northwest,Winter,Public holiday,14,36.3541666666667,20.5,7
+NO2,14,本庄,西北支线,northwest,Spring,Weekday,163,6.29166666666667,8,112
+NO2,14,本庄,西北支线,northwest,Spring,Weekend,77,4.25,5,42
+NO2,14,本庄,西北支线,northwest,Spring,Public holiday,16,4.95833333333333,6,14
+NO2,14,本庄,西北支线,northwest,Summer,Weekday,167,5.45833333333333,6,83
+NO2,14,本庄,西北支线,northwest,Summer,Weekend,77,3.83333333333333,5,39
+NO2,14,本庄,西北支线,northwest,Summer,Public holiday,7,3.79166666666667,5,5
+NO2,14,本庄,西北支线,northwest,Autumn,Weekday,163,6.125,9,117
+NO2,14,本庄,西北支线,northwest,Autumn,Weekend,74,4.52083333333333,6,51
+NO2,14,本庄,西北支线,northwest,Autumn,Public holiday,17,4.29166666666667,5,11
+NO2,14,本庄,西北支线,northwest,Winter,Weekday,165,7.79166666666667,17,128
+NO2,14,本庄,西北支线,northwest,Winter,Weekend,73,5.25,12,51
+NO2,14,本庄,西北支线,northwest,Winter,Public holiday,15,3.08333333333333,7,12
+OX,15,高崎,西北支线,northwest,Spring,Weekday,131,39.625,39,94
+OX,15,高崎,西北支线,northwest,Spring,Weekend,77,40.4583333333333,36,48
+OX,15,高崎,西北支线,northwest,Spring,Public holiday,13,42.25,48,11
+OX,15,高崎,西北支线,northwest,Summer,Weekday,136,33.4791666666667,47,108
+OX,15,高崎,西北支线,northwest,Summer,Weekend,78,32.9583333333333,44,67
+OX,15,高崎,西北支线,northwest,Summer,Public holiday,5,33.6666666666667,37,5
+OX,15,高崎,西北支线,northwest,Autumn,Weekday,126,26.1041666666667,39,91
+OX,15,高崎,西北支线,northwest,Autumn,Weekend,74,26,32,52
+OX,15,高崎,西北支线,northwest,Autumn,Public holiday,16,22.7708333333333,24.5,10
+OX,15,高崎,西北支线,northwest,Winter,Weekday,128,26.9791666666667,32.5,68
+OX,15,高崎,西北支线,northwest,Winter,Weekend,73,29.2916666666667,27,38
+OX,15,高崎,西北支线,northwest,Winter,Public holiday,14,34.6041666666667,26,4
+NO2,15,高崎,西北支线,northwest,Spring,Weekday,162,7.35416666666667,9.5,120
+NO2,15,高崎,西北支线,northwest,Spring,Weekend,77,5.04166666666667,6,50
+NO2,15,高崎,西北支线,northwest,Spring,Public holiday,16,5.5625,6.5,9
+NO2,15,高崎,西北支线,northwest,Summer,Weekday,169,6.125,6,98
+NO2,15,高崎,西北支线,northwest,Summer,Weekend,78,4.5625,4,31
+NO2,15,高崎,西北支线,northwest,Summer,Public holiday,7,4.20833333333333,4,2
+NO2,15,高崎,西北支线,northwest,Autumn,Weekday,156,6.33333333333333,9,108
+NO2,15,高崎,西北支线,northwest,Autumn,Weekend,74,4.97916666666667,7,56
+NO2,15,高崎,西北支线,northwest,Autumn,Public holiday,17,4.125,6,9
+NO2,15,高崎,西北支线,northwest,Winter,Weekday,161,9.04166666666667,18,133
+NO2,15,高崎,西北支线,northwest,Winter,Weekend,73,6.125,13,61
+NO2,15,高崎,西北支线,northwest,Winter,Public holiday,15,4.45833333333333,8,11
+OX,16,古河,东北支线,northeast,Spring,Weekday,135,36.7916666666667,39,91
+OX,16,古河,东北支线,northeast,Spring,Weekend,74,38.5208333333333,37,55
+OX,16,古河,东北支线,northeast,Spring,Public holiday,13,41.1666666666667,59,11
+OX,16,古河,东北支线,northeast,Summer,Weekday,138,32.5,53.5,115
+OX,16,古河,东北支线,northeast,Summer,Weekend,78,33.0625,55,65
+OX,16,古河,东北支线,northeast,Summer,Public holiday,7,25.5,46,5
+OX,16,古河,东北支线,northeast,Autumn,Weekday,127,22.6666666666667,40,92
+OX,16,古河,东北支线,northeast,Autumn,Weekend,74,22.9375,37,51
+OX,16,古河,东北支线,northeast,Autumn,Public holiday,16,21.9791666666667,31,14
+OX,16,古河,东北支线,northeast,Winter,Weekday,131,22.3333333333333,35,80
+OX,16,古河,东北支线,northeast,Winter,Weekend,73,24.2083333333333,34,37
+OX,16,古河,东北支线,northeast,Winter,Public holiday,14,29.875,34.5,6
+NO2,16,古河,东北支线,northeast,Spring,Weekday,139,7.75,11,105
+NO2,16,古河,东北支线,northeast,Spring,Weekend,76,4.95833333333333,7.5,49
+NO2,16,古河,东北支线,northeast,Spring,Public holiday,13,6.25,9,6
+NO2,16,古河,东北支线,northeast,Summer,Weekday,143,7.33333333333333,10,100
+NO2,16,古河,东北支线,northeast,Summer,Weekend,78,5.125,7.5,43
+NO2,16,古河,东北支线,northeast,Summer,Public holiday,6,4.1875,7.5,2
+NO2,16,古河,东北支线,northeast,Autumn,Weekday,132,8,11,93
+NO2,16,古河,东北支线,northeast,Autumn,Weekend,74,5.70833333333333,8,43
+NO2,16,古河,东北支线,northeast,Autumn,Public holiday,15,4.58333333333333,7,11
+NO2,16,古河,东北支线,northeast,Winter,Weekday,132,10.8541666666667,18,101
+NO2,16,古河,东北支线,northeast,Winter,Weekend,67,7.66666666666667,13,48
+NO2,16,古河,东北支线,northeast,Winter,Public holiday,11,5.79166666666667,11,8
+PM25,16,古河,东北支线,northeast,Spring,Weekend,60,6.8125,9,40
+PM25,16,古河,东北支线,northeast,Spring,Weekday,138,6.75,9,95
+PM25,16,古河,东北支线,northeast,Spring,Public holiday,15,6.58333333333333,10,10
+PM25,16,古河,东北支线,northeast,Summer,Weekday,159,6.70833333333333,9,109
+PM25,16,古河,东北支线,northeast,Summer,Weekend,74,5.85416666666667,9,48
+PM25,16,古河,东北支线,northeast,Summer,Public holiday,7,5.625,9,5
+PM25,16,古河,东北支线,northeast,Autumn,Weekday,132,5.83333333333333,9,94
+PM25,16,古河,东北支线,northeast,Autumn,Weekend,59,6,10,44
+PM25,16,古河,东北支线,northeast,Autumn,Public holiday,13,4.58333333333333,9,8
+PM25,16,古河,东北支线,northeast,Winter,Weekday,104,8.29166666666667,15.5,86
+PM25,16,古河,东北支线,northeast,Winter,Weekend,48,8.91666666666667,16.5,42
+PM25,16,古河,东北支线,northeast,Winter,Public holiday,4,8.54166666666667,13,3
+OX,17,小山,东北支线,northeast,Spring,Weekday,138,37.0416666666667,44,89
+OX,17,小山,东北支线,northeast,Spring,Weekend,76,39,37.5,46
+OX,17,小山,东北支线,northeast,Spring,Public holiday,14,42.9375,60.5,13
+OX,17,小山,东北支线,northeast,Summer,Weekday,145,31.0416666666667,48,126
+OX,17,小山,东北支线,northeast,Summer,Weekend,77,31.9583333333333,48,62
+OX,17,小山,东北支线,northeast,Summer,Public holiday,7,25.7916666666667,49,7
+OX,17,小山,东北支线,northeast,Autumn,Weekday,133,22.375,40,104
+OX,17,小山,东北支线,northeast,Autumn,Weekend,74,23.1875,36.5,50
+OX,17,小山,东北支线,northeast,Autumn,Public holiday,17,20.7916666666667,31,14
+OX,17,小山,东北支线,northeast,Winter,Weekday,129,21.8333333333333,36,76
+OX,17,小山,东北支线,northeast,Winter,Weekend,73,24.3333333333333,36,45
+OX,17,小山,东北支线,northeast,Winter,Public holiday,14,29.0416666666667,35,7
+NO2,17,小山,东北支线,northeast,Spring,Weekday,137,9,14,110
+NO2,17,小山,东北支线,northeast,Spring,Weekend,76,6.27083333333333,9,55
+NO2,17,小山,东北支线,northeast,Spring,Public holiday,14,7.58333333333333,9,10
+NO2,17,小山,东北支线,northeast,Summer,Weekday,142,6.91666666666667,10,107
+NO2,17,小山,东北支线,northeast,Summer,Weekend,77,5.25,7,41
+NO2,17,小山,东北支线,northeast,Summer,Public holiday,7,4.33333333333333,5,2
+NO2,17,小山,东北支线,northeast,Autumn,Weekday,135,8.75,12,103
+NO2,17,小山,东北支线,northeast,Autumn,Weekend,74,6.27083333333333,9,56
+NO2,17,小山,东北支线,northeast,Autumn,Public holiday,17,5,7,9
+NO2,17,小山,东北支线,northeast,Winter,Weekday,132,12.125,22.5,105
+NO2,17,小山,东北支线,northeast,Winter,Weekend,73,9.5,15,58
+NO2,17,小山,东北支线,northeast,Winter,Public holiday,14,6.70833333333333,15.5,11
+PM25,17,小山,东北支线,northeast,Spring,Weekend,70,10.4583333333333,13,56
+PM25,17,小山,东北支线,northeast,Spring,Weekday,150,10.9166666666667,13,116
+PM25,17,小山,东北支线,northeast,Spring,Public holiday,14,11.3333333333333,14.5,12
+PM25,17,小山,东北支线,northeast,Summer,Weekday,177,9.08333333333333,11,120
+PM25,17,小山,东北支线,northeast,Summer,Weekend,75,8.375,13,55
+PM25,17,小山,东北支线,northeast,Summer,Public holiday,7,7.625,11,7
+PM25,17,小山,东北支线,northeast,Autumn,Weekday,148,8.14583333333333,12,108
+PM25,17,小山,东北支线,northeast,Autumn,Weekend,64,8.52083333333333,11.5,48
+PM25,17,小山,东北支线,northeast,Autumn,Public holiday,15,7.20833333333333,11,13
+PM25,17,小山,东北支线,northeast,Winter,Weekday,112,10.5416666666667,18,95
+PM25,17,小山,东北支线,northeast,Winter,Weekend,51,12.2083333333333,22,45
+PM25,17,小山,东北支线,northeast,Winter,Public holiday,8,6.97916666666667,12.5,7
+OX,18,宇都宮,东北支线,northeast,Spring,Weekday,172,39.2916666666667,34,120
+OX,18,宇都宮,东北支线,northeast,Spring,Weekend,39,40.6666666666667,28,20
+OX,18,宇都宮,东北支线,northeast,Spring,Public holiday,14,44.7083333333333,45.5,10
+OX,18,宇都宮,东北支线,northeast,Summer,Weekday,178,32.6875,42,137
+OX,18,宇都宮,东北支线,northeast,Summer,Weekend,37,33.625,39,29
+OX,18,宇都宮,东北支线,northeast,Summer,Public holiday,7,25.5416666666667,45,6
+OX,18,宇都宮,东北支线,northeast,Autumn,Weekday,173,25.0416666666667,32,124
+OX,18,宇都宮,东北支线,northeast,Autumn,Weekend,37,25.8333333333333,27,22
+OX,18,宇都宮,东北支线,northeast,Autumn,Public holiday,15,22.5833333333333,22,12
+OX,18,宇都宮,东北支线,northeast,Winter,Weekday,170,24.4375,30,103
+OX,18,宇都宮,东北支线,northeast,Winter,Weekend,35,27.0833333333333,28,22
+OX,18,宇都宮,东北支线,northeast,Winter,Public holiday,14,29.875,29.5,7
+NO2,18,宇都宮,东北支线,northeast,Spring,Weekday,142,6.8125,9.5,109
+NO2,18,宇都宮,东北支线,northeast,Spring,Weekend,77,5.29166666666667,6,52
+NO2,18,宇都宮,东北支线,northeast,Spring,Public holiday,13,6.16666666666667,8,8
+NO2,18,宇都宮,东北支线,northeast,Summer,Weekday,143,6.125,8,100
+NO2,18,宇都宮,东北支线,northeast,Summer,Weekend,77,5.33333333333333,6,48
+NO2,18,宇都宮,东北支线,northeast,Summer,Public holiday,6,3.64583333333333,5.5,6
+NO2,18,宇都宮,东北支线,northeast,Autumn,Weekday,137,7.16666666666667,11,104
+NO2,18,宇都宮,东北支线,northeast,Autumn,Weekend,74,5.58333333333333,8.5,55
+NO2,18,宇都宮,东北支线,northeast,Autumn,Public holiday,15,4.33333333333333,6,8
+NO2,18,宇都宮,东北支线,northeast,Winter,Weekday,135,11.375,21,109
+NO2,18,宇都宮,东北支线,northeast,Winter,Weekend,70,9.02083333333333,14.5,58
+NO2,18,宇都宮,东北支线,northeast,Winter,Public holiday,14,7.10416666666667,15.5,9

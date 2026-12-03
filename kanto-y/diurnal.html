@@ -1,0 +1,26 @@
+<!doctype html>
+<html lang="zh-CN">
+<head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><meta name="theme-color" content="#2a180e">
+<meta name="description" content="按污染物分析站点日的 24 小时曲线，比较形态、原单位浓度、峰时与季节差异。">
+<title>专题 A · KANTO-Y | ShareAnswer</title>
+<link rel="icon" href="../nnu-emblem.png"><link rel="stylesheet" href="../station.css"><link rel="stylesheet" href="../air-quality-research/study.css"><link rel="stylesheet" href="kanto-y.css">
+<script defer src="actual-data.js"></script><script defer src="kanto-y.js"></script></head>
+<body class="ky-study" data-page="diurnal"><a class="study-skip" href="#main">跳至正文</a>
+<header class="site-header"><div class="header-inner wrap"><a class="identity study-identity" href="../index.html#papers"><img src="../nnu-emblem.png" width="50" height="52" alt=""><span><strong>ShareAnswer</strong><small>返回课程首页</small></span></a><p class="study-local">课程研究成果</p></div></header>
+<nav class="study-nav" aria-label="KANTO-Y 研究导航"><div class="wrap"><a href="index.html">研究总览</a><a href="map.html">Y 形研究地图</a><a href="diurnal.html" aria-current="page">专题 A</a><a href="machine-learning.html">专题 B</a><a href="integrated.html">综合分析</a><a href="methods.html">方法与数据</a><a href="learning.html">互动学习</a><a href="downloads.html">成果下载</a></div></nav>
+<section class="study-top" aria-labelledby="page-title"><div class="wrap"><div><p class="study-kicker">环境大数据分析 · KANTO-Y</p><h1 id="page-title" class="study-title">专题 A｜大气污染日内变化</h1><p class="study-subtitle">按污染物分析站点日的 24 小时曲线，比较形态、原单位浓度、峰时与季节差异。</p></div></div></section>
+<main id="main" class="study-main wrap" tabindex="-1"><section class="study-section ky-evidence" aria-labelledby="omiyadiurnal-title">
+  <div class="ky-feature-copy">
+    <h2 class="study-h2" id="omiyadiurnal-title">先看分岔点的一天</h2>
+    <p>在大宫，把每个日期的 Ox 小时观测排成一列，沿横轴看季节变化，沿纵轴看日本标准时间下的一天。把缺测画成灰格，就能和实际低浓度区分。</p>
+    <p>热图展示一个节点的日期和小时变化。走廊的典型日内形态由各纳入站点的完整曲线聚类后识别，再用原单位对照每类浓度水平。</p>
+  </div>
+  <div class="ky-evidence-figures" data-evidence="A07_date_hour.png"></div>
+</section>
+<section class="study-section"><h2 class="study-h2">典型曲线与原单位对照</h2>
+<p>每个样本是一站一天。完整日曲线由同一污染物的 24 小时观测组成。逐日标准化用于比较峰谷形态，原单位曲线用于理解浓度水平和振幅。</p>
+<div id="topic-results" data-group="A"></div><div id="topic-figures" data-group="A"></div><div id="topic-downloads" data-group="A"></div></section>
+<section class="study-section"><h2 class="study-h2">解读峰时</h2><p>记录首末日边界口径，区分平峰、多峰与单一极值。不同小时计法可能移动整条曲线，地区之间的峰值时刻差还受输送、光化学、天气和站点分布影响。</p></section>
+</main>
+<footer class="site-footer"><div class="wrap footer"><div><strong>ShareAnswer</strong><p>环境大数据分析课程研究 · 课程研究成果</p></div><div class="footer-links"><a href="../index.html#papers">课程大屏</a><a href="../air-quality-research/index.html">此前空气质量聚类研究</a></div></div></footer>
+</body></html>
