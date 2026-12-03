@@ -1,0 +1,29 @@
+algorithm,k,selected,metric,value
+K-means,2,TRUE,Mean silhouette,0.494000599419405
+Ward.D2,2,TRUE,Mean silhouette,0.526947045774326
+K-means,3,FALSE,Mean silhouette,0.313671217566849
+Ward.D2,3,FALSE,Mean silhouette,0.269936331869465
+K-means,4,FALSE,Mean silhouette,0.304688399255317
+Ward.D2,4,FALSE,Mean silhouette,0.263021331286612
+K-means,5,FALSE,Mean silhouette,0.272255134206851
+Ward.D2,5,FALSE,Mean silhouette,0.26131919011681
+K-means,6,FALSE,Mean silhouette,0.265207747279834
+Ward.D2,6,FALSE,Mean silhouette,0.261219941840196
+K-means,7,FALSE,Mean silhouette,0.262525509572187
+Ward.D2,7,FALSE,Mean silhouette,0.221875335902612
+K-means,8,FALSE,Mean silhouette,0.264972123507837
+Ward.D2,8,FALSE,Mean silhouette,0.226085299165555
+K-means,2,TRUE,Within-cluster sum of squares,9632.07638259725
+Ward.D2,2,TRUE,Within-cluster sum of squares,10310.892477503
+K-means,3,FALSE,Within-cluster sum of squares,7726.72600060347
+Ward.D2,3,FALSE,Within-cluster sum of squares,8197.75505953645
+K-means,4,FALSE,Within-cluster sum of squares,6274.99957218584
+Ward.D2,4,FALSE,Within-cluster sum of squares,6929.84447729758
+K-means,5,FALSE,Within-cluster sum of squares,5542.74553143204
+Ward.D2,5,FALSE,Within-cluster sum of squares,6176.41051309296
+K-means,6,FALSE,Within-cluster sum of squares,4966.81336080535
+Ward.D2,6,FALSE,Within-cluster sum of squares,5669.03797692907
+K-means,7,FALSE,Within-cluster sum of squares,4549.32289308697
+Ward.D2,7,FALSE,Within-cluster sum of squares,5253.20746818307
+K-means,8,FALSE,Within-cluster sum of squares,4190.41035595492
+Ward.D2,8,FALSE,Within-cluster sum of squares,4874.52341723939

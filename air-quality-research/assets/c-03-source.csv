@@ -1,0 +1,37 @@
+dimension,group,b_cluster,n,denom,share,dimension_label
+season,Spring,1,559,614,0.91042345276873,Season
+season,Spring,2,55,614,0.0895765472312704,Season
+season,Summer,1,662,664,0.996987951807229,Season
+season,Summer,2,2,664,0.00301204819277108,Season
+season,Autumn,1,569,644,0.883540372670808,Season
+season,Autumn,2,75,644,0.116459627329193,Season
+season,Winter,2,182,617,0.294975688816856,Season
+season,Winter,1,435,617,0.705024311183144,Season
+station_id,Aotizhongxin,1,187,215,0.869767441860465,Site
+station_id,Aotizhongxin,2,28,215,0.130232558139535,Site
+station_id,Changping,1,192,214,0.897196261682243,Site
+station_id,Changping,2,22,214,0.102803738317757,Site
+station_id,Dingling,1,203,217,0.935483870967742,Site
+station_id,Dingling,2,14,217,0.0645161290322581,Site
+station_id,Dongsi,2,36,214,0.168224299065421,Site
+station_id,Dongsi,1,178,214,0.831775700934579,Site
+station_id,Guanyuan,2,30,215,0.13953488372093,Site
+station_id,Guanyuan,1,185,215,0.86046511627907,Site
+station_id,Gucheng,1,181,211,0.85781990521327,Site
+station_id,Gucheng,2,30,211,0.14218009478673,Site
+station_id,Huairou,1,190,201,0.945273631840796,Site
+station_id,Huairou,2,11,201,0.054726368159204,Site
+station_id,Nongzhanguan,1,171,201,0.850746268656716,Site
+station_id,Nongzhanguan,2,30,201,0.149253731343284,Site
+station_id,Shunyi,1,188,209,0.899521531100479,Site
+station_id,Shunyi,2,21,209,0.100478468899522,Site
+station_id,Tiantan,1,186,213,0.873239436619718,Site
+station_id,Tiantan,2,27,213,0.126760563380282,Site
+station_id,Wanliu,1,180,212,0.849056603773585,Site
+station_id,Wanliu,2,32,212,0.150943396226415,Site
+station_id,Wanshouxigong,2,33,217,0.152073732718894,Site
+station_id,Wanshouxigong,1,184,217,0.847926267281106,Site
+weekday_type,Weekday,1,1545,1725,0.895652173913044,Day of week
+weekday_type,Weekend,1,680,814,0.835380835380835,Day of week
+weekday_type,Weekday,2,180,1725,0.104347826086957,Day of week
+weekday_type,Weekend,2,134,814,0.164619164619165,Day of week

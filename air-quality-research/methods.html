@@ -1,0 +1,30 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="theme-color" content="#315c50">
+<meta name="description" content="样本范围、浓度单位、方法选择和可复现材料。">
+
+<title>方法与来源 · 空气质量聚类研究 | ShareAnswer</title>
+<link rel="icon" href="../nnu-emblem.png">
+<link rel="stylesheet" href="../station.css">
+<link rel="stylesheet" href="study.css">
+<script defer src="study.js"></script>
+</head>
+<body>
+<a class="study-skip" href="#main">跳至正文</a>
+<header class="site-header"><div class="header-inner wrap">
+<a class="identity study-identity" href="../#papers"><img src="../nnu-emblem.png" width="50" height="52" alt=""><span><strong>ShareAnswer</strong><small>返回课程首页</small></span></a>
+
+</div></header>
+<nav class="study-nav" aria-label="空气质量研究导航"><div class="wrap"><a href='index.html'>研究总览</a><a href='diurnal.html'>专题 A</a><a href='machine-learning.html'>专题 B</a><a href='integrated.html'>综合分析</a><a href='methods.html' aria-current='page'>方法与来源</a><a href='downloads.html'>成果下载</a></div></nav>
+<section class="study-top" aria-labelledby="page-title"><div class="wrap">
+<p class="study-kicker">环境大数据分析 · 方法与来源</p>
+<h1 id="page-title" class="study-title">数据质量、统计方法与复算</h1>
+<p class="study-subtitle">样本范围、浓度单位、方法选择和可复现材料。</p>
+</div></section>
+<main id="main" class="study-main wrap" tabindex="-1"><section class='study-section'><h2 class='study-h2'>主要结果</h2><ul><li>实际核对 420,768 个计划小时键，无重复或断档。六个污染物的字段缺失率为 1.53%–4.92%，CO 最高。</li><li>两份公开镜像的 12 站记录逐行一致（忽略换行差异）。数据源为 UCI DOI 10.24432/C5RK5G，CC BY 4.0。</li><li>研究使用历史地面观测，气象由最近站匹配。正式源解析、政策因果、站点区域插值和当前空气质量超出本研究设计。</li></ul></section><section class='study-section'><h2 class='study-h2'>图表</h2><div><div class='study-gallery'><figure class='study-figure' data-tags='qa'><a href='assets/methods-01.png' aria-label='QA01 · 月度缺测率原图'><img src='assets/methods-01.png' alt='六污染物按月份的小时缺测比例热图。'></a><figcaption><h3>QA01 · 月度缺测率</h3><p>用于核对覆盖随监测时间与污染物变化。原始负值和极端值以质量标志处理，纳入规则另见 R 工程。</p><p class='study-source'><a href='assets/methods-01.png'>打开原图</a> · <a href='assets/methods-01-source.csv' download>图源 CSV</a></p></figcaption></figure></div></div></section><section class='study-section'><h2 class='study-h2'>数据与许可</h2><p>采用 Song Chen（2017）发表于 UCI Machine Learning Repository 的 Beijing Multi-Site Air Quality 数据集。空气质量记录来自北京市环境监测中心，气象记录按原资料匹配至中国气象局最近气象站。本研究对小时观测实施覆盖检查、日聚合和聚类，网页图表为衍生结果。<a href='https://doi.org/10.24432/C5RK5G'>数据 DOI 10.24432/C5RK5G</a> · <a href='https://archive.ics.uci.edu/dataset/501/beijing+multi+site+air+quality+data'>UCI 数据说明与原始文件</a> · <a href='https://creativecommons.org/licenses/by/4.0/'>CC BY 4.0 许可</a></p></section><section class='study-section'><h2 class='study-h2'>时间键与单位</h2><p>当地时间 Asia/Shanghai。小时表的键为 <code>station_id + local_date + hour</code>，日表与专题间连接使用 <code>station_id + local_date</code>。UCI 的六种原始污染物单位均为 µg/m³，包含 CO。臭氧日均和日最大八小时滑动均值（MDA8）对应不同的聚合量。</p></section><section class='study-section'><h2 class='study-h2'>覆盖、距离与尺度</h2><p>专题 A 主分析要求完整 24 小时曲线，从日内形态中分离浓度水平。专题 B 基于六项各至少 18 个有效小时的日均值进行对比，此门槛用于课程的探索性聚类。风向按圆周数据表示，气象变量用于环境解释。</p></section><section class='study-section'><h2 class='study-h2'>可复算步骤</h2><p>从<a href='downloads.html'>成果下载</a>取得 R 工程，解压后在项目根目录按 README 安装依赖并执行统一入口。网页显示 R 实际运行的预计算结果；图源 CSV、清洗规则、参数选择和运行记录可逐项核对。</p></section></main>
+<footer class="site-footer"><div class="wrap footer"><div><strong>ShareAnswer</strong><p>环境大数据分析课程研究 · UCI 历史观测 · R 预计算结果</p></div><div class="footer-links"><a href="../#papers">课程大屏</a><a href="methods.html">数据来源</a></div></div></footer>
+</body>
+</html>

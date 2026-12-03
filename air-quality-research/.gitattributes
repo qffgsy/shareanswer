@@ -1,0 +1,3 @@
+# Resource checksums match the supplied report, archive and source-data bytes.
+assets/** -text
+downloads/** -text

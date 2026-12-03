@@ -1,0 +1,7 @@
+variant,algorithm,n,n_both_labeled,k,coverage,ari_noise_as_label,ari_both_labeled,eps,variant_name
+log1p_z,K-means,2880,2880,2,1,0.308783914035617,0.308783914035617,,log1p then z-score
+log1p_z,Ward.D2,2880,2880,2,1,0.092713025558641,0.092713025558641,,log1p then z-score
+log1p_z,DBSCAN,2880,2851,1,0.995486111111111,-0.0055545929886108,0,1.2153160962448,log1p then z-score
+O3_MDA8_z,K-means,2844,2844,2,1,0.95347126270424,0.95347126270424,,Replace daily O3 mean with MDA8
+O3_MDA8_z,Ward.D2,2844,2844,2,1,0.845035968518983,0.845035968518983,,Replace daily O3 mean with MDA8
+O3_MDA8_z,DBSCAN,2844,2828,2,0.99507735583685,0.949125629246405,1,1.70436567242326,Replace daily O3 mean with MDA8

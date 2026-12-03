@@ -1,0 +1,4 @@
+pollutant,possible_station_days,A_label,B_eligible,B_reference_label,A_and_B,A_fraction_linked,B_fraction_linked,B_and_not_A,A_but_B_coverage_failed,A_with_B_coverage_but_not_reference,A_and_B_and_variant
+PM25,17532,15143,16044,2880,2539,0.167668229545004,0.881597222222222,341,966,11638,2539
+O3,17532,13547,16044,2880,2348,0.17332250682808,0.815277777777778,532,614,10585,2348
+NO2,17532,14282,16044,2880,2449,0.171474583391682,0.850347222222222,431,766,11067,2449
