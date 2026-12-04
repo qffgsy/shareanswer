@@ -3,33 +3,60 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <meta name="theme-color" content="#173f34">
-  <meta name="description" content="ShareAnswer 大气污染控制工程 19 道教材习题与解析，覆盖大气污染概况、除尘、气体吸收、脱硫和脱硝。">
-  <title>大气污染控制工程 · 习题与解析 | ShareAnswer</title>
+  <meta name="theme-color" content="#eaf4f7">
+  <meta name="description" content="大气污染控制工程期末六种题型专项训练，含教材习题、名词解释与计算题解题引导。">
+  <title>大气污染控制工程 · 题型专项训练 | ShareAnswer</title>
   <link rel="stylesheet" href="style.css">
   <script defer src="app.js"></script>
   <script defer src="../r-course/vendor/tex-svg-full.js"></script>
 </head>
 <body>
-  <header class="hero"><div class="wrap">
-    <nav aria-label="课程导航"><a href="../#papers">← 课程首页</a><a href="final-review/">期末重点复习</a><a href="../search.html?source=air-pollution">全站习题搜索</a><a href="../textbook-reader/">课本阅读器</a></nav>
-    <h1>大气污染控制工程</h1>
-    <p>19 道教材习题与解析 · 按教材第三版页码排序</p>
-  </div></header>
-  <main class="wrap">
-    <div class="filters" role="search" aria-label="在本课程内搜索习题">
-      <label>搜索习题 <input type="search" id="question-search" placeholder="题号、关键词或答案"></label>
-      <label>教材章节 <select id="chapter-filter">
-          <option value="">全部章节</option>
-          <option value="1">第一章 · 大气污染及控制概况</option>
-          <option value="3">第三章 · 除尘技术及装置</option>
-          <option value="4">第四章 · 气态污染物处理技术基础</option>
-          <option value="5">第五章 · 二氧化硫控制技术</option>
-          <option value="6">第六章 · 氮氧化物控制技术</option>
-        </select></label>
-      <p id="search-status" role="status">显示 19 / 19 题</p>
+  <a class="skip-link" href="#study">跳到专项训练</a>
+  <header class="hero">
+    <div class="wrap">
+      <p class="eyebrow">大气污染控制工程</p>
+      <h1>题型专项训练</h1>
+      <nav aria-label="课程导航">
+        <a href="final-review/">期末重点复习</a>
+        <a href="../#papers">ShareAnswer 课程首页</a>
+        <a href="../search.html?source=air-pollution">全站习题搜索</a>
+        <a href="../textbook-reader/">课本阅读器</a>
+      </nav>
     </div>
-    <p id="no-results" hidden>没有符合条件的题目。可更换关键词或选择其他章节。</p>
+  </header>
+  <main class="wrap" id="study">
+    <section id="training" aria-label="按题型训练" hidden>
+      <nav id="type-nav" class="type-nav" aria-label="考试题型"></nav>
+      <div class="filters" role="search" aria-label="筛选专项训练题">
+        <label>搜索题目 <input type="search" id="question-search" placeholder="输入关键词或教材题号" autocomplete="off"></label>
+        <label>教材范围 <select id="chapter-filter"></select></label>
+        <label>题目来源 <select id="origin-filter">
+          <option value="all">全部来源</option>
+          <option value="legacy">教材课后题</option>
+          <option value="practice">本次编制</option>
+        </select></label>
+        <label class="check-filter"><input type="checkbox" id="focus-filter"> 仅看划重点</label>
+      </div>
+      <div class="learning-notes">
+        <details id="book-map">
+          <summary>教材目录与已做习题</summary>
+          <div class="note-body" id="book-map-content"></div>
+        </details>
+        <details id="calculation-map">
+          <summary>计算题设问与解题路线</summary>
+          <div class="note-body" id="calculation-map-content"></div>
+        </details>
+      </div>
+      <div class="results-header">
+        <h2 id="training-title">练习题</h2>
+        <p id="search-status" role="status" aria-live="polite"></p>
+      </div>
+      <p id="no-results" hidden>这一筛选组合下没有题目。可以更换关键词或筛选条件。</p>
+      <div id="questions"></div>
+    </section>
+    <p id="load-status" role="status">正在载入题型训练。</p>
+    <noscript><p>启用 JavaScript 后可以切换题型并自测。下方提供教材课后题及解析。</p></noscript>
+    <div id="legacy-exercises">
     <section class="chapter" aria-labelledby="chapter-1">
       <h2 id="chapter-1">第一章 · 大气污染及控制概况</h2>
       <details class="question" id="p23-q4" data-chapter="1">
@@ -1024,7 +1051,7 @@ M&#x27;=1.1\times376.52
         <div class="q-content">
           <p class="prompt">按自然源和人为源列举氮氧化物的主要来源。</p>
 <p>答：NOₓ的来源主要分为自然源和人为源。</p>
-<p><strong>（1）自然源：</strong> 雷电、土壤微生物活动、自然森林火灾及有机物分解等。</p>
+<p><strong>（1）自然源：</strong> 作答时先写教材列出的土壤和海洋中有机物分解。还可举土壤微生物活动、雷电和自然森林火灾为例。</p>
 <p><strong>（2）人为源：</strong></p>
 <p>① 移动污染源：汽车、飞机、船舶等交通运输工具的燃料燃烧。</p>
 <p>② 固定燃烧源：火力发电厂、工业锅炉、工业炉窑等燃烧化石燃料的过程。</p>
@@ -1142,9 +1169,11 @@ M&#x27;=1.1\times376.52
         </div>
       </details>
     </section>
+    </div>
     <footer class="source">
-      <p>题号依据吴忠标主编《大气污染控制工程》（第三版）。题面按教材内容整理，参考答案、近似假设及计算差异注明于各题。</p>
-      <p><a href="https://chatgpt.com/share/6b07f767-2b94-83ec-9c8b-427b4b22e9d5">查看原始分享对话</a></p>
+      <p>教材为吴忠标主编《大气污染控制工程》第三版。原创练习按教材、课堂课件和课程重点清单编制，各题附出处。</p>
+      <p>教材课后题沿用已有解析。涉及的计算假设、近似和参考答案差异见题内说明。</p>
+      <p><a href="https://chatgpt.com/share/6b07f767-2b94-83ec-9c8b-427b4b22e9d5">查看原始习题解答对话</a></p>
     </footer>
   </main>
 </body>
