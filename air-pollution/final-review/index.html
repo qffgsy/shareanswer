@@ -1,0 +1,74 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#eaf4f7">
+  <title>大气污染控制工程 · 期末重点复习 | ShareAnswer</title>
+  <meta name="description" content="大气污染控制工程期末重点复习，含分章考点、教材和课件图文、公式及自测。">
+  <link rel="canonical" href="https://qffgsy.github.io/shareanswer/air-pollution/final-review/">
+  <link rel="stylesheet" href="style.css">
+  <script defer src="data/review.js"></script>
+  <script defer src="app.js"></script>
+</head>
+<body>
+  <a class="skip" href="#study">跳到复习内容</a>
+  <header class="hero">
+    <div class="wrap hero-inner">
+      <div class="hero-copy">
+        <p class="eyebrow">大气污染控制工程</p>
+        <h1>期末重点复习</h1>
+        <p class="hero-description">沿着老师的重点清单，复习原理、工艺和计算。考点配有教材与课件图文，可切换到自测。</p>
+        <nav class="hero-links" aria-label="课程导航"><a href="../../#papers">ShareAnswer 课程首页</a><a href="../">大气污染控制工程习题</a></nav>
+      </div>
+      <figure class="hero-photo">
+        <img src="assets/intro-haze.png" alt="同一场馆在低能见度和晴朗天气下的对照">
+        <figcaption>能见度对照｜课堂课件《雾霾》</figcaption>
+      </figure>
+    </div>
+  </header>
+  <div class="wrap library">
+    <aside class="sidebar" aria-label="章节和资料">
+      <nav aria-label="复习章节">
+        <h2>复习目录</h2>
+        <div id="chapter-nav"></div>
+      </nav>
+      <details class="sources">
+        <summary>材料与标记说明</summary>
+        <div>
+          <p>复习范围和标记来自课程重点清单《大气污染控制工程重点》。正文中的红字和加粗各自保留，混合标记会拆成小项或在条目内注明。</p>
+          <p>教材为吴忠标主编《大气污染控制工程》第三版，科学出版社。课堂课件包括绪论三份、大气污染控制基础两份、除尘技术及装置两份。</p>
+          <p>教材来源标到对应章节或小节。考点按课程重点清单的章节排列，教材对应标题见各条目。</p>
+        </div>
+      </details>
+    </aside>
+    <main id="study">
+      <div class="study-heading">
+        <h2 id="view-title">全部考点</h2>
+        <button type="button" class="toggle-mode" id="quiz-mode" aria-pressed="false">自测模式</button>
+      </div>
+      <div class="controls" role="search" aria-label="筛选复习考点">
+        <label class="search-field"><span>搜索考点</span><input id="search" type="search" placeholder="输入旋风除尘、亨利定律或 SCR" autocomplete="off"></label>
+        <label class="compact-select"><span>选择章节</span><select id="chapter-select" aria-label="选择章节"></select></label>
+        <div class="filters" id="priority" role="group" aria-label="重点标记">
+          <button type="button" class="filter" data-level="all" aria-pressed="true">全部</button>
+          <button type="button" class="filter" data-level="red" aria-pressed="false">红字重点</button>
+          <button type="button" class="filter" data-level="bold" aria-pressed="false">加粗重点</button>
+          <button type="button" class="filter" data-level="normal" aria-pressed="false">常规复习</button>
+        </div>
+      </div>
+      <div class="results-bar">
+        <p id="status" role="status" aria-live="polite"></p>
+        <button type="button" class="text-button" id="expand">展开本页</button>
+      </div>
+      <noscript><p>请在浏览器中启用 JavaScript 以浏览考点和使用筛选。</p></noscript>
+      <p id="empty" hidden>没有找到符合条件的考点。可以缩短关键词或调整筛选。</p>
+      <div id="reviews"></div>
+    </main>
+  </div>
+  <dialog id="image-dialog" aria-labelledby="image-title">
+    <div class="dialog-head"><p id="image-title"></p><form method="dialog"><button type="submit" class="text-button">关闭</button></form></div>
+    <img id="dialog-image" alt="">
+  </dialog>
+</body>
+</html>
