@@ -12,7 +12,7 @@
   var waterItems = window.ShareAnswerCatalog.extractWater(window.WATER_QUIZ_DATA);
   var electricalItems = [];
   var lawItems = window.ShareAnswerCatalog.extractLaw();
-  var courseItems = { civilization: [], airPollution: [] };
+  var courseItems = { airPollution: [] };
   var courseLoadFailed = false;
   var questionPaths = {
     electrical: 'electrical/',
@@ -104,7 +104,7 @@
   }
 
   function refreshCatalog() {
-    items = waterItems.concat(electricalItems, lawItems, courseItems.civilization, courseItems.airPollution);
+    items = waterItems.concat(electricalItems, lawItems, courseItems.airPollution);
     loaded = !!items.length;
     updateCounts();
     render();
@@ -160,7 +160,6 @@
       document.getElementById('library').scrollIntoView({ behavior: 'smooth' });
     });
   });
-  loadCourseQuestions('civilization', 'intelligent-civilization/questions.json?v=materials-20261126', window.ShareAnswerCatalog.extractCivilization);
   loadCourseQuestions('airPollution', 'air-pollution/questions.json', window.ShareAnswerCatalog.extractAirPollution);
   refreshCatalog();
   frame.addEventListener('load', loadCatalog);

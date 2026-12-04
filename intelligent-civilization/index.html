@@ -6,17 +6,19 @@
   <meta name="theme-color" content="#315c50">
   <meta name="description" content="智能文明课程客观题练习、简答题参考作答与九章复习资料。">
   <title>智能文明题库 · ShareAnswer</title>
-  <link rel="stylesheet" href="style.css?v=materials-20261126">
+  <link rel="stylesheet" href="style.css?v=authorization-20261204">
 </head>
 <body>
 <header class="topbar"><div class="wrap nav"><a class="brand" href="../"><img src="../nnu-emblem.png" alt="" width="40" height="42"><span><strong>ShareAnswer</strong><small>个人课程习题分享</small></span></a><nav aria-label="页面导航"><a href="../#papers">课程大屏</a><a href="../search.html">全站搜索</a><a href="#study">题库与考向</a></nav></div></header>
 <main>
-  <section class="hero"><div class="wrap hero-grid"><div><p class="eyebrow">SHAREANSWER / 课程复习</p><h1>智能文明题库</h1><p class="lead">练习客观题，核对简答题，再按章节回顾人机关系的九个学科视角。</p><div class="actions"><a class="button" href="?type=objective#study">练习客观题</a><a class="outline" href="?type=short#study">复习简答题</a></div></div><aside class="hero-card" aria-label="题库数量"><span>共九章</span><strong><b id="objective-count">—</b> <small>道客观题</small></strong><strong><b id="short-count">—</b> <small>道简答题</small></strong></aside></div></section>
+  <section class="hero"><div class="wrap hero-grid"><div><p class="eyebrow">SHAREANSWER / 课程复习</p><h1>智能文明题库</h1><p class="lead">练习客观题，核对简答题，再按章节回顾人机关系的九个学科视角。</p><div class="actions"><a class="button" href="?type=objective#study" data-study-type="objective">练习客观题</a><a class="outline" href="?type=short#study" data-study-type="short">复习简答题</a></div></div><aside class="hero-card" aria-label="题库数量"><span>共九章</span><strong><b id="objective-count">—</b> <small>道客观题</small></strong><strong><b id="short-count">—</b> <small>道简答题</small></strong></aside></div></section>
   <section class="wrap study" id="study"><div class="section-head"><div><h2>题库与考向</h2><p>单选和判断选定后即时反馈，多选选完再提交。简答题可以先自己组织答案，再展开参考作答。</p></div></div>
+  <form id="access-form" class="access-form"><h3>输入授权码开始复习</h3><p>每次成功加载题库消耗一次机会；本次复习中切换题型不消耗机会。</p><label for="access-code">授权码</label><div class="access-row"><input id="access-code" name="code" inputmode="numeric" pattern="[0-9]{8}" maxlength="8" autocomplete="off" placeholder="请输入 8 位授权码" required><button id="access-submit" type="submit">开始复习</button></div><p id="access-message" role="status" aria-live="polite"></p></form>
+  <div id="authorized-review" hidden>
   <div class="notice"><strong>资料说明</strong> 本页整理了历史题与补充题库，客观题按所附答案反馈。记录有出入或缺少答案时会提示核对。考向和简答作答均供复习参考。</div>
   <div class="toolbar"><div class="fields"><label>关键词<input id="search" type="search" placeholder="搜索题目、选项或知识点" autocomplete="off"></label><label>章节<select id="chapter"><option value="">全部章节</option></select></label><label>题型<select id="type"><option value="">全部题型</option><option value="objective">客观题（全部）</option><option>单选题</option><option>多选题</option><option>判断题</option><option>简答题</option></select></label><button id="clear" type="button">清除筛选</button></div><p id="status" role="status" aria-live="polite">正在加载题库…</p></div>
-  <div id="content"></div><p id="empty" class="empty" hidden>没有找到符合条件的题目，请更换关键词或筛选条件。</p></section>
+  <div id="content"></div><p id="empty" class="empty" hidden>没有找到符合条件的题目，请更换关键词或筛选条件。</p></div></section>
 </main>
 <footer><div class="wrap footer-inner"><div><strong>ShareAnswer</strong><p>个人学习资料分享 · 智能文明</p></div><div><a href="../#papers">返回课程大屏</a><a href="../search.html">搜索其他习题</a></div></div></footer>
-<script src="app.js?v=materials-20261126"></script>
+<script src="app.js?v=authorization-20261204"></script>
 </body></html>

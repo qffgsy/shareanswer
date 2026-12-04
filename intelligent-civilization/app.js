@@ -6,6 +6,12 @@
   var typeSelect = document.getElementById('type');
   var search = document.getElementById('search');
   var empty = document.getElementById('empty');
+  var accessForm = document.getElementById('access-form');
+  var accessCode = document.getElementById('access-code');
+  var accessMessage = document.getElementById('access-message');
+  var accessSubmit = document.getElementById('access-submit');
+  var review = document.getElementById('authorized-review');
+  var authorized = false;
   var sections = [], cards = [];
   function element(tag, text, className) {
     var result = document.createElement(tag);
@@ -149,10 +155,7 @@
   if (initialType === 'short') typeSelect.value = '简答题';
   if (initialType === 'objective') typeSelect.value = 'objective';
 
-  fetch('questions.json?v=materials-20261126').then(function (response) {
-    if (!response.ok) throw new Error('题库加载失败');
-    return response.json();
-  }).then(function (data) {
+  function renderQuestions(data) {
     data.chapters.forEach(function (chapter) {
       var chNo = String(chapter.number);
       var option = element('option', '第 ' + chapter.number + ' 章 · ' + chapter.title);
@@ -199,7 +202,61 @@
     document.getElementById('short-count').textContent = cards.length - objectiveCount;
     update();
     showTarget();
-  }).catch(function () { status.textContent = '题库加载失败，请刷新页面后重试。'; });
+  }
+  accessForm.addEventListener('submit', function (event) {
+    event.preventDefault();
+    if (accessSubmit.disabled || authorized) return;
+    var code = accessCode.value.trim();
+    if (!/^[0-9]{8}$/.test(code)) {
+      accessMessage.textContent = '请输入 8 位数字授权码。';
+      return;
+    }
+    accessSubmit.disabled = true;
+    accessMessage.textContent = '正在验证并加载题库，请稍候…';
+    fetch('https://shareanswer-review-access.workspace-433432.chatgpt.site/api/redeem', {
+      method: 'POST', headers: {'Content-Type': 'application/json'},
+      body: JSON.stringify({code: code}), cache: 'no-store', credentials: 'omit'
+    }).then(function (response) {
+      return response.json().then(function (body) { return {ok: response.ok, body: body}; });
+    }).then(function (result) {
+      if (!result.ok) {
+        var messages = {
+          invalid_code: '授权码无效，请检查后重试。',
+          exhausted: '该授权码的加载机会已用完。',
+          service_unavailable: '授权服务暂不可用，请稍后再试。'
+        };
+        accessMessage.textContent = messages[result.body.error] || '验证失败，请稍后再试。';
+        accessSubmit.disabled = false;
+        return;
+      }
+      if (!result.body.data || !Array.isArray(result.body.data.chapters)) {
+        accessMessage.textContent = '题库数据有误，加载次数可能已扣除，请联系管理员。';
+        return;
+      }
+      try {
+        renderQuestions(result.body.data);
+        authorized = true;
+        accessCode.value = '';
+        accessForm.hidden = true;
+        review.hidden = false;
+        showTarget();
+      } catch (error) {
+        accessMessage.textContent = '题库已加载但显示失败，加载次数可能已扣除，请联系管理员。';
+      }
+    }).catch(function () {
+      accessMessage.textContent = '连接失败，服务器可能已记录本次加载；请先联系管理员确认剩余次数。';
+      accessSubmit.disabled = false;
+    });
+  });
+  document.querySelectorAll('[data-study-type]').forEach(function (link) {
+    link.addEventListener('click', function (event) {
+      event.preventDefault();
+      typeSelect.value = link.dataset.studyType === 'short' ? '简答题' : 'objective';
+      if (authorized) update();
+      document.getElementById('study').scrollIntoView({behavior:'smooth'});
+      if (!authorized) accessCode.focus({preventScroll:true});
+    });
+  });
   search.addEventListener('input', update);
   chapterSelect.addEventListener('change', update);
   typeSelect.addEventListener('change', update);
