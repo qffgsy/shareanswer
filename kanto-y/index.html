@@ -1,29 +1,30 @@
 <!doctype html>
 <html lang="zh-CN">
-<head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><meta name="theme-color" content="#2a180e">
+<head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><meta name="theme-color" content="#182221">
 <meta name="description" content="沿东海道线从湘南海岸进入东京，经大宫分赴两个内陆方向。小组在 18 个铁路节点附近查找大气监测站，比较污染峰时、日内曲线与多污染物组合。">
 <title>研究总览 · KANTO-Y | ShareAnswer</title>
 <link rel="icon" href="../nnu-emblem.png"><link rel="stylesheet" href="../station.css"><link rel="stylesheet" href="../air-quality-research/study.css"><link rel="stylesheet" href="kanto-y.css">
-<script defer src="actual-data.js"></script><script defer src="kanto-y.js"></script><script defer src="guided-reading.js"></script></head>
+<script defer src="actual-data.js"></script><script defer src="kanto-y.js"></script><script defer src="guided-reading.js"></script><script defer src="overview-atlas.js"></script></head>
 <body class="ky-study" data-page="index"><a class="study-skip" href="#main">跳至正文</a>
-<header class="site-header"><div class="header-inner wrap"><a class="identity study-identity" href="../index.html#papers"><img src="../nnu-emblem.png" width="50" height="52" alt=""><span><strong>ShareAnswer</strong><small>返回课程首页</small></span></a><p class="study-local">课程研究成果</p></div></header>
+<header class="site-header"><div class="header-inner wrap"><a class="identity study-identity" href="../index.html#papers"><img src="../nnu-emblem.png" width="50" height="52" alt=""><span><strong>ShareAnswer</strong><small>返回课程首页</small></span></a><p class="study-local">KANTO-Y</p></div></header>
 <nav class="study-nav" aria-label="KANTO-Y 研究导航"><div class="wrap"><a href="index.html" aria-current="page">研究总览</a><a href="map.html">Y 形研究地图</a><a href="diurnal.html">专题 A</a><a href="machine-learning.html">专题 B</a><a href="integrated.html">综合分析</a><a href="methods.html">方法与数据</a><a href="learning.html">互动学习</a><a href="downloads.html">成果下载</a></div></nav>
 <section class="study-top" aria-labelledby="page-title">
   <div class="wrap ky-hero-layout">
     <div class="ky-hero-copy">
-      <p class="study-kicker">KANTO-Y · 环境大数据分析</p>
-      <h1 id="page-title" class="study-title"><span>关东平原</span> <span>Y 形城市走廊</span><br>大气污染研究</h1>
-      <p class="study-subtitle">沿东海道线从湘南进入东京，经大宫向两条内陆支线延伸。以小时监测数据比较污染物的日内变化、组合特征和峰时分异。</p>
-      <ul class="ky-hero-scope" aria-label="研究范围">
-        <li>日本财政年度 2022–2024</li><li>18 个铁路研究节点</li>
-      </ul>
+
+      <h1 id="page-title" class="study-title"><span>关东平原 Y 形城市走廊</span><span>大气污染研究</span></h1>
+      <p class="study-subtitle">沿东海道线从湘南进入东京，经大宫分赴两条内陆支线。逐小时观察污染物如何变化，并比较沿线各地的峰时与污染组合。</p>
+      <dl class="ky-hero-scope" aria-label="研究范围">
+        <div><dt>观测期</dt><dd>2022–2024 财政年度</dd></div>
+        <div><dt>取样范围</dt><dd>18 个铁路节点</dd></div>
+      </dl>
       <div class="ky-hero-actions">
-        <a class="ky-hero-primary" href="#reading">按问题查研究结果</a>
-        <a class="ky-hero-secondary" href="map.html">查看研究地图</a>
+        <a class="ky-hero-primary" href="#reading">查看研究结果</a>
+        <a class="ky-hero-secondary" href="map.html">打开完整地图</a>
       </div>
     </div>
     <figure class="ky-route-diagram">
-      <svg viewBox="0 0 440 219" width="440" height="219" role="img" aria-labelledby="route-title">
+      <svg id="ky-atlas-map" viewBox="0 0 440 219" width="520" height="430" role="img" aria-labelledby="route-title">
     <title id="route-title">东海道线地理采样轴从湘南经东京到大宫，再分往高崎和宇都宫</title>
     <path class="ky-route-guide" d="M22 56H420 M22 110H420 M22 165H420"/>
     <path class="ky-route-main" d="M36 110H270"/>
@@ -39,16 +40,21 @@
     <text class="ky-route-secondary" x="36" y="138">东海道线</text>
     <text class="ky-route-secondary" x="164" y="138">上野东京线</text>
   </svg>
-  <figcaption>地理采样轴示意 · 配色灵感来自 JR 东日本</figcaption>
+      <figcaption>
+        <ul class="ky-hero-legend" aria-label="线路图例">
+          <li>湘南至大宫</li><li>高崎方向</li><li>宇都宫方向</li>
+        </ul>
+        <span>配色灵感来自 JR 东日本</span>
+      </figcaption>
     </figure>
   </div>
 </section>
 <main id="main" class="study-main wrap" tabindex="-1">
 <section id="reading" class="study-section ky-reading" aria-labelledby="reading-title">
-  <h2 id="reading-title" class="study-h2">按问题阅读研究</h2>
+  <h2 id="reading-title" class="study-h2">沿四个问题查证</h2>
   <form id="reading-controls" hidden>
     <fieldset class="ky-question-set">
-      <legend>想先看哪个问题？</legend>
+      <legend class="ky-screen-reader">选择要查看的研究问题</legend>
       <div class="ky-question-list">
         <label><input type="radio" name="focus" value="coverage" checked><span>站点怎么选</span></label>
         <label><input type="radio" name="focus" value="diurnal"><span>一天怎样变化</span></label>
