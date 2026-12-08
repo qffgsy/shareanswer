@@ -4,7 +4,7 @@
 <meta name="description" content="沿东海道线从湘南海岸进入东京，经大宫分赴两个内陆方向。小组在 18 个铁路节点附近查找大气监测站，比较污染峰时、日内曲线与多污染物组合。">
 <title>研究总览 · KANTO-Y | ShareAnswer</title>
 <link rel="icon" href="../nnu-emblem.png"><link rel="stylesheet" href="../station.css"><link rel="stylesheet" href="../air-quality-research/study.css"><link rel="stylesheet" href="kanto-y.css">
-<script defer src="actual-data.js"></script><script defer src="kanto-y.js"></script></head>
+<script defer src="actual-data.js"></script><script defer src="kanto-y.js"></script><script defer src="guided-reading.js"></script></head>
 <body class="ky-study" data-page="index"><a class="study-skip" href="#main">跳至正文</a>
 <header class="site-header"><div class="header-inner wrap"><a class="identity study-identity" href="../index.html#papers"><img src="../nnu-emblem.png" width="50" height="52" alt=""><span><strong>ShareAnswer</strong><small>返回课程首页</small></span></a><p class="study-local">课程研究成果</p></div></header>
 <nav class="study-nav" aria-label="KANTO-Y 研究导航"><div class="wrap"><a href="index.html" aria-current="page">研究总览</a><a href="map.html">Y 形研究地图</a><a href="diurnal.html">专题 A</a><a href="machine-learning.html">专题 B</a><a href="integrated.html">综合分析</a><a href="methods.html">方法与数据</a><a href="learning.html">互动学习</a><a href="downloads.html">成果下载</a></div></nav>
@@ -26,12 +26,46 @@
   </svg>
   <figcaption>地理采样轴示意 · 配色灵感来自 JR 东日本</figcaption>
 </figure></div></section>
-<main id="main" class="study-main wrap" tabindex="-1"><section class="study-section ky-map-feature" aria-labelledby="route-inspiration">
+<main id="main" class="study-main wrap" tabindex="-1">
+<section id="reading" class="study-section ky-reading" aria-labelledby="reading-title">
+  <h2 id="reading-title" class="study-h2">按问题阅读研究</h2>
+  <form id="reading-controls" hidden>
+    <fieldset class="ky-question-set">
+      <legend>想先看哪个问题？</legend>
+      <div class="ky-question-list">
+        <label><input type="radio" name="focus" value="coverage" checked><span>站点怎么选</span></label>
+        <label><input type="radio" name="focus" value="diurnal"><span>一天怎样变化</span></label>
+        <label><input type="radio" name="focus" value="algorithms"><span>三种算法怎么比</span></label>
+        <label><input type="radio" name="focus" value="branches"><span>两条支线峰时差</span></label>
+      </div>
+    </fieldset>
+    <div id="reading-panel" class="ky-reading-panel">
+      <fieldset id="reading-distance" class="ky-radius-set">
+        <legend>一般局距离上限</legend>
+        <label><input type="radio" name="km" value="5" checked> 5 km</label>
+        <label><input type="radio" name="km" value="10"> 10 km</label>
+      </fieldset>
+      <div class="ky-reading-summary" aria-live="polite" aria-atomic="true">
+        <h3 id="reading-claim"></h3>
+        <dl id="reading-metrics" class="ky-reading-metrics"></dl>
+        <p id="reading-context"></p>
+      </div>
+      <div id="reading-links" class="ky-reading-links"></div>
+    </div>
+  </form>
+  <ul id="reading-fallback" class="ky-reading-links">
+    <li><a href="map.html">铁路节点与监测站</a></li>
+    <li><a href="diurnal.html">日内形态</a></li>
+    <li><a href="machine-learning.html">三算法比较</a></li>
+    <li><a href="integrated.html">支线时间剖面</a></li>
+  </ul>
+</section>
+<section class="study-section ky-map-feature" aria-labelledby="route-inspiration">
   <div class="ky-feature-copy">
     <h2 class="study-h2" id="route-inspiration">从东海道线出发</h2>
     <p>东海道线把小田原一带、湘南沿海与横滨、东京串在同一条通勤轴上。列车经上野东京线到大宫，再向高崎线和宇都宫线两个方向延伸。这一条共用主轴和两条内陆支线给了小组 Y 形取样的灵感。</p>
     <p>沿海到都市核心提供对照，两个内陆方向则可在同一时间口径下比较峰时与风向。铁路在研究中用来固定站点和测量车站至监测站的距离。污染峰是否沿走廊先后出现，须依观测和气象条件判断。</p>
-    <p><a href="map.html">查看大宫分岔与监测站配对</a></p>
+    <p><a href="map.html?node=12">查看大宫分岔与监测站配对</a></p>
   </div>
   <div id="overview-map"></div>
 </section>

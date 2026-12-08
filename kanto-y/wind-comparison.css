@@ -1,0 +1,19 @@
+.ky-wind { border-top: 3px solid var(--ky-orange); padding-top: .9rem; scroll-margin-top: 1rem; }
+.ky-wind .study-filter select { min-width: 4.4rem; }
+.ky-wind-summary { font-weight: 650; }
+.ky-wind-branches { list-style: none; margin: 0; padding: 0; }
+.ky-wind-branches li { padding: .75rem 0 .55rem; border-top: 1px solid var(--ky-rule); }
+.ky-wind-row-heading { display: flex; align-items: baseline; flex-wrap: wrap; gap: .15rem .9rem; }
+.ky-wind-branches h3 { margin: 0; font-size: 1.06rem; color: var(--ky-dark); }
+.ky-wind-row-heading p, .ky-wind-values, .ky-wind-scale { margin: 0; font-size: .9rem; color: var(--ky-muted); }
+.ky-wind-values strong { color: var(--ky-dark); }
+.ky-wind-plot { display: block; width: 100%; max-width: 34rem; overflow: visible; }
+.ky-wind-plot path { fill: none; stroke: var(--ky-rule); vector-effect: non-scaling-stroke; }
+.ky-wind-plot .ky-wind-origin { stroke: var(--ky-muted); stroke-dasharray: 3 2; }
+.ky-wind-plot .ky-wind-range { stroke: var(--ky-accent); stroke-width: 2px; }
+.ky-wind-plot circle { fill: var(--ky-accent); }
+.ky-wind-northeast .ky-wind-plot .ky-wind-range { stroke: #a14b37; }
+.ky-wind-northeast .ky-wind-plot circle { fill: #a14b37; }
+.ky-wind-ticks { position: relative; max-width: 34rem; min-height: 1.6rem; margin: .35rem 0 0; color: var(--ky-muted); border-top: 1px solid var(--ky-rule); font-variant-numeric: tabular-nums; font-size: .88rem; }
+.ky-wind-ticks span { position: absolute; transform: translateX(-50%); }
+.ky-wind-scale { text-align: center; max-width: 34rem; }

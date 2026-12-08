@@ -149,7 +149,11 @@
       return [Number((xOffset + (px - minX) * scale).toFixed(1)), Number((baseHeight - yOffset - (py - minY) * scale).toFixed(1))];
     };
     const form = byId('map-filter'), nodeSelect = byId('node');
-    const stationRows = [...data.audit.filter(row => row.monitor_id && selected(row.chosen)), ...data.candidates];
+    const branchSelect = byId('branch'), typeSelect = byId('station-type');
+    const reset = byId('map-reset'), summary = byId('paired-monitor-summary');
+    const nodesByKey = new Map(filtered.map(row => [nodeKey(row.node_id), row]));
+    const audited = data.audit.filter(row => row.monitor_id && selected(row.chosen));
+    const stationRows = [...audited, ...data.candidates];
     const latestByGroup = new Map();
     for (const row of stationRows) {
       const id = [nodeKey(row.node_id), row.station_type].join('/');
@@ -157,11 +161,60 @@
     }
     const present = [...latestByGroup.values()];
 
+    function selectionURL(node = nodeSelect.value, branch = branchSelect.value, type = typeSelect.value) {
+      const url = new URL(window.location.href);
+      for (const [key, value] of [['node', node], ['branch', node ? '' : branch], ['type', type]]) {
+        if (value) url.searchParams.set(key, value);
+        else url.searchParams.delete(key);
+      }
+      return url;
+    }
+
+    function reportSelection(rail, matching) {
+      if (!summary) return;
+      summary.hidden = !rail;
+      if (!rail) {
+        summary.replaceChildren();
+        return;
+      }
+      const paired = matching.find(row => selected(row.chosen));
+      const heading = `<h3 id="paired-monitor-title">${esc(nodeName(rail))}｜测定局配对</h3>`;
+      const distance = row => validNumber(row.distance_km) ? `${Number(row.distance_km).toFixed(2)} km` : '距离未记载';
+      const name = row => `<strong>${esc(row.monitor_name)}</strong>（${esc(row.monitor_id)}）`;
+      if (!paired) {
+        const candidate = matching[0];
+        summary.innerHTML = heading + (candidate
+          ? `<p>${name(candidate)}为${esc(typeLabel[candidate.station_type] || candidate.station_type)}地理候选，距参考站 ${esc(candidate.rail_station || rail.rail_station)} ${distance(candidate)}。该局未标为正式配对。</p>`
+          : '<p>当前筛选没有该节点的测定局记录。</p>');
+        return;
+      }
+      const years = String(paired.available_years || '').split(/[;/]/).filter(Boolean).map(esc).join('、');
+      const details = [['A_valid_days', 'A 有效日'], ['B_valid_days', 'B 有效日'], ['AB_overlap_days', 'A/B 共同有效日']]
+        .filter(([key]) => validNumber(paired[key]))
+        .map(([key, label]) => `${label} ${Number(paired[key]).toLocaleString('zh-CN')}`).join(' · ');
+      const closer = data.candidates.filter(row =>
+        nodeKey(row.node_id) === nodeKey(rail.node_id) && row.station_type === 'general' &&
+        row.rail_station === paired.rail_station && validNumber(row.distance_km) &&
+        Number(row.distance_km) < Number(paired.distance_km))
+        .sort((a, b) => Number(a.distance_km) - Number(b.distance_km))[0];
+      const reasonLabels = {
+        'Eligible alternative, one station per node': '符合条件，正式分析每节点选用一局',
+        'At least one pollutant-year below 75% expected hours': '至少一组污染物与财政年度的有效小时不足 75%',
+        'At least one fiscal-year/season below 50% shared days': '至少一组财政年度与季节的共同有效日不足 50%',
+        'No parsed valid hourly records': '未解析到有效小时记录',
+      };
+      const excluded = closer && data.audit.find(row => nodeKey(row.node_id) === nodeKey(rail.node_id) && row.monitor_id === closer.monitor_id && row.rail_station === closer.rail_station);
+      summary.innerHTML = heading + `<p>正式配对为${name(paired)}，距参考站 ${esc(paired.rail_station || rail.rail_station)} ${distance(paired)}${years ? `，记录涵盖 ${years} 财政年度` : ''}。</p>` +
+        (details ? `<p>${details}</p>` : '') +
+        (closer ? `<p>附近较近的一般局${name(closer)}距参考站 ${distance(closer)}，${esc(reasonLabels[excluded?.reason] || '本次审计未选为正式配对')}。<a href="methods.html">查看审计口径</a></p>` : '');
+    }
+
     function draw() {
-      const branch = byId('branch').value;
+      const branch = branchSelect.value;
       const route = railLines.map(line => `<polyline class="ky-railpath ky-branch-${esc(line.branch)}${branch && line.branch !== branch ? ' ky-inactive' : ''}" points="${line.points.map(([x, y]) => position(x, y).join(',')).join(' ')}"></polyline>`).join('');
-      const type = byId('station-type').value;
+      const type = typeSelect.value;
       const node = nodeSelect.value;
+      if (reset) reset.disabled = !branch && !type && !node;
       const allowed = filtered.filter(row => (!branch || row.branch === branch) && (!node || nodeKey(row.node_id) === node));
       const activeKeys = new Set(allowed.map(row => nodeKey(row.node_id)));
       const matching = present.filter(row => activeKeys.has(nodeKey(row.node_id)) && (!type || row.station_type === type));
@@ -172,7 +225,8 @@
         const key = nodeKey(row.node_id), muted = activeKeys.has(key) ? '' : ' ky-inactive';
         const anchor = row.branch === 'northeast' || Number(key) % 2 ? 'start' : 'end';
         const delta = anchor === 'start' ? 8 : -8;
-        return `<g class="${muted.trim()}"><circle class="ky-node" cx="${x}" cy="${y}" r="4"><title>${esc(nodeName(row))} ${esc(row.rail_station)}</title></circle><text class="ky-label" x="${x + delta}" y="${y - 3}" text-anchor="${anchor}">${key} ${esc(nodeName(row))}</text></g>`;
+        const target = selectionURL(key).search + window.location.hash;
+        return `<a href="${esc(target)}" data-map-node="${key}" class="ky-node-link${muted}"${key === node ? ' aria-current="location"' : ''} aria-label="查看 ${esc(nodeName(row))} 节点"><circle class="ky-node-hit" cx="${x}" cy="${y}" r="9" fill="transparent"></circle><circle class="ky-node" cx="${x}" cy="${y}" r="4"><title>${esc(nodeName(row))} ${esc(row.rail_station)}</title></circle><text class="ky-label" x="${x + delta}" y="${y - 3}" text-anchor="${anchor}">${key} ${esc(nodeName(row))}</text></a>`;
       }).join('');
       const monitors = matching.map(row => {
         if (!validNumber(row.monitor_lon) || !validNumber(row.monitor_lat) || seenStation.has(row.monitor_id)) return '';
@@ -191,8 +245,9 @@
         const radius = km * scale / 111.195;
         return `<circle class="ky-distance ky-distance-${km}" cx="${x}" cy="${y}" r="${radius}"><title>${km} km 示意范围</title></circle>`;
       }).join('') : '';
-      view.innerHTML = `<figure class="ky-graphic"><svg role="img" aria-labelledby="ky-chart-title ky-chart-desc" viewBox="0 0 ${baseWidth} ${baseHeight}" xmlns="http://www.w3.org/2000/svg"><title id="ky-chart-title">关东走廊铁路节点与监测站</title><desc id="ky-chart-desc">北朝上。当前筛选显示 ${allowed.length} 个铁路节点与 ${seenStation.size} 个具有地图坐标的测定局。精确名称、距离与状态见下表。</desc>${circles}${route}${stops}${alternativePoints}${monitors}<text class="ky-label" x="20" y="24">↑ 北</text></svg><figcaption>${route ? '<span class="ky-map-legend"><span class="ky-key-trunk">共用主轴</span><span class="ky-key-west">高崎方向</span><span class="ky-key-east">宇都宫方向</span></span>铁路坐标采用日本国土交通省的铁路地理数据。' : '本次构建仅加载了经核对的节点坐标。'} 深色边框为质量审计选定局。${reference ? `以${esc(nodeName(reference))}为中心的实线与虚线分别示意 5 km、10 km 范围。` : ''}</figcaption></figure>`;
+      view.innerHTML = `<figure class="ky-graphic"><svg role="group" aria-labelledby="ky-chart-title" aria-describedby="ky-chart-desc" viewBox="0 0 ${baseWidth} ${baseHeight}" xmlns="http://www.w3.org/2000/svg"><title id="ky-chart-title">关东走廊铁路节点与监测站</title><desc id="ky-chart-desc">北朝上。当前筛选显示 ${allowed.length} 个铁路节点与 ${seenStation.size} 个具有地图坐标的测定局。精确名称、距离与状态见下表。</desc>${circles}${route}${alternativePoints}${monitors}${stops}<text class="ky-label" x="20" y="24">↑ 北</text></svg><figcaption>${route ? '<span class="ky-map-legend"><span class="ky-key-trunk">共用主轴</span><span class="ky-key-west">高崎方向</span><span class="ky-key-east">宇都宫方向</span></span>铁路坐标采用日本国土交通省的铁路地理数据。' : '本次构建仅加载了经核对的节点坐标。'} 深色边框为质量审计选定局。可点选铁路节点查看配对资料。${reference ? `以${esc(nodeName(reference))}为中心的实线与虚线分别示意 5 km、10 km 范围。` : ''}</figcaption></figure>`;
       byId('map-status').textContent = `当前筛选 ${allowed.length} 个铁路节点，${seenStation.size} 个不同的测定局。`;
+      reportSelection(chosenNode, matching);
       const display = allowed.flatMap(rail => {
         const options = matching.filter(row => nodeKey(row.node_id) === nodeKey(rail.node_id));
         return (options.length ? options : [{}]).map(row => ({
@@ -208,20 +263,53 @@
       byId('station-table').innerHTML = table('当前筛选节点及代表测定局', [['node', '铁路节点'], ['branch', '方向'], ['monitor', '测定局'], ['type', '站型'], ['distance', '距离（km）'], ['status', '状态'], ['reason', '审计说明', true]], display);
     }
 
-    function groupOptions() {
-      const branch = byId('branch').value;
-      const old = nodeSelect.value;
+    function groupOptions(node) {
+      const branch = branchSelect.value;
       const options = filtered.filter(row => !branch || row.branch === branch);
       nodeSelect.innerHTML = '<option value="">全部节点</option>' + options.map(row => `<option value="${nodeKey(row.node_id)}">${esc(nodeName(row))}</option>`).join('');
-      if (options.some(row => nodeKey(row.node_id) === old)) nodeSelect.value = old;
+      if (options.some(row => nodeKey(row.node_id) === node)) nodeSelect.value = node;
     }
-    groupOptions();
+
+    function applySelection({ node = '', branch = '', type = '' } = {}) {
+      branchSelect.value = nodesByKey.get(node)?.branch || (Object.hasOwn(branchLabel, branch) ? branch : '');
+      typeSelect.value = Object.hasOwn(typeLabel, type) ? type : '';
+      groupOptions(node);
+    }
+
+    function readLocation() {
+      const query = new URLSearchParams(window.location.search);
+      applySelection({ node: nodeKey(query.get('node')), branch: query.get('branch'), type: query.get('type') });
+      draw();
+    }
+
+    function showSelection() {
+      const url = selectionURL();
+      if (url.href !== window.location.href) history.pushState(null, '', url);
+      draw();
+    }
+
     form.hidden = false;
     form.addEventListener('change', event => {
-      if (event.target === byId('branch')) groupOptions();
-      draw();
+      if (event.target === branchSelect) groupOptions(nodeSelect.value);
+      if (event.target === nodeSelect && nodeSelect.value) applySelection({ node: nodeSelect.value, type: typeSelect.value });
+      showSelection();
     });
-    draw();
+    reset?.addEventListener('click', () => {
+      applySelection();
+      showSelection();
+      branchSelect.focus();
+    });
+    view.addEventListener('click', event => {
+      const link = event.target.closest('a[data-map-node]');
+      if (!link || event.button !== 0 || event.metaKey || event.ctrlKey || event.shiftKey || event.altKey) return;
+      const node = link.dataset.mapNode;
+      event.preventDefault();
+      applySelection({ node, type: typeSelect.value });
+      showSelection();
+      view.querySelector('a[aria-current]').focus({ preventScroll: true });
+    });
+    window.addEventListener('popstate', readLocation);
+    readLocation();
   }
 
   const fileType = { map: '科研地图', figures: '科研图表', report: '研究报告', slide: '汇报课件', notes: '逐页讲稿', learning: '学习与答辩', audit: '数据审计', table: '图源数据', code: 'R 工程' };

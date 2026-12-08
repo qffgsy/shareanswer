@@ -89,6 +89,26 @@
 .study-downloads a { display: inline-block; }
 .ky-source-link { font-size: .86rem; }
 .study-downloads a { max-width: 100%; overflow-wrap: anywhere; }
+.ky-reading { border-top: 3px solid var(--ky-orange); padding-top: 1rem; }
+.ky-reading form { margin: 0; }
+.ky-question-set,.ky-radius-set { border: 0; padding: 0; margin: 0 0 .8rem; min-inline-size: 0; }
+.ky-question-set legend,.ky-radius-set legend { margin-bottom: .55rem; padding: 0; font-weight: 650; color: var(--ky-muted); }
+.ky-question-list { display: flex; flex-wrap: wrap; gap: .45rem 1rem; }
+.ky-question-list label,.ky-radius-set label { display: inline-flex; align-items: center; gap: .42rem; min-height: 2.75rem; cursor: pointer; }
+.ky-question-list label { padding: .25rem .65rem; border-bottom: 2px solid var(--ky-rule); }
+.ky-question-list label:has(input:checked) { background: var(--ky-tint); border-color: var(--ky-accent); color: var(--ky-dark); font-weight: 700; }
+.ky-radius-set label { margin-right: 1.3rem; min-height: 2.35rem; }
+.ky-reading input[type="radio"] { inline-size: 1rem; block-size: 1rem; margin: 0; accent-color: var(--ky-accent); }
+.ky-reading-panel { background: var(--ky-paper); padding: clamp(.85rem,2vw,1.4rem); border-left: 3px solid var(--ky-orange); }
+.ky-reading-panel h3 { margin: 0 0 .7rem; font-size: clamp(1.15rem,2.4vw,1.45rem); line-height: 1.4; color: var(--ky-dark); }
+.ky-reading-metrics { display: flex; flex-wrap: wrap; gap: .65rem 1.8rem; margin: 0; }
+.ky-reading-metrics > div { flex: 0 1 auto; min-width: min(100%, 8rem); border-top: 1px solid var(--ky-rule); padding-top: .4rem; }
+.ky-reading-metrics dt { font-weight: 600; color: var(--ky-muted); }
+.ky-reading-metrics dd { margin: 0; font-size: 1.3rem; font-weight: 720; font-variant-numeric: tabular-nums; color: var(--ky-dark); }
+.ky-reading-panel p { max-width: 75ch; margin: .75rem 0 0; }
+.ky-reading-links { display: flex; flex-wrap: wrap; gap: .4rem 1.25rem; padding: 0; margin: .8rem 0 0; list-style: none; }
+.ky-reading-links a { font-weight: 650; }
+.ky-reading [hidden] { display: none; }
 @media (max-width: 820px) {
   .ky-hero-layout,.ky-map-feature,.ky-evidence { grid-template-columns: minmax(0,1fr); }
   .ky-route-diagram { max-width: 30rem; border-left: 0; border-top: 1px solid #72523d; padding: .15rem 0 0; }
@@ -97,4 +117,6 @@
 @media (max-width: 650px) {
   .ky-branch-figures,.ky-study .study-jumps a { grid-template-columns: minmax(0,1fr); gap: .35rem; }
   .ky-study .study-jumps a { padding-left: 0; }
+  .ky-question-list { display: grid; grid-template-columns: repeat(2,minmax(0,1fr)); gap: .35rem .45rem; }
+  .ky-question-list label { padding-inline: .35rem; font-size: .95rem; }
 }

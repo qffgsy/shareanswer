@@ -1,0 +1,23 @@
+#map-reset {
+  padding: .42rem .65rem;
+  border: 1px solid var(--ky-rule);
+  background: white;
+  color: var(--ky-accent);
+  font: inherit;
+  cursor: pointer;
+}
+#map-reset:not(:disabled):hover { background: var(--ky-tint); }
+#map-reset:disabled { color: var(--ky-muted); opacity: .6; cursor: default; }
+#map-reset:focus-visible { outline: 3px solid var(--ky-accent); outline-offset: 3px; }
+#paired-monitor-title { margin: .12rem 0 .45rem; color: var(--ky-dark); font-size: 1.1rem; line-height: 1.4; }
+#interactive-map .ky-node-link { cursor: pointer; }
+#interactive-map .ky-node-link:is(:hover,:focus-visible,[aria-current]) { opacity: 1; }
+#interactive-map .ky-node-link:is(:hover,:focus-visible,[aria-current]) .ky-node {
+  fill: var(--ky-orange);
+  stroke: var(--ky-dark);
+  stroke-width: 2.5px;
+}
+#interactive-map .ky-node-link:focus-visible .ky-node-hit {
+  stroke: var(--ky-accent);
+  stroke-width: 2px;
+}
