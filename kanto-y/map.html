@@ -9,19 +9,36 @@
 <header class="site-header"><div class="header-inner wrap"><a class="identity study-identity" href="../index.html#papers"><img src="../nnu-emblem.png" width="50" height="52" alt=""><span><strong>ShareAnswer</strong><small>返回课程首页</small></span></a><p class="study-local">课程研究成果</p></div></header>
 <nav class="study-nav" aria-label="KANTO-Y 研究导航"><div class="wrap"><a href="index.html">研究总览</a><a href="map.html" aria-current="page">Y 形研究地图</a><a href="diurnal.html">专题 A</a><a href="machine-learning.html">专题 B</a><a href="integrated.html">综合分析</a><a href="methods.html">方法与数据</a><a href="learning.html">互动学习</a><a href="downloads.html">成果下载</a></div></nav>
 <section class="study-top" aria-labelledby="page-title"><div class="wrap"><div><p class="study-kicker">环境大数据分析 · KANTO-Y</p><h1 id="page-title" class="study-title">18 节点与监测站</h1><p class="study-subtitle">沿海、都市核心与两个北部方向共享统一的站点筛选口径。</p></div></div></section>
-<main id="main" class="study-main wrap" tabindex="-1"><section class="study-section">
-<h2 class="study-h2">浏览铁路节点与测定局</h2>
-<p>东海道线及上野东京线构成小田原至大宫的共用主轴。到大宫后可分开查看高崎方向的熊谷、本庄、高崎，以及宇都宫方向的栗桥、小山、宇都宫。切换方向或节点即可核对该组车站与测定局的配对。</p>
-<form class="study-filter" id="map-filter" autocomplete="off" hidden>
-  <label for="branch">方向</label><select id="branch"><option value="">全部方向</option><option value="trunk">共用主轴</option><option value="northwest">高崎方向</option><option value="northeast">宇都宫方向</option></select>
-  <label for="node">节点</label><select id="node"><option value="">全部节点</option></select>
-  <label for="station-type">测定局</label><select id="station-type"><option value="">所有类型</option><option value="general">一般局</option><option value="road">自排局</option></select>
-  <button id="map-reset" type="button">清除筛选</button>
-</form>
-<section id="paired-monitor-summary" class="study-callout" aria-labelledby="paired-monitor-title" hidden></section>
-<div id="interactive-map"></div><p id="map-status" role="status"></p>
-<div id="station-table"></div>
-<p>深橙表示共用主轴，两条暖色支线分别标记高崎与宇都宫方向。圆点为铁路节点，蓝色菱形为一般局，三角形为自排局。节点号可与表格对应。配对距离采用车站至测定局的大地直线距离，纳入资格按 <a href="methods.html">数据质量审计</a> 判定。</p>
+<main id="main" class="study-main wrap" tabindex="-1"><section class="study-section" aria-labelledby="map-heading">
+<h2 class="study-h2" id="map-heading">沿线测定局配对</h2>
+<p>可按方向、铁路节点和站型筛选，也可直接点选地图中的铁路节点。</p>
+<div class="ky-map-workbench">
+  <div class="ky-map-controls">
+    <form class="study-filter" id="map-filter" aria-label="筛选铁路节点与测定局" autocomplete="off" hidden>
+      <div class="ky-map-field">
+        <label for="branch">线路方向</label>
+        <select id="branch"><option value="">全部方向</option><option value="trunk">共用主轴</option><option value="northwest">高崎方向</option><option value="northeast">宇都宫方向</option></select>
+      </div>
+      <div class="ky-map-field">
+        <label for="node">铁路节点</label>
+        <select id="node"><option value="">全部节点</option></select>
+      </div>
+      <div class="ky-map-field">
+        <label for="station-type">测定局类型</label>
+        <select id="station-type"><option value="">所有类型</option><option value="general">一般局</option><option value="road">自排局</option></select>
+      </div>
+      <button id="map-reset" type="button">清除筛选</button>
+    </form>
+    <p id="map-status" role="status"></p>
+  </div>
+  <div id="interactive-map"></div>
+  <section id="paired-monitor-summary" class="study-callout" aria-labelledby="paired-monitor-title" hidden></section>
+</div>
+<div class="ky-map-results">
+  <div id="station-table"></div>
+  <p>东海道线及上野东京线构成小田原至大宫的共用主轴。高崎方向包括熊谷、本庄和高崎，宇都宫方向包括栗桥、小山和宇都宫。</p>
+  <p>圆点为铁路节点，蓝色菱形为一般局，三角形为自排局。节点号可与表格对应。配对距离采用车站至测定局的大地直线距离，纳入资格按 <a href="methods.html">数据质量审计</a> 判定。</p>
+</div>
 </section><section class="study-section"><h2 class="study-h2">下载科研地图</h2><div id="maps"></div></section>
 </main>
 <footer class="site-footer"><div class="wrap footer"><div><strong>ShareAnswer</strong><p>环境大数据分析课程研究 · 课程研究成果</p></div><div class="footer-links"><a href="../index.html#papers">课程大屏</a><a href="../air-quality-research/index.html">此前空气质量聚类研究</a></div></div></footer>
