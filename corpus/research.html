@@ -4,11 +4,12 @@
 <meta name="viewport" content="width=device-width,initial-scale=1">
 <meta name="description" content="按篇目和语法标签检索古诗文词性、句读、词类活用及逐句复核。">
 <title>古诗文语料库 · 研究检索</title>
-<link rel="stylesheet" href="assets/research.css?v=f9fe463ac13f">
+<link rel="stylesheet" href="assets/research.css?v=ab6075ff3bd0">
 <script defer src="assets/knowledge.js?v=347d26235459"></script>
 <script defer src="assets/research-words-data.js?v=60a100e82da0"></script>
 <script defer src="assets/research-review-data.js?v=ecf2af3faa94"></script>
-<script defer src="assets/research.js?v=d768b74298f3"></script>
+<script defer src="assets/research-prose-data.js?v=5a93974c1af5"></script>
+<script defer src="assets/research.js?v=931105a05634"></script>
 </head>
 <body class="study">
 <header class="study-header">
@@ -25,6 +26,7 @@
       <button type="button" data-view="word" aria-pressed="true">词性与语法</button>
       <button type="button" data-view="reading" aria-pressed="false">句读细读</button>
       <button type="button" data-view="activation" aria-pressed="false">活用初筛</button>
+      <button type="button" data-view="prose" aria-pressed="false">古文活用复核</button>
       <button type="button" data-view="poem" aria-pressed="false">古诗逐句</button>
       <button type="button" data-view="ci" aria-pressed="false">词作逐句</button>
       <button type="button" data-view="cross" aria-pressed="false">双模型对照</button>
@@ -54,6 +56,12 @@
     </nav>
   </section>
 </main>
+<dialog id="study-prose-source" class="study-prose-source" aria-labelledby="study-prose-source-title">
+  <form method="dialog"><button type="submit" autofocus>关闭原文</button></form>
+  <h2 id="study-prose-source-title"></h2>
+  <p id="study-prose-source-edition" class="study-source"></p>
+  <div id="study-prose-source-text"></div>
+</dialog>
 <footer class="study-width">项目释读与模型分析用于学习和研究。标注状态和原文出处列在各条记录中。</footer>
 <noscript>请启用 JavaScript 以使用研究检索。</noscript>
 </body></html>

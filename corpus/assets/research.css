@@ -106,3 +106,14 @@ mark { padding: .06em .1em; background: var(--mark); color: inherit; }
   .study-views { gap: .1rem; }
   .study-views button { padding-inline: .32rem; }
 }
+.study-prose-source {
+  width: min(46rem, calc(100% - 2rem));
+  max-height: min(80dvh, 44rem);
+  padding: clamp(1rem, 4vw, 2rem);
+  border: 1px solid #c4c2b8;
+  color: inherit;
+  background: #fffef9;
+}
+.study-prose-source::backdrop { background: #1f281e70; }
+.study-prose-source form { display: flex; justify-content: end; }
+.study-prose-source .study-quote { white-space: pre-wrap; overflow-wrap: anywhere; }
