@@ -79,6 +79,7 @@ const filterNames = ['stage', 'volume', 'genre', 'collection'];
 const bookOrder = new Map(Object.values(books).flat().map((id, index) => [id, index]));
 let activeArticle = null;
 let result = null;
+let readerFocus = null;
 
 function node(tag, text, className) {
   const el = document.createElement(tag);
@@ -174,21 +175,35 @@ function openGloss(article, note) {
 
 function renderBody(article, query) {
   const body = get('text');
+  const makeNote = note => {
+    const button = node('button', undefined, 'ann');
+    button.type = 'button';
+    button.dataset.noteId = note.id;
+    button.setAttribute('aria-label', '查看“' + note.term + '”的项目释读');
+    button.onclick = () => openGloss(article, note);
+    return button;
+  };
+  for (const note of article.annotations) {
+    const item = node('li');
+    const link = node('button', note.term);
+    link.type = 'button';
+    link.onclick = () => openGloss(article, note);
+    item.append(link, node('p', note.meaning + '。' + note.explanation));
+    get('notesList').append(item);
+  }
+  const renderer = window.PublicCorpusPractice;
+  if (renderer) {
+    renderer.renderBody(body, article, query, makeNote,
+      readerFocus?.id === article.id ? readerFocus : null);
+    return;
+  }
   const chars = Array.from(article.text);
   let cursor = 0;
   for (const note of article.annotations) {
     highlight(body, chars.slice(cursor, note.start).join(''), query);
-    const button = node('button', undefined, 'ann');
-    button.type = 'button';
-    button.setAttribute('aria-label', '查看“' + note.term + '”的项目释读');
+    const button = makeNote(note);
     highlight(button, chars.slice(note.start, note.end).join(''), query);
-    button.onclick = () => openGloss(article, note);
     body.append(button);
-    const item = node('li');
-    const link = node('button', note.term);
-    link.onclick = () => openGloss(article, note);
-    item.append(link, node('p', note.meaning + '。' + note.explanation));
-    get('notesList').append(item);
     cursor = note.end;
   }
   highlight(body, chars.slice(cursor).join(''), query);
@@ -217,6 +232,7 @@ function showArticle(article) {
     for (const hit of hits) matches.append(evidenceCard(hit));
   }
   if (article) renderBody(article, result.scope === 'reverse' ? (result.parsed?.fragment || '') : result.query);
+  window.dispatchEvent(new CustomEvent('corpus:article', {detail: article || null}));
   for(const button of get('list').querySelectorAll('button')) {
     const selected = button.dataset.id === article?.id;
     button.classList.toggle('active', selected);
@@ -362,6 +378,21 @@ get('copy').onclick = async ()=>{
 get('download').onclick = ()=>{ if (activeArticle) saveText(activeArticle.title, fullText(activeArticle)); };
 get('exportResults').onclick = exportResults;
 const params = new URLSearchParams(location.search);
+const initialId = params.get('document');
+const at = params.get('at');
+const limit = params.get('end');
+if (initialId && at !== null && /^\d+$/.test(at)) {
+  const start = Number(at), end = limit !== null && /^\d+$/.test(limit) ? Number(limit) : start+1;
+  if (Number.isSafeInteger(start) && Number.isSafeInteger(end) && end > start) readerFocus = {id: initialId, start, end};
+}
 if (params.get('volume') in books) get('volume').value = params.get('volume');
 get('query').value = params.get('q') || '';
-render(params.get('document'));
+window.PublicCorpusReader = {
+  current: () => activeArticle,
+  refresh() {
+    showArticle(activeArticle);
+    if (readerFocus) requestAnimationFrame(() =>
+      get('text').querySelector('.reader-focus')?.scrollIntoView({block:'center'}));
+  },
+};
+render(initialId);

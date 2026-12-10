@@ -1,0 +1,108 @@
+:root {
+  --ink: #20362e;
+  --muted: #586c61;
+  --paper: #f6f4ed;
+  --surface: #fffcf6;
+  --line: #d7dad0;
+  --accent: #215c4a;
+  --wash: #e8efe5;
+  --mark: #f7e1a3;
+  color-scheme: light;
+  font-family: "Microsoft YaHei", "Noto Sans CJK SC", sans-serif;
+  background: var(--paper);
+  color: var(--ink);
+}
+* { box-sizing: border-box; }
+[hidden] { display: none !important; }
+.study { margin: 0; font-size: 16px; line-height: 1.65; }
+.study-width { width: min(100% - 2.5rem, 68rem); margin-inline: auto; }
+.study-header {
+  border-bottom: 1px solid var(--line);
+  background: var(--surface);
+  padding-block: .85rem 1.7rem;
+}
+.study-nav { display: flex; justify-content: space-between; gap: .75rem; font-size: .9rem; }
+a { color: var(--accent); text-underline-offset: .2em; }
+.study-header h1 {
+  font-family: "Noto Serif CJK SC", "Songti SC", SimSun, serif;
+  font-size: clamp(1.9rem, 4vw, 3.3rem);
+  margin: .63em 0 .12em;
+  letter-spacing: .035em;
+  font-weight: 650;
+}
+.study-header p, .study-overview, .study-note { color: var(--muted); }
+.study-header p { margin: 0; max-width: 46rem; }
+.study-workspace { padding-block: 1.15rem .8rem; }
+.study-views { display: flex; flex-wrap: wrap; gap: .35rem .7rem; border-bottom: 1px solid var(--line); }
+.study button, .study select, .study input {
+  font: inherit;
+  color: inherit;
+  border: 1px solid var(--line);
+  border-radius: .45rem;
+  background: var(--surface);
+  padding: .43rem .72rem;
+  min-height: 2.55rem;
+}
+.study button { cursor: pointer; }
+.study button:hover:enabled { background: var(--wash); }
+.study button:disabled { opacity: .5; cursor: default; }
+.study button:focus-visible, .study :is(a,input,select,summary):focus-visible {
+  outline: 2px solid #507d67;
+  outline-offset: 3px;
+}
+.study-views button { background: none; border: 0; border-bottom: 3px solid transparent; border-radius: .3rem .3rem 0 0; }
+.study-views button[aria-pressed="true"] { color: var(--accent); border-color: var(--accent); font-weight: 700; }
+.study-overview { font-size: .94rem; min-height: 1.55rem; margin: .8rem 0; }
+.study-filters {
+  display: grid;
+  gap: .65rem;
+  align-items: end;
+  grid-template-columns: minmax(15rem, 2fr) repeat(3, minmax(7rem, 1fr));
+}
+.study-filters label { display: grid; min-width: 0; gap: .18rem; font-size: .88rem; font-weight: 600; }
+.study-filters input, .study-filters select { width: 100%; min-width: 0; font-weight: 400; }
+.study-search-actions, .study-examples { display: flex; flex-wrap: wrap; gap: .5rem; }
+.study .study-primary { background: var(--accent); border-color: var(--accent); color: white; }
+.study .study-primary:hover { background: #184939; }
+.study-examples { align-items: center; color: var(--muted); margin-top: .7rem; font-size: .85rem; }
+.study-examples button { min-height: 2rem; padding: .15rem .62rem; }
+.study-results { padding: .35rem 0 2rem; }
+.study-result-bar { display: flex; align-items: center; justify-content: space-between; gap: .75rem; padding-block: .55rem; border-bottom: 1px solid var(--line); }
+.study-result-bar h2 { margin: 0; font-size: 1.2rem; }
+.study-result-bar output { display: block; color: var(--muted); font-size: .87rem; }
+.study-result {
+  padding-block: 1rem;
+  border-bottom: 1px solid var(--line);
+  overflow-wrap: anywhere;
+}
+.study-result h3 { margin: 0 0 .22rem; font-size: 1.05rem; }
+.study-source { margin: .1rem 0 .4rem; font-size: .84rem; color: var(--muted); }
+.study-quote {
+  margin: .33rem 0 .55rem;
+  padding-left: .75rem;
+  border-left: 2px solid #91a28d;
+  font: 1.22rem/1.65 "Noto Serif CJK SC", "Songti SC", SimSun, serif;
+  white-space: pre-wrap;
+}
+mark { padding: .06em .1em; background: var(--mark); color: inherit; }
+.study-boundary { color: var(--accent); font-weight: 700; padding: 0 .1em; }
+.study-result p { margin-block: .33rem; }
+.study-result summary { color: var(--accent); cursor: pointer; margin-block: .5rem; }
+.study-badges { display: flex; flex-wrap: wrap; gap: .35rem; margin: .6rem 0; }
+.study-badges span { font-size: .76rem; border: 1px solid var(--line); padding: .05rem .43rem; border-radius: .25rem; }
+.study-evidence { background: var(--wash); border-radius: .35rem; padding: .53rem .75rem; margin: .5rem 0; }
+.study-pages { display: flex; align-items: center; justify-content: center; gap: .8rem; margin-top: .85rem; }
+.study-empty { padding: 1rem 0; color: var(--muted); }
+.study footer { font-size: .83rem; color: var(--muted); padding: .8rem 0 1.8rem; }
+.visually-hidden { position: absolute; width: 1px; height: 1px; overflow: hidden; clip-path: inset(50%); white-space: nowrap; }
+@media (max-width: 770px) {
+  .study-width { width: calc(100% - 1.5rem); }
+  .study-filters { grid-template-columns: repeat(2,minmax(0,1fr)); }
+  .study-search { grid-column: 1 / -1; }
+  .study-header { padding-bottom: 1.2rem; }
+}
+@media (max-width: 370px) {
+  .study-filters { grid-template-columns: 1fr; }
+  .study-views { gap: .1rem; }
+  .study-views button { padding-inline: .32rem; }
+}

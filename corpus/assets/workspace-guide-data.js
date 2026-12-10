@@ -1,0 +1,1 @@
+window.CORPUS_WORKSPACE_GUIDE={"source":"Dashi PPT 0.4.5","layout":"theme07_page008","steps":[{"label":"搜一段原文","detail":"输入“先天下之忧而忧”，按篇定位原文。"},{"label":"按语法反查","detail":"输入“表推测语气的虚词”，再查看匹配依据。"},{"label":"做一次断句练习","detail":"打开《师说》，点击一句原文，再核对停顿。"},{"label":"查看活用复核","detail":"在研究页筛选使动，展开判断依据与备选。"}]};

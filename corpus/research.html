@@ -1,0 +1,59 @@
+<!doctype html>
+<html lang="zh-CN"><head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="description" content="按篇目和语法标签检索古诗文词性、句读、词类活用及逐句复核。">
+<title>古诗文语料库 · 研究检索</title>
+<link rel="stylesheet" href="assets/research.css?v=f9fe463ac13f">
+<script defer src="assets/knowledge.js?v=347d26235459"></script>
+<script defer src="assets/research-words-data.js?v=60a100e82da0"></script>
+<script defer src="assets/research-review-data.js?v=ecf2af3faa94"></script>
+<script defer src="assets/research.js?v=d768b74298f3"></script>
+</head>
+<body class="study">
+<header class="study-header">
+  <div class="study-width">
+    <div class="study-nav"><a href="./">返回教材阅读器</a><a href="lectures/">课程课件</a></div>
+    <h1>古诗文研究检索</h1>
+    <p>从词性、句读和活用标注出发，定位教材原文。研究记录随原句提供判断依据及可查的备选解释。</p>
+  </div>
+</header>
+<main class="study-width">
+  <section class="study-workspace" aria-labelledby="research-controls">
+    <h2 id="research-controls" class="visually-hidden">选择检索内容</h2>
+    <div class="study-views" aria-label="研究内容" role="group">
+      <button type="button" data-view="word" aria-pressed="true">词性与语法</button>
+      <button type="button" data-view="reading" aria-pressed="false">句读细读</button>
+      <button type="button" data-view="activation" aria-pressed="false">活用初筛</button>
+      <button type="button" data-view="poem" aria-pressed="false">古诗逐句</button>
+      <button type="button" data-view="ci" aria-pressed="false">词作逐句</button>
+      <button type="button" data-view="cross" aria-pressed="false">双模型对照</button>
+    </div>
+    <p id="study-overview" class="study-overview" aria-live="polite">正在读取研究数据……</p>
+    <form id="study-form" class="study-filters">
+      <label class="study-search">检索关键词
+        <input id="study-query" type="search" placeholder="字词、用法或释义，多条件以空格分开" autocomplete="off">
+      </label>
+      <label>篇目范围<select id="study-document"><option value="">全部篇目</option></select></label>
+      <label id="study-category-label"><span id="study-category-title">类别</span><select id="study-category"><option value="">全部</option></select></label>
+      <label id="study-secondary-label" hidden><span id="study-secondary-title">显示</span><select id="study-secondary"></select></label>
+      <label id="study-status-filter-label">标注状态<select id="study-status-filter"></select></label>
+      <div class="study-search-actions"><button type="submit" class="study-primary">检索</button><button type="button" id="study-clear">清空筛选</button></div>
+    </form>
+    <div id="study-examples" class="study-examples" aria-label="检索示例"></div>
+  </section>
+
+  <section class="study-results" aria-labelledby="study-results-heading">
+    <div class="study-result-bar">
+      <div><h2 id="study-results-heading" tabindex="-1">检索结果</h2><output id="study-result-status" role="status" aria-live="polite"></output></div>
+      <button type="button" id="study-export" disabled>导出结果 JSONL</button>
+    </div>
+    <div id="study-result-list"></div>
+    <nav id="study-pages" class="study-pages" aria-label="结果分页" hidden>
+      <button type="button" id="study-previous">上一页</button><span id="study-page-status"></span><button type="button" id="study-next">下一页</button>
+    </nav>
+  </section>
+</main>
+<footer class="study-width">项目释读与模型分析用于学习和研究。标注状态和原文出处列在各条记录中。</footer>
+<noscript>请启用 JavaScript 以使用研究检索。</noscript>
+</body></html>
