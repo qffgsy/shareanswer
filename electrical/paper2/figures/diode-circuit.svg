@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 680 385" role="img" aria-labelledby="title desc">
+<title id="title">选择题四：两个二极管的电路</title>
+<desc id="desc">D1 左端接 9 伏电源正极，D2 左端接 12 伏电源正极；两只二极管阴极相连，公共节点通过 6 欧电阻连接至 6 伏电源正极。三个电源负极相连，电流 I0 方向向下。</desc>
+<style>.w{fill:none;stroke:#213e48;stroke-width:3;stroke-linejoin:round;stroke-linecap:round}.f{fill:#fff;stroke:#213e48;stroke-width:3}.t{fill:#203942;font:20px 'Microsoft YaHei',sans-serif}.small{font-size:17px}.unit{font-weight:600}.hot{fill:#176e60}</style>
+<g class="w"><path d="M95 102 H318 M349 102 H495 V181 M260 160 H318 M349 160 H495 M95 102 V237 M260 160 V237 M95 293 V329 H495 V293 M260 293 V329 M495 181 V191 M495 235 V237"/><path d="M482 191 H508 V235 H482 Z"/><circle cx="95" cy="265" r="28"/><circle cx="260" cy="265" r="28"/><circle cx="495" cy="265" r="28"/><path d="M318 83 L318 121 L349 102 Z M349 83 V121 M318 141 L318 179 L349 160 Z M349 141 V179"/><path d="M495 329 V346 M477 346 H513 M483 354 H507 M489 362 H501"/><path d="M542 183 V224 M535 216 L542 225 L549 216"/></g>
+<g fill="#213e48"><circle cx="495" cy="160" r="4"/><circle cx="260" cy="329" r="4"/><circle cx="495" cy="329" r="4"/></g>
+<g class="t"><text x="318" y="74">D₁</text><text x="318" y="137">D₂</text><text x="58" y="272" text-anchor="end">9 V</text><text x="223" y="272" text-anchor="end">12 V</text><text x="458" y="272" text-anchor="end">6 V</text><text x="449" y="219">6 Ω</text><text x="554" y="213" class="hot">I₀</text><text x="126" y="253">＋</text><text x="126" y="286">−</text><text x="291" y="253">＋</text><text x="291" y="286">−</text><text x="526" y="253">＋</text><text x="526" y="286">−</text></g>
+</svg>

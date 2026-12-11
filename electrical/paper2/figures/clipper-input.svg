@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 680 520" role="img" aria-labelledby="title desc">
+<title id="title">简答题一：二极管限幅电路及输入电压</title><desc id="desc">输入经电阻 R 到达输出端，输出端通过二极管接至正极在上的 5 伏电池，电池负极接地。输入是峰值 10 伏的正弦电压。</desc>
+<style>.w{fill:none;stroke:#213e48;stroke-width:3;stroke-linecap:round;stroke-linejoin:round}.t{fill:#203942;font:20px 'Microsoft YaHei',sans-serif}.muted{fill:#607d79;font:16px 'Microsoft YaHei',sans-serif}.graph{fill:none;stroke:#176f62;stroke-width:3}.dim{fill:none;stroke:#a4b7b0;stroke-width:1.5;stroke-dasharray:5 5}</style>
+<g class="w"><path d="M80 75 H165 M245 75 H580 M80 310 H580 M390 75 V118 M390 165 V218 M390 254 V310"/><rect x="165" y="61" width="80" height="28" fill="#fff"/><path d="M366 118 H414 L390 165 Z M365 165 H415"/><path d="M358 218 H422 M370 230 H410 M358 242 H422 M370 254 H410"/><path d="M390 310 V328 M372 328 H408 M378 336 H402 M384 344 H396"/>
+<circle cx="80" cy="75" r="7" fill="#fff"/><circle cx="580" cy="75" r="7" fill="#fff"/><circle cx="80" cy="310" r="7" fill="#fff"/><circle cx="580" cy="310" r="7" fill="#fff"/><circle cx="390" cy="75" r="4" fill="#213e48"/><circle cx="390" cy="310" r="4" fill="#213e48"/></g>
+<g class="t"><text x="194" y="52">R</text><text x="346" y="150">D</text><text x="316" y="242">5 V</text><text x="50" y="143">uᵢ</text><text x="605" y="143">uₒ</text><text x="94" y="105">＋</text><text x="94" y="300">−</text><text x="550" y="105">＋</text><text x="550" y="300">−</text></g>
+<g class="w"><path d="M85 440 H625 M110 510 V360"/><path d="M617 435 L625 440 L617 445 M105 368 L110 360 L115 368"/></g>
+<path class="dim" d="M110 380 H150"/><path class="graph" d="M110 440 C128 407 147 380 165 380 C183 380 202 407 220 440 C238 473 257 500 275 500 C293 500 312 473 330 440 C348 407 367 380 385 380 C403 380 422 407 440 440 C458 473 477 500 495 500 C513 500 532 473 550 440 C568 407 587 380 605 380"/>
+<g class="t"><text x="54" y="386">10 V</text><text x="91" y="360">uᵢ</text><text x="630" y="447">ωt</text></g><text x="405" y="366" class="muted">输入电压示意</text>
+</svg>

@@ -1,0 +1,29 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 380" role="img" aria-labelledby="title desc">
+  <title id="title">PN 结与电源电路</title>
+  <desc id="desc">P 区接电源正极，N 区经电阻 R 接电源负极。图中空心圆与实心圆分别表示载流子及其运动方向。</desc>
+  <defs>
+    <marker id="arrow" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto" markerUnits="strokeWidth"><path d="M0 0 L8 4 L0 8 Z" fill="#254d59"/></marker>
+  </defs>
+  <rect width="720" height="380" rx="14" fill="#fff"/>
+  <g fill="none" stroke="#183d4b" stroke-width="4" stroke-linecap="round" stroke-linejoin="round">
+    <rect x="185" y="75" width="350" height="160" fill="#f7fbfa"/>
+    <path d="M175 120 H185 V190 H175 Z M535 120 H545 V190 H535 Z" fill="#183d4b"/>
+    <path d="M175 155 H120 V310 H326 M394 310 H600 V260 M600 200 V155 H545"/>
+    <rect x="589" y="200" width="22" height="60" fill="#fff"/>
+    <circle cx="360" cy="310" r="34" fill="#fff"/>
+    <path d="M360 75 V235" stroke="#54747d" stroke-width="2.5"/>
+    <path d="M341 75 V235 M379 75 V235" stroke="#839d9e" stroke-width="2" stroke-dasharray="5 6"/>
+    <path d="M254 127 H465" stroke="#254d59" stroke-width="2.5" marker-end="url(#arrow)"/>
+    <path d="M466 184 H255" stroke="#254d59" stroke-width="2.5" marker-end="url(#arrow)"/>
+    <circle cx="254" cy="127" r="7" fill="#fff" stroke="#254d59" stroke-width="2.5"/>
+    <circle cx="466" cy="184" r="7" fill="#254d59" stroke="#254d59" stroke-width="2.5"/>
+  </g>
+  <g font-family="Microsoft YaHei, sans-serif" font-size="22" fill="#183d4b">
+    <text x="252" y="58" text-anchor="middle" font-weight="700">P</text>
+    <text x="360" y="58" text-anchor="middle" font-weight="700">PN 结</text>
+    <text x="468" y="58" text-anchor="middle" font-weight="700">N</text>
+    <text x="620" y="236" font-style="italic">R</text>
+    <text x="306" y="304" font-size="27">+</text>
+    <text x="397" y="304" font-size="27">−</text>
+  </g>
+</svg>

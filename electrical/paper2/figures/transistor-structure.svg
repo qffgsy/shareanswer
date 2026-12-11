@@ -1,0 +1,26 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 520" role="img" aria-labelledby="title desc">
+  <title id="title">晶体管结构名称填空图</title>
+  <desc id="desc">自上而下是 N、P、N 三个区域；集电极 C 在上、基极 B 在左、发射极 E 在下。上下区域及两个 PN 结各留一个名称空格。</desc>
+  <rect width="720" height="520" rx="14" fill="#fff"/>
+  <g fill="none" stroke="#183d4b" stroke-width="4" stroke-linecap="round" stroke-linejoin="round">
+    <rect x="240" y="82" width="240" height="348" fill="#f7fbfa"/>
+    <path d="M360 22 V82 M360 430 V492 M240 257 H132"/>
+    <circle cx="360" cy="19" r="9" fill="#fff"/>
+    <circle cx="360" cy="496" r="9" fill="#fff"/>
+    <circle cx="125" cy="257" r="9" fill="#fff"/>
+    <path d="M240 213 H480 M240 300 H480" stroke-width="2.5"/>
+    <path d="M240 205 H480 M240 222 H480 M240 291 H480 M240 309 H480" stroke="#839d9e" stroke-width="2" stroke-dasharray="7 7"/>
+    <path d="M306 128 H390 M306 390 H390 M506 214 H589 M506 301 H589" stroke="#254d59" stroke-width="2.5"/>
+  </g>
+  <g fill="#183d4b" font-family="Microsoft YaHei, sans-serif" font-size="23">
+    <text x="380" y="29" font-weight="700">C</text>
+    <text x="74" y="246" font-weight="700">基极 B</text>
+    <text x="380" y="505" font-weight="700">E</text>
+    <text x="351" y="172" text-anchor="middle" font-size="29" font-weight="700">N</text>
+    <text x="351" y="270" text-anchor="middle" font-size="29" font-weight="700">P</text>
+    <text x="374" y="269" font-size="19">基区</text>
+    <text x="351" y="352" text-anchor="middle" font-size="29" font-weight="700">N</text>
+    <text x="398" y="135">区</text><text x="398" y="397">区</text>
+    <text x="595" y="221">结</text><text x="595" y="308">结</text>
+  </g>
+</svg>
