@@ -35,6 +35,7 @@
     ...Object.entries(review.poetrySupplements || {}).map(([id,a]) => [id,supplementalArticle(a)])
   ]);
   const allActivationArticles = new Map([...proseArticles,...poetryArticles]);
+  const parseActivation = window.ExamSearch?.createActivationParser([...allActivationArticles.values()]);
   const hasUnifiedReview = Boolean(prose && review.textbookNotes && review.poetrySupplements);
   if (!prose) document.querySelector('button[data-view="prose"]').hidden = true;
   if (!hasUnifiedReview) document.querySelector('button[data-view="all-activation"]').hidden = true;
@@ -84,7 +85,7 @@
     word: [['使动'], ['宾语前置标记'], ['其 推测']],
     reading: [['陋室铭'], ['何陋之有'], ['予观夫']],
     activation: [['名词作状语'], ['使动'], ['意动']],
-    'all-activation': [['使动', '', '使动'], ['不蔓不枝'], ['凋朱颜'], ['惊起一滩鸥鹭']],
+    'all-activation': [['古诗里表示方向的名词作状语'], ['把……当作……的用法'], ['凋朱颜']],
     prose: [['不蔓不枝'], ['为动'], ['朝发白帝'], ['使动']],
     poem: [['凋朱颜'], ['倒装', 'lines'], ['使动']],
     ci: [['凭高'], ['省略', 'lines'], ['形容词名物化']],
@@ -226,6 +227,7 @@
     fill(nodes.secondary, [['cases','按词位'],['lines','按句段']], '', supplied.unit);
     get('secondary-label').hidden = !hasReviewUnits();
     get('category-title').textContent = meta.filter;
+    nodes.query.placeholder = view === 'all-activation' ? '输入字词、原句或用自然语言描述用法' : '字词、用法或释义，多条件以空格分开';
     overview.textContent = meta.detail;
     document.querySelectorAll('.study-views button').forEach(button => {
       button.setAttribute('aria-pressed', String(button.dataset.view === view));
@@ -265,9 +267,20 @@
       : kind === 'rhythm' ? [statuses.reading[vote[0]], vote[2], vote[3]]
       : vote;
   }
-  function matchingRows(params) {
-    const terms = params.query.split(/\s+/).map(normalize).filter(Boolean);
-    const scoped = eligible().filter(a => !params.document || a.id === params.document);
+  function matchesActivation(article, line, item, intent) {
+    if (!intent?.active) return true;
+    const [start,end,,type,gloss,reason] = item;
+    if (intent.types.length && !intent.types.includes(type)) return false;
+    if (intent.term && !normalize(text(article,start,end)).includes(normalize(intent.term))) return false;
+    if (intent.pattern.length && !window.ExamSearch.matchesPattern(text(article,line[0],line[1]),intent.pattern)) return false;
+    return !intent.meanings.length || intent.meanings.some(name =>
+      window.ExamSearch.activationHasMeaning(name,item[8],gloss,reason));
+  }
+  function matchingRows(params, intent) {
+    if (intent?.unknownTitle) return [];
+    const terms = (intent?.active ? intent.fragment : params.query).split(/\s+/).map(normalize).filter(Boolean);
+    const scoped = eligible().filter(a => (!params.document || a.id === params.document) &&
+      (!intent?.genres.length || intent.genres.includes(a.genre)) && (!intent?.titles.length || intent.titles.includes(a.title)));
     const out = [];
     function emit(a, start, end, kind, raw, tags, status, extra, wordsOnly = false) {
       const ownText = text(a,start,end);
@@ -331,6 +344,7 @@
               const type = tagsOf([category,item[8]]);
               if ((params.category && !type.includes(params.category)) || (params.status && status !== params.status)) continue;
               if (grammarTerm.some(term => !normalize(category).includes(term))) continue;
+              if (!matchesActivation(a,line,item,intent)) continue;
               emit(a,start,end,'case',{ item,line },type,statuses.poetry[status],[gloss,reason,alternative]);
             }
           }
@@ -526,7 +540,16 @@
   }
   function run({ focus = false, update = true } = {}) {
     const params = options();
-    result = matchingRows(params);
+    const intent = view === 'all-activation' && params.query ? parseActivation?.(params.query) : null;
+    const inferred = get('intent');
+    const conditions = intent?.active ? [
+      ...intent.genres.map(genre => genreLabels[genre]), ...intent.titles.map(title => '《'+title+'》'),
+      ...intent.types, ...intent.meanings.map(meaning => '句中义 '+meaning), intent.term,
+      intent.pattern.join('…'), intent.unknownTitle ? '未收录《'+intent.unknownTitle+'》' : ''
+    ].filter(Boolean) : [];
+    inferred.hidden = !conditions.length;
+    inferred.textContent = conditions.length ? '识别条件　'+conditions.join(' · ') : '';
+    result = matchingRows(params, intent);
     page = 0;
     syncControlVisibility();
     paint(focus);

@@ -59,23 +59,100 @@
     return count >= 2 && ratio >= (query.length < 6 ? .72 : .6) ? ratio : 0;
   }
   function family(s) { const n = norm(s); return unique([n, ...GLOSSES.filter(f => f.some(x => norm(x) === n)).flat().map(norm)]); }
+  function matchesPattern(example, parts) {
+    let offset = 0;
+    for (const part of parts) {
+      const at = example.indexOf(part, offset);
+      if (at < 0) return false;
+      offset = at + part.length;
+    }
+    return true;
+  }
   function glossIncludes(meaning, variant) {
     const plain=String(meaning||'').replace(/^〔[^〕]*〕\s*/, '');
     if(variant.length>1)return norm(plain).includes(variant);
     // Single-character glosses such as 就/都/全 must be independent explanation units.
     return plain.split(/[，。；、：“”‘’()（）\s]/).some(t=>t.replace(/^(?:这里|此处)?(?:是|指|译为|意为|表示)/,'')===variant);
   }
-  function create({articles, entries, parseBase}) {
-    const articleMap = new Map(articles.map(a => [a.id, a]));
-    const prepared = entries.map(x => ({...x, tags: x.tags || [], categories: unique([...(x.categories || []), ...(x.tags || []).map(categoryOf).filter(Boolean)]), _word: norm(x.term), _meaning: norm(x.meaning), _example: norm(x.example)}));
-    const sentences = new Map(articles.map(a => [a.id, (a.text.match(/[^。！？\n]+(?:[。！？][”’」』]*)?/g) || []).filter(s => /\p{Script=Han}/u.test(s)).map(s => ({text: s, normal: norm(s)}))]));
-    function parse(raw) {
-      let canonical = raw.trim();
-      for (const [from, to] of REPHRASE) canonical = canonical.replaceAll(from, to);
+  const stripNegated = value => value.replace(/(?:不是|不要|不含|排除)([^，。]*?)(?=而是|只要|，|。|$)/g, '');
+  function rephrase(raw) {
+    let value = raw.trim();
+    for (const [from, to] of REPHRASE) value = value.replaceAll(from, to);
+    return value;
+  }
+  const REVERSE_ALIASES=[
+   ['推测语气',['推测','揣测','揣度','猜测','推断','大概','恐怕','想必','猜想','估摸','不太确定','也许','或许']],
+   ['转折关系',['转折','但是','然而','却','不过']],
+   ['因果关系',['因果','因为','所以','因此','由于']],
+   ['递进关系',['递进','而且','更进一步','不仅','不但']],
+   ['承接关系',['承接','接着','然后','于是']],
+   ['假设关系',['假设','假如','如果','倘若']],
+   ['让步关系',['让步','即使','虽然']],
+   ['反问语气',['反问','难道','难不成']],
+   ['感叹语气',['感叹','叹息','赞叹']],
+   ['疑问语气',['疑问','询问']],
+   ['祈使语气',['祈使','劝告','商量','命令']],
+   ['宾语前置标志',['宾语前置标志']],
+   ['宾语前置',['宾语前置']],
+   ['取消句子独立性',['取消句子独立性','取消独立性','主谓之间','主谓间','取消句子的独立性']],
+   ['被动标志',['被动的虚词','被动标志','表被动']],
+   ['被动句',['被动']],
+   ['使动用法',['使动']],['意动用法',['意动']],['名词作状语',['名词作状语','名词做状语']],
+   ['通假字',['通假','通用字','通借']],['判断句',['判断句']],['省略句',['省略句']],
+   ['定语后置',['定语后置']],['状语后置',['状语后置','介宾后置']],
+   ['结构助词',['结构助词','所属','修饰关系','修饰']],['指代',['指代','指示代词','人称代词']]
+  ];
+  function parseBaseQuery(raw, titles){
+   const q=raw.trim(),p={raw:q,tags:[],pos:'',object:'',term:'',titles:[],unknownTitle:'',pattern:[],fragment:'',glosses:[],intent:'原文或记忆片段',recognized:[]};
+   const quotedTitles=[...q.matchAll(/《([^》]+)》/g)].map(m=>m[1]);
+   for(const t of quotedTitles){const hits=titles.filter(x=>x===t||x.replace(/（.*?）/g,'')===t||x.startsWith('《'+t+'》'));if(hits.length)p.titles.push(...hits);else p.unknownTitle=t}
+   if(!p.titles.length&&!p.unknownTitle){for(const t of titles){if(q.includes(t)&&t.length>1&&!p.titles.some(x=>x.includes(t)))p.titles.push(t)}}
+   let work=q;for(const t of p.titles)work=work.replaceAll(t,'');work=work.replace(/《[^》]*》/g,'');
+   // Explicit contrast: do not turn a negated function into a positive condition.
+   work=stripNegated(work);
+   const quotes=[...work.matchAll(/[“‘「'"]([^”’」'"]+)[”’」'"]/g)].map(m=>m[1]);
+   const memory=/记得|记忆|有一句|哪篇|哪首|讲的是|讲|原文.*(?:找|是)|找.*原文/.test(work);
+   let classification=work.replace(/[“‘「'"]([^”’」'"]+)[”’」'"]/g,(_,s)=>s.length>6?'':s);
+   for(const [tag,aliases] of REVERSE_ALIASES){const matched=aliases.find(a=>classification.includes(a));if(matched){p.tags.push(tag);p.recognized.push(matched+' → '+tag)}}
+   const grammarPattern=work.match(/何\s*(?:…+|\.{2,}|.*?结构.*?|\s+)\s*之有/);
+   if(grammarPattern||/何[^。？！]{0,6}之有.*(?:句式|结构)/.test(work)){p.tags.push('宾语前置');p.pattern=['何','之有']}
+   if(/为\s*(?:…+|\.{2,}|\s+)\s*所/.test(work)){p.tags.push('被动句');p.pattern=['为','所']}
+   if(/之有.*结构|结构.*之有/.test(work)){p.tags.push('宾语前置');p.pattern=['之有']}
+   const posMatch=classification.match(/(?:作|做|是|的|^|作为|用作)?(副词|代词|介词|连词|助词|叹词|动词|形容词|名词)(?!作状语|做状语)/);
+   if(posMatch)p.pos=posMatch[1];
+   if(/虚词/.test(work))p.object='虚词';else if(p.pos)p.object=p.pos;
+   const termMatch=work.match(/(?:含有|包含|含|带有)[“‘「'"]([^”’」'"]{1,6})[”’」'"]/)||work.match(/(?:作|做|用作|作为)(?:副词|代词|介词|连词|助词|动词|名词|形容词)的[“‘「'"]?([\p{Script=Han}]{1,3})(?:[”’」'"]|$)/u)||work.match(/的[“‘「'"]?([之其而以于焉乃则者所也乎矣且若为盖殆遂])(?:[”’」'"])?$/);
+   if(termMatch)p.term=termMatch[1];
+   if(!p.term){const plainTerm=work.match(/(?:含有|包含|带有)([之其而以于焉乃则者所也乎矣且若为盖殆遂])(?:且|并|而且|并且|的|表)/)||work.match(/^([之其而以于焉乃则者所也乎矣且若为盖殆遂])(?:字)?(?:表|作|用作)/);if(plainTerm)p.term=plainTerm[1]}
+   const translated=work.match(/(?:翻译成|译成|译为|翻译为|相当于)[“‘「'"]?([^”’」'"，。]{1,12})/);
+   if(translated){p.translation=true;let meaning=translated[1].replace(/的(?:虚词|词|字).*$/,'').trim();p.glosses=[meaning];p.intent='现代释义 → 文言形式';if(meaning==='的')p.tags.push('结构助词')}
+   if(!translated&&/有点像[“‘「'"]?的[”’」'"]?的|表示(?:所属|修饰)/.test(work))p.tags.push('结构助词');
+   if(/(?:表示|意思是|意义是|释义为|意为|相当于|像)[“‘「'"]?(?:到[、，或和及/\s]*往|往[、，或和及/\s]*到|前往|到达)/.test(work)){
+    p.tags.push('前往');p.intent='现代意义 → 文言字词';
+   }
+   if(!p.tags.length&&!p.glosses.length){const g=work.match(/(?:表示|意思是|意义是|释义为|意为|相当于|翻译成|译成|有点像|像)[“‘「'"]?(.+?)(?:[”’」'"]|的(?:字词|虚词|词语|词|字)|$)/);if(g){p.glosses=g[1].replace(/(.+)的$/,'$1').split(/[、，或/]/).map(s=>s.trim()).filter(Boolean);p.intent='现代意义 → 文言字词'}}
+   if(p.glosses.length===1&&p.glosses[0]==='的')p.tags.push('结构助词');
+   if(p.translation&&p.glosses[0]!=='的')p.tags=[];
+   if(p.pos&&!p.tags.length)p.intent='词性＋字词 → 例句';
+   if(p.tags.length)p.intent=p.pattern.length?'句式特征 → 例句':p.pos?'词性＋功能 → 例句':'语法、语气或意义 → 字词与例句';
+   const isSemantic=!!(p.tags.length||p.pos||p.term||p.glosses.length||p.pattern.length);
+   if(!isSemantic||memory){
+    const fragment=quotes.filter(x=>x!==p.term).sort((a,b)=>b.length-a.length)[0]||work.replace(/(?:我记得|我记着|我想找|帮我找|请找|有一句|有一段|一句|讲的是|讲|好像是|大概是|说的是|原文|在哪篇|哪篇课文|出自哪里|出自哪篇|是什么|的句子|的原文)/g,'').replace(/^[，。：“”‘’\s]+|[，。？！：“”‘’\s]+$/g,'');
+    if(fragment&&!['词','虚词','字词','句式'].includes(fragment))p.fragment=fragment;
+    if(memory&&!/(?:语气|用法|关系|句式|作.*词|表示)/.test(work)){p.tags=[];p.pos='';p.glosses=[];p.intent='记忆碎片 → 原文'}
+   }
+   p.tags=[...new Set(p.tags)];p.titles=[...new Set(p.titles)];
+   return p;
+  }
+  function createParser(articles, suppliedBase) {
+    const titles = unique(articles.map(a => a.title)).sort((a,b) => b.length - a.length);
+    const parseBase = suppliedBase || (raw => parseBaseQuery(raw, titles));
+    return function parse(raw) {
+      const canonical = rephrase(raw);
       const p = parseBase(canonical); p.raw = raw.trim(); p.categories = []; p.query_rephrased = canonical !== raw.trim();
       let body = canonical.replace(/《[^》]*》/g, '');
       for (const t of p.titles) body = body.replaceAll(t, '');
-      body = body.replace(/(?:不是|不要|不含|排除)([^，。]*?)(?=而是|只要|，|。|$)/g, '');
+      body = stripNegated(body);
       for (const [cat, aliases] of CATEGORY_ALIASES) if (aliases.some(a => a==='断句' ? /(?<!判)断句/.test(body) : body.includes(a))) p.categories.push(cat);
       // A specific grammar tag is more precise than its umbrella category.
       p.categories = p.categories.filter(c => !p.tags.some(t => categoryOf(t) === c));
@@ -103,7 +180,84 @@
       const requests = /^(?:帮我找一下|帮我找|帮我查一下|帮我查|请搜索|搜索|查找|查询|这个是什么意思|什么意思|解释一下|考点|易考点|所有考点)?[？?。！!]*$/;
       p.empty_request = !!p.raw && !p.titles.length && (requests.test(p.raw) || (!p.fragment && !p.tags.length && !p.categories.length && !p.glosses.length && !p.pattern.length && !p.pos && !p.term && !p.object));
       return p;
+    };
+  }
+  const ACTIVATION_GENRES = [
+    ['文言文', /文言文|古文(?![化字])|散文/],
+    ['古诗', /古诗(?!文)|诗词(?:[中里的]|$)|诗歌|诗作|(?:^|[在从查找])诗[中里]/],
+    ['词', /(?<![名动代实虚])词作(?=中|里|的|[和与、，\s]|$)|宋词|古诗词|诗词(?:[中里的]|$)|(?:^|[在从查找])词[中里]/]
+  ];
+  const ACTIVATION_TYPES = [
+    ['名词作状语', /名词(?:直接)?(?:活用为|当作|当|用作|充当|作为|作|做)状语|名词(?:用来|用于)?修饰(?:动词|谓语)/],
+    ['名词用作动词', /名词(?:活用为|当作|当|用作|充当|作为|作|做)动词|名词动用/],
+    ['形容词用作动词', /形容词(?:活用为|当作|当|用作|充当|作为|作|做)动词|形容词动用/],
+    ['形容词名物化', /形容词(?:活用为|当作|当|用作|作为|作|做)名词|形容词名物化/],
+    ['动词名物化', /(?<![形容名词])动词(?:活用为|当作|当|用作|作为|作|做)名词|动词名物化/],
+    ['使动', /使动|(?:使|让|令)(?:宾语|受事)(?:发生|产生)?(?:变化|改变|动作|变成|成为|具有)/],
+    ['意动', /意动|(?:认为|觉得)(?:其|宾语|对象)(?:怎样|怎么样|如何|是什么|有某种性质)|以宾语为/],
+    ['为动', /为动(?:用法|结构|的例|例句)|(?:替|给|为了?)宾语(?:而|做|实施)/],
+    ['其他活用', /其他活用/],
+    ['常规用法', /常规用法|普通用法/]
+  ];
+  const ACTIVATION_MEANINGS = [
+    ['方向', /方向|表(?:示)?(?:方位|朝向)|方位名词|动作的?朝向|(?:朝|向|往)(?:哪(?:里|儿|边|个方向)|何处|什么方向)/],
+    ['时间', /时间|逐日|每天|每日|一天一天|(?:在)?什么时候/]
+  ];
+  function activationHasMeaning(name, label, gloss, reason) {
+    if (name === '方向') {
+      const literal = /^(?:随船)?(?:向|朝(?:着)?|往)(?:[东南西北上下左右前后]|各个方向)|^在[东西南北]{1,2}(?:方这一方向范围内|方向)/;
+      if (/时代范围|叙述顺序|时间先后|后世/.test(reason)) return false;
+      return literal.test(gloss) || /方向状语|(?:限定|注明|交代|表示|修饰|标记)[^。；]{0,12}方向|表示移动所向/.test(reason);
     }
+    if (name === '时间') {
+      return label === '时间状语' || /^(?:在)?(?:早晨|清晨|日暮|晚上|夜里|每[日岁天年]|逐[日年]|天天|当时|后来|一天天)/.test(gloss) ||
+        /(?:限定|注明|交代|表示|修饰)[^。；]{0,12}(?:时间|时段)|时间名词(?:直接)?作状语/.test(reason);
+    }
+    return family(name).some(variant => glossIncludes(gloss, variant));
+  }
+  function createActivationParser(articles) {
+    const parse = createParser(articles);
+    return function activationQuery(raw, base = parse(raw)) {
+      let body = stripNegated(rephrase(raw)).replace(/《[^》]*》/g, '');
+      for (const title of base.titles) body = body.replaceAll(title, '');
+      const quotes = [...body.matchAll(/[“‘「'"]([^”’」'"]+)[”’」'"]/g)].map(m => m[1]);
+      const wording = body.replace(/[“‘「'"][^”’」'"]+[”’」'"]/g, '');
+      const glossQuote = body.match(/(?:表示|意为|释义为|译成|译为|翻译成|相当于|表)\s*[“‘「'"]([^”’」'"]+)[”’」'"]/)?.[1] || '';
+      const tags = base.tags.map(tag => tag.replace(/用法$/, ''));
+      const types = ACTIVATION_TYPES.filter(([name,pattern]) => tags.includes(name) || pattern.test(wording)).map(([name]) => name);
+      const genres = ACTIVATION_GENRES.filter(([,pattern]) => pattern.test(wording)).map(([name]) => name);
+      // Generic paraphrases signal an analysis; a concrete quotation is evidence to find.
+      const comparison = wording.match(/(?:把|将)(.{0,18}?)(?:当作|当成|看作|看成|视作|视为)(.{0,25}?)(?:的(?:用法|例句|例子|词语)|是什么|[？?]|$)/);
+      const generic = text => /^(?:[.…\s]*|某[人事物东西]*|什么|宾语|对象|一个(?:人|事物)|某种(?:状态|属性|性质))$/.test(text);
+      if (comparison && (generic(comparison[1]) || generic(comparison[2]))) types.push('意动');
+      const explicitClassification = /(?:词类|词性)活用/.test(wording);
+      const yiwei = /以\s*(?:…+|\.{2,}|某人|某物|宾语|[ABab])\s*为/.test(wording);
+      const literalPattern = yiwei && (!types.includes('意动') || /结构|句式|含有|包含/.test(wording));
+      const shape = literalPattern ? ['以','为'] : base.pattern;
+      const meaning = ACTIVATION_MEANINGS.find(([,pattern]) => pattern.test(`${wording} 表示${glossQuote}`))?.[0] || '';
+      const meaningOptions = meaning ? [meaning] : unique([...base.glosses,glossQuote]).map(gloss =>
+        gloss.replace(/的?(?:用法|例句|例子|字词|词语|有哪些|有什么).*$/, '').trim()).filter(Boolean);
+      let rest = body;
+      for (const [name,pattern] of [...ACTIVATION_GENRES,...ACTIVATION_TYPES]) {
+        if (genres.includes(name) || types.includes(name)) rest = rest.replace(pattern,'');
+      }
+      rest = rest.replace(/^(?:请|能否)?(?:帮我)?(?:找(?:一下|一找)?|搜索|查找|查询|检索|看看)(?:一下)?/, '')
+        .replace(/^[\s，、:：]*(?:里面|里|中|中的|里的|的)*[\s，、:：]*/, '')
+        .replace(/(?:的?(?:用法|例句|例子|词例)|有哪些|有什么|是什么)[。？！?]?$/, '').trim();
+      const semantic = Boolean(types.length || meaningOptions.length || shape.length || explicitClassification);
+      const remembered = base.intent === '记忆碎片 → 原文' ? base.fragment : '';
+      const active = semantic || genres.length || base.titles.length || base.unknownTitle || remembered;
+      const term = semantic ? base.term || quotes.find(value => /^\p{Script=Han}{1,6}$/u.test(value) &&
+        value !== glossQuote && !meaningOptions.includes(value) && !types.includes(value.replace(/用法$/, ''))) || '' : '';
+      const fragment = remembered || (!semantic ? (quotes[0] || rest) : '');
+      return {active:Boolean(active), activation:Boolean(types.length || explicitClassification), genres, types:unique(types),
+        titles:base.titles, unknownTitle:base.unknownTitle, meanings:meaningOptions, term, fragment, pattern:shape};
+    };
+  }
+  function create({articles, entries, parseBase}) {
+    const parse = createParser(articles, parseBase);
+    const prepared = entries.map(x => ({...x, tags: x.tags || [], categories: unique([...(x.categories || []), ...(x.tags || []).map(categoryOf).filter(Boolean)]), _word: norm(x.term), _meaning: norm(x.meaning), _example: norm(x.example)}));
+    const sentences = new Map(articles.map(a => [a.id, (a.text.match(/[^。！？\n]+(?:[。！？][”’」』]*)?/g) || []).filter(s => /\p{Script=Han}/u.test(s)).map(s => ({text: s, normal: norm(s)}))]));
     function filters(x, p, allowCandidates) {
       if (!allowCandidates && x.candidate) return false;
       if (!allowCandidates && p.categories.includes('一词多义') && x.polysemy_only_candidate) return false;
@@ -115,7 +269,7 @@
       if (p.object === '虚词' && !['副词', '代词', '介词', '连词', '助词', '叹词'].includes(x.pos)) return false;
       if (p.term && x._word !== norm(p.term) && !x._word.includes(norm(p.term))) return false;
       if (p.term && /^[之其而以于焉乃则者所也乎矣且若为盖殆遂]$/.test(p.term) && x.term !== p.term) return false;
-      if (p.pattern.length) { let offset = 0; for (const part of p.pattern) { const i = x.example.indexOf(part, offset); if (i < 0) return false; offset = i + part.length; } }
+      if (!matchesPattern(x.example, p.pattern)) return false;
       return true;
     }
     function score(x, p, fuzzy) {
@@ -182,5 +336,5 @@
     }
     return {parse, search, entries: prepared};
   }
-  global.ExamSearch = {create, norm, fuzzyScore};
+  global.ExamSearch = {create, createActivationParser, activationHasMeaning, matchesPattern, norm, fuzzyScore};
 })(typeof window !== 'undefined' ? window : globalThis);
