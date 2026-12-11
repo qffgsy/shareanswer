@@ -44,6 +44,23 @@
     return words.every(function (word) { return text.indexOf(word) !== -1; });
   }
 
+  // 第二份电工试卷单独展示，保留其题目锚点与包含解析的检索文本。
+  function extractElectricalPaper2(doc) {
+    return Array.from(doc.querySelectorAll('article.question[id]')).map(function (card) {
+      var match = /^(fill|choice|short)-(\d+)$/.exec(card.id);
+      if (!match) return null;
+      var heading = card.querySelector('h3, h2');
+      var prompt = card.querySelector('[data-search-title], .question-text, .prompt, .question-prompt, p');
+      var title = clean(prompt && prompt.textContent) || clean(heading && heading.textContent);
+      return {
+        id: card.id, type: match[1], source: 'electrical', subject: '电工与电子技术 · 安全与电子技术练习',
+        number: '第 ' + match[2] + ' 题', title: title,
+        page: 'electrical/paper2/',
+        search: clean(['电工与电子技术', '安全用电', '电子技术', heading && heading.textContent, card.textContent].join(' '))
+      };
+    }).filter(function (item) { return item && item.id && item.title; });
+  }
+
   function extractWater(data) {
     var types = { '选择题': 'choice', '填空题': 'fill', '判断改错题': 'judge',
       '名词解释': 'term', '简答题': 'short', '论述题': 'essay', '计算题': 'calculation' };
@@ -118,6 +135,7 @@
 
   window.ShareAnswerCatalog = {
     extract: extract,
+    extractElectricalPaper2: extractElectricalPaper2,
     extractWater: extractWater,
     extractLaw: extractLaw,
     extractCivilization: extractCivilization,

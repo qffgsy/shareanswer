@@ -7,10 +7,12 @@
   var error = document.getElementById('load-error');
   var status = document.getElementById('result-status');
   var frame = document.getElementById('catalog-source');
+  var paper2Frame = document.getElementById('catalog-electrical-paper2');
   var filters = Array.from(document.querySelectorAll('.filter'));
   var sourceFilter = document.getElementById('source-filter');
   var waterItems = window.ShareAnswerCatalog.extractWater(window.WATER_QUIZ_DATA);
   var electricalItems = [];
+  var electricalPaper2Items = [];
   var lawItems = window.ShareAnswerCatalog.extractLaw();
   var courseItems = { airPollution: [] };
   var courseLoadFailed = false;
@@ -84,7 +86,7 @@
     matching.forEach(function (item) {
       var link = document.createElement('a');
       link.className = 'result-card';
-      link.href = (questionPaths[item.source] || 'water/') + '#' + encodeURIComponent(item.id);
+      link.href = (item.page || questionPaths[item.source] || 'water/') + '#' + encodeURIComponent(item.id);
       var meta = document.createElement('span');
       meta.className = 'result-meta';
       meta.textContent = item.subject + '  /  ' + labels[item.type] + '  /  ' + item.number;
@@ -104,14 +106,14 @@
   }
 
   function refreshCatalog() {
-    items = waterItems.concat(electricalItems, lawItems, courseItems.airPollution);
+    items = waterItems.concat(electricalItems, electricalPaper2Items, lawItems, courseItems.airPollution);
     loaded = !!items.length;
     updateCounts();
     render();
   }
 
   function showError() {
-    if (!electricalItems.length || !waterItems.length || courseLoadFailed) {
+    if (!electricalItems.length || !electricalPaper2Items.length || !waterItems.length || courseLoadFailed) {
       error.hidden = false;
       if (!items.length) status.textContent = '题目索引暂不可用';
     }
@@ -124,7 +126,17 @@
       electricalItems = window.ShareAnswerCatalog.extract(doc).filter(function (item) { return item.id && item.title; });
       electricalItems.forEach(function (item) { item.source = 'electrical'; item.subject = '电工与电子技术'; });
       refreshCatalog();
-      error.hidden = !!(electricalItems.length && waterItems.length && !courseLoadFailed);
+      error.hidden = !!(electricalItems.length && electricalPaper2Items.length && waterItems.length && !courseLoadFailed);
+    } catch (exception) { showError(); }
+  }
+
+  function loadElectricalPaper2() {
+    try {
+      var doc = paper2Frame.contentDocument;
+      if (!doc || !doc.querySelector('article.question[id]')) { showError(); return; }
+      electricalPaper2Items = window.ShareAnswerCatalog.extractElectricalPaper2(doc);
+      refreshCatalog();
+      error.hidden = !!(electricalItems.length && electricalPaper2Items.length && waterItems.length && !courseLoadFailed);
     } catch (exception) { showError(); }
   }
 
@@ -163,8 +175,12 @@
   loadCourseQuestions('airPollution', 'air-pollution/questions.json', window.ShareAnswerCatalog.extractAirPollution);
   refreshCatalog();
   frame.addEventListener('load', loadCatalog);
+  paper2Frame.addEventListener('load', loadElectricalPaper2);
   try {
     if (frame.contentDocument && frame.contentDocument.querySelector('#fill .quiz-card')) loadCatalog();
+  } catch (exception) { /* The load handler will show a fallback if needed. */ }
+  try {
+    if (paper2Frame.contentDocument && paper2Frame.contentDocument.querySelector('article.question[id]')) loadElectricalPaper2();
   } catch (exception) { /* The load handler will show a fallback if needed. */ }
   window.setTimeout(showError, 12000);
 }());
