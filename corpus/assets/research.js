@@ -13,7 +13,7 @@
   }
 
   const nodes = Object.fromEntries([
-    'query', 'category', 'secondary', 'document', 'status-filter', 'overview',
+    'query', 'category', 'secondary', 'genre', 'document', 'status-filter', 'overview',
     'examples', 'result-list', 'result-status', 'results-heading', 'pages',
     'previous', 'next', 'page-status', 'export'
   ].map(key => [key, get(key)]));
@@ -23,12 +23,21 @@
     if (words.documents[article.id]?.length !== chars.length || !review.documents[article.id]) return [];
     return [[article.id, { ...article, chars }]];
   }));
+  const genreLabels = { 文言文: '古文', 古诗: '古诗', 词: '词作' };
+  const supplementalArticle = source => ({ ...source, chars: Array.from(source.text), supplemental: true });
   const proseArticles = new Map(Object.keys(prose?.documents || {}).flatMap(id => {
     const supplemental = prose.supplements[id];
-    if (supplemental) return [[id,{...supplemental, chars:Array.from(supplemental.text), supplemental:true}]];
+    if (supplemental) return [[id,supplementalArticle({...supplemental,genre:'文言文'})]];
     return articles.has(id) ? [[id,articles.get(id)]] : [];
   }));
+  const poetryArticles = new Map([
+    ...[...articles].filter(([,a]) => a.genre === '古诗' || a.genre === '词'),
+    ...Object.entries(review.poetrySupplements || {}).map(([id,a]) => [id,supplementalArticle(a)])
+  ]);
+  const allActivationArticles = new Map([...proseArticles,...poetryArticles]);
+  const hasUnifiedReview = Boolean(prose && review.textbookNotes && review.poetrySupplements);
   if (!prose) document.querySelector('button[data-view="prose"]').hidden = true;
+  if (!hasUnifiedReview) document.querySelector('button[data-view="all-activation"]').hidden = true;
   const number = new Intl.NumberFormat('zh-CN');
   const modelNames = ['通义千问', '书生·浦语'];
   const statuses = {
@@ -54,8 +63,12 @@
     ...record[6].map(functionName)
   ].filter(Boolean);
   const text = (article, start, end) => article.chars.slice(start, end).join('');
+  function reviewLines(article) {
+    return article.genre === '文言文' ? prose.documents[article.id] :
+      review.documents[article.id]?.poetry || review.poetrySupplements[article.id].poetry;
+  }
   const context = (article, start, end) => {
-    const clauses = words.documents[article.id]?.sentences || prose.documents[article.id];
+    const clauses = words.documents[article.id]?.sentences || reviewLines(article);
     let low = 0;
     let high = clauses.length;
     while (low < high) {
@@ -71,12 +84,25 @@
     word: [['使动'], ['宾语前置标记'], ['其 推测']],
     reading: [['陋室铭'], ['何陋之有'], ['予观夫']],
     activation: [['名词作状语'], ['使动'], ['意动']],
+    'all-activation': [['使动', '', '使动'], ['不蔓不枝'], ['凋朱颜'], ['惊起一滩鸥鹭']],
     prose: [['不蔓不枝'], ['为动'], ['朝发白帝'], ['使动']],
     poem: [['凋朱颜'], ['倒装', 'lines'], ['使动']],
     ci: [['凭高'], ['省略', 'lines'], ['形容词名物化']],
     cross: [['疑问'], ['介词'], ['主谓分层']]
   };
   const opts = list => list.map(s => [s, s]);
+  function reviewTypes(works, includePhenomena = false) {
+    const types = new Set();
+    for (const article of works) {
+      for (const line of reviewLines(article)) {
+        for (const item of line[3]) {
+          types.add(item[3]);
+          if (includePhenomena && item[8]) types.add(item[8]);
+        }
+      }
+    }
+    return opts([...types].sort((a,b) => Number(a === '常规用法') - Number(b === '常规用法') || a.localeCompare(b,'zh-CN')));
+  }
   const posCategories = [...new Set([
     ...Object.values(label.pos), ...Object.values(label.roles), ...Object.values(label.usage),
     ...Object.values(label.functions), ...Object.values(additionalFunctions)
@@ -103,12 +129,18 @@
       types: opts([...new Set(review.activation.flatMap(row => row[4]))]),
       statuses: Object.entries(statuses.activation)
     },
+    'all-activation': {
+      title: '全库活用检索',
+      detail: `${number.format(allActivationArticles.size)} 篇古文、古诗和词作。可组合筛选活用类型、体裁与篇目。`,
+      filter: '活用类型',
+      types: reviewTypes(allActivationArticles.values()),
+      statuses: Object.entries(statuses.poetry)
+    },
     prose: {
       title: '古文活用复核',
       detail: prose ? `${number.format(prose.counts.articles)} 篇古文，${number.format(prose.counts.segments)} 个教材句段。可按词位检索用法和句式，也可按句段查看原注与校读依据。` : '古文复核数据暂未载入。',
       filter: '用法或句式',
-      types: opts([...new Set(Object.values(prose?.documents || {}).flatMap(lines =>
-        lines.flatMap(line => line[3].flatMap(item => [item[3],item[8]].filter(Boolean)))))].sort((a,b)=>a.localeCompare(b,'zh-CN'))),
+      types: reviewTypes(proseArticles.values(), true),
       statuses: Object.entries(statuses.poetry),
       genre: '文言文'
     },
@@ -135,13 +167,13 @@
     }
   };
   for (const key of ['poem', 'ci']) {
-    modes[key].types = opts([...new Set([...articles.values()].filter(a => a.genre === modes[key].genre)
-      .flatMap(a => review.documents[a.id].poetry.flatMap(line => line[3].map(item => item[3]))))]);
+    modes[key].types = reviewTypes([...poetryArticles.values()].filter(a => a.genre === modes[key].genre));
   }
 
   const queryParams = new URLSearchParams(location.search);
   const requested = queryParams.get('view');
-  let view = Object.hasOwn(modes, requested) && (requested !== 'prose' || prose) ? requested : 'word';
+  let view = Object.hasOwn(modes, requested) && (requested !== 'prose' || prose) &&
+    (requested !== 'all-activation' || hasUnifiedReview) ? requested : 'word';
   let result = [];
   let page = 0;
   const pageSize = 14;
@@ -151,8 +183,10 @@
     if ([...select.options].some(option => option.value === desired)) select.value = desired;
   }
   function eligible() {
+    if (view === 'all-activation') return [...allActivationArticles.values()].filter(a => !nodes.genre.value || a.genre === nodes.genre.value);
     if (view === 'prose') return [...proseArticles.values()];
-    return [...articles.values()].filter(a => !modes[view].genre || a.genre === modes[view].genre);
+    if (modes[view].genre) return [...poetryArticles.values()].filter(a => a.genre === modes[view].genre);
+    return [...articles.values()];
   }
   function hasReviewUnits() { return view === 'prose' || view === 'poem' || view === 'ci'; }
 
@@ -161,24 +195,32 @@
     get('category-label').hidden = !showLabels;
     get('status-filter-label').hidden = !showLabels || (view === 'reading' && nodes.category.value === 'segments');
   }
-  function featured(query, mode) {
+  function featured(query, mode, category = '') {
     const button = element('button', query);
     button.type = 'button';
     button.addEventListener('click', () => {
       nodes.query.value = query;
       if (hasReviewUnits()) nodes.secondary.value = mode || 'cases';
-      nodes.category.selectedIndex = 0;
+      if (category) nodes.category.value = category;
+      else nodes.category.selectedIndex = 0;
       nodes['status-filter'].value = '';
-      nodes.document.value = '';
+      nodes.genre.value = '';
+      refreshDocuments('');
       run();
     });
     return button;
   }
+  function refreshDocuments(selected = nodes.document.value) {
+    const showGenre = view === 'all-activation' && !nodes.genre.value;
+    fill(nodes.document, eligible().map(a => [a.id, showGenre ? a.title+' · '+genreLabels[a.genre] : a.title]),
+      '全部篇目', selected);
+  }
   function configure(target, supplied = {}) {
     view = target;
     const meta = modes[view];
-    const works = eligible();
-    fill(nodes.document, works.map(a => [a.id, a.title]), '全部篇目', supplied.document);
+    fill(nodes.genre, Object.entries(genreLabels), '全部体裁', supplied.genre);
+    get('genre-label').hidden = view !== 'all-activation';
+    refreshDocuments(supplied.document || '');
     fill(nodes.category, meta.types, view === 'reading' ? '' : '全部', supplied.category);
     fill(nodes['status-filter'], meta.statuses, '全部状态', supplied.status);
     fill(nodes.secondary, [['cases','按词位'],['lines','按句段']], '', supplied.unit);
@@ -209,7 +251,7 @@
   function options() {
     return {
       document: nodes.document.value, category: nodes.category.value, status: nodes['status-filter'].value,
-      unit: nodes.secondary.value, query: nodes.query.value.trim()
+      genre: nodes.genre.value, unit: nodes.secondary.value, query: nodes.query.value.trim()
     };
   }
   function matchTerms(fields, terms) {
@@ -225,8 +267,7 @@
   }
   function matchingRows(params) {
     const terms = params.query.split(/\s+/).map(normalize).filter(Boolean);
-    const lookup = view === 'prose' ? proseArticles : articles;
-    const scoped = params.document ? [lookup.get(params.document)].filter(Boolean) : eligible();
+    const scoped = eligible().filter(a => !params.document || a.id === params.document);
     const out = [];
     function emit(a, start, end, kind, raw, tags, status, extra, wordsOnly = false) {
       const ownText = text(a,start,end);
@@ -275,10 +316,11 @@
               segmented ? '阅读分段' : statuses.reading[line[3]], segmented ? [] : [line[4],...line[5].map(piece => piece[4])]);
           }
         } else {
-          const isProse = view === 'prose';
-          const grammarTerm = isProse ? [] : terms.filter(term => modes[view].types.some(([value]) => normalize(value) === term) || ['使动','意动','为动'].includes(term));
-          for (const line of isProse ? prose.documents[a.id] : document.poetry) {
-            if (params.unit === 'lines') {
+          const isProse = a.genre === '文言文';
+          const grammarTerm = view === 'poem' || view === 'ci' ? terms.filter(term =>
+            modes[view].types.some(([value]) => normalize(value) === term) || ['使动','意动','为动'].includes(term)) : [];
+          for (const line of reviewLines(a)) {
+            if (hasReviewUnits() && params.unit === 'lines') {
               emit(a,line[0],line[1],'line',line,[],modes[view].title,[
                 !isProse || line[5] ? line[2] : '', ...line[3].flatMap(c => [...c.slice(3,7),c[8]])
               ]);
@@ -356,17 +398,18 @@
     parent.append(block);
     return block;
   }
-  function proseNotes(references) {
+  function textbookNotes(article, references) {
+    const noteIndex = article.genre === '文言文' ? prose.notes : review.textbookNotes;
     return references.map(ref => {
       const [id,scope] = Array.isArray(ref) ? ref : [ref,''];
-      const [term,text,printedPage,originalNumber] = prose.notes[id];
+      const [term,text,printedPage,originalNumber] = noteIndex[id];
       return {id,term,text,printedPage,originalNumber,scope};
     });
   }
-  function addProseNotes(parent, refs) {
+  function addTextbookNotes(parent, article, refs) {
     if (!refs.length) return;
     const block = details(parent,'查看教材原注（'+refs.length+' 条）');
-    for (const note of proseNotes(refs)) {
+    for (const note of textbookNotes(article,refs)) {
       const item = element('div','','study-evidence');
       item.append(element('strong',[note.term,'第 '+note.printedPage+' 页注 '+note.originalNumber,note.scope].filter(Boolean).join(' · ')));
       addParagraph(item,note.text);
@@ -379,7 +422,7 @@
     addParagraph(parent,gloss && '句中释义 · '+gloss);
     addParagraph(parent,reason);
     addParagraph(parent,alternative && '备选解释 · '+alternative,'study-note');
-    if (view === 'prose') addProseNotes(parent,references);
+    if (a.genre === '文言文' || review.textbookNotes) addTextbookNotes(parent,a,references);
     else addPages(parent,references);
   }
   function addModels(container, row) {
@@ -409,7 +452,8 @@
     const card = element('article','','study-result');
     const name = text(a,start,end).trim();
     card.append(element('h3', ['word','case','activation','cross'].includes(kind) ? name+' · '+a.title : a.title));
-    card.append(element('p',[a.author,a.dynasty,a.volume].filter(Boolean).join(' · '),'study-source'));
+    card.append(element('p',[view === 'all-activation' ? genreLabels[a.genre] : '',a.author,a.dynasty,a.volume]
+      .filter(Boolean).join(' · '),'study-source'));
     if (kind === 'rhythm') {
       card.append(splitQuote(a,start,end,raw[2]));
       addParagraph(card,raw[4]);
@@ -429,8 +473,8 @@
       card.append(markedQuote(a,left,right,start,end));
     } else if (kind === 'line') {
       card.append(splitQuote(a,start,end,[]));
-      if (view === 'prose') {
-        addProseNotes(card,raw[4]);
+      if (a.genre === '文言文') {
+        addTextbookNotes(card,a,raw[4]);
         const analysis = details(card,raw[5] ? '本句校读说明' : '千问逐句意见 · 待核');
         addParagraph(analysis,raw[2]);
         if (raw[6].length) {
@@ -462,7 +506,13 @@
 
   function paint(focus = false) {
     const pages = Math.max(1,Math.ceil(result.length / pageSize));
-    nodes['result-status'].textContent = '找到 '+number.format(result.length)+' 条';
+    const totals = new Map();
+    if (view === 'all-activation') {
+      for (const row of result) totals.set(row.a.genre,(totals.get(row.a.genre) || 0) + 1);
+    }
+    const breakdown = Object.entries(genreLabels).filter(([genre]) => totals.has(genre))
+      .map(([genre,label]) => label+' '+number.format(totals.get(genre))+' 条');
+    nodes['result-status'].textContent = ['找到 '+number.format(result.length)+' 条',...(totals.size>1?breakdown:[])].join(' · ');
     nodes.export.disabled = !result.length;
     nodes['result-list'].replaceChildren(...result.slice(page*pageSize,(page+1)*pageSize).map(resultCard));
     if (!result.length) {
@@ -484,6 +534,7 @@
     const address = new URL(location.href);
     address.search = '';
     if (view !== 'word') address.searchParams.set('view',view);
+    if (view === 'all-activation' && params.genre) address.searchParams.set('genre',params.genre);
     if (params.query) address.searchParams.set('q',params.query);
     if (params.document) address.searchParams.set('document',params.document);
     if (params.category && (view !== 'reading' || params.category !== 'rhythm')) address.searchParams.set('category',params.category);
@@ -500,13 +551,19 @@
         start, end, offsetUnit: 'Unicode 码点', form: text(a,start,end), sentence: text(a,left,right),
         type: kind, tags, status
       };
-      const evidence = (refs, phenomenon) => view === 'prose' ? {textbookNotes:proseNotes(refs),phenomenon} : {pages:refs};
+      const evidence = (refs, phenomenon) => {
+        if (a.genre === '文言文') return {textbookNotes:textbookNotes(a,refs),phenomenon};
+        if (!review.textbookNotes) return {pages:refs};
+        const notes = textbookNotes(a,refs);
+        return {textbookNotes:notes,pages:notes.map(note => [note.printedPage,note.originalNumber])};
+      };
+      if (kind === 'case' || kind === 'line') fields.genre = a.genre;
       if (kind === 'case') Object.assign(fields,{ gloss:raw.item[4],reason:raw.item[5],alternative:raw.item[6],...evidence(raw.item[7],raw.item[8]) });
       if (kind === 'line') {
         Object.assign(fields,{ analysis:raw[2],cases:raw[3].map(([s,e,state,tag,gloss,reason,alternative,refs,phenomenon]) => ({
           start:s,end:e,form:text(a,s,e),status:statuses.poetry[state],tag,gloss,reason,alternative,...evidence(refs,phenomenon)
         })) });
-        if (view === 'prose') Object.assign(fields,{ textbookNotes:proseNotes(raw[4]),
+        if (a.genre === '文言文') Object.assign(fields,{ textbookNotes:textbookNotes(a,raw[4]),
           analysisSource:raw[5] ? '本句校读说明' : '千问逐句意见 · 待核', citation:raw[6] });
       }
       if (kind === 'word') Object.assign(fields,{ role:label.roles[raw[3]],reason:raw[8] });
@@ -536,6 +593,7 @@
     });
   }
   get('form').addEventListener('submit',event => { event.preventDefault(); run({ focus:true }); });
+  nodes.genre.addEventListener('change',() => { refreshDocuments(); run(); });
   for (const field of [nodes.document,nodes.category,nodes.secondary,nodes['status-filter']]) {
     field.addEventListener('change',() => run());
   }
@@ -545,6 +603,7 @@
   nodes.export.addEventListener('click',exportResult);
   nodes.query.value = (queryParams.get('q') || '').slice(0,200);
   configure(view,{
+    genre: queryParams.get('genre'),
     document: queryParams.get('document'), category: queryParams.get('category'),
     status: queryParams.get('status'), unit: queryParams.get('unit')
   });

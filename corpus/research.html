@@ -7,9 +7,9 @@
 <link rel="stylesheet" href="assets/research.css?v=ab6075ff3bd0">
 <script defer src="assets/knowledge.js?v=347d26235459"></script>
 <script defer src="assets/research-words-data.js?v=60a100e82da0"></script>
-<script defer src="assets/research-review-data.js?v=ecf2af3faa94"></script>
+<script defer src="assets/research-review-data.js?v=6e6b6b9100d3"></script>
 <script defer src="assets/research-prose-data.js?v=5a93974c1af5"></script>
-<script defer src="assets/research.js?v=931105a05634"></script>
+<script defer src="assets/research.js?v=95f07d706c67"></script>
 </head>
 <body class="study">
 <header class="study-header">
@@ -25,6 +25,7 @@
     <div class="study-views" aria-label="研究内容" role="group">
       <button type="button" data-view="word" aria-pressed="true">词性与语法</button>
       <button type="button" data-view="reading" aria-pressed="false">句读细读</button>
+      <button type="button" data-view="all-activation" aria-pressed="false">全库活用检索</button>
       <button type="button" data-view="activation" aria-pressed="false">活用初筛</button>
       <button type="button" data-view="prose" aria-pressed="false">古文活用复核</button>
       <button type="button" data-view="poem" aria-pressed="false">古诗逐句</button>
@@ -36,6 +37,7 @@
       <label class="study-search">检索关键词
         <input id="study-query" type="search" placeholder="字词、用法或释义，多条件以空格分开" autocomplete="off">
       </label>
+      <label id="study-genre-label" hidden>体裁<select id="study-genre"></select></label>
       <label>篇目范围<select id="study-document"><option value="">全部篇目</option></select></label>
       <label id="study-category-label"><span id="study-category-title">类别</span><select id="study-category"><option value="">全部</option></select></label>
       <label id="study-secondary-label" hidden><span id="study-secondary-title">显示</span><select id="study-secondary"></select></label>
