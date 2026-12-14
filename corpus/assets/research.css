@@ -118,3 +118,9 @@ mark { padding: .06em .1em; background: var(--mark); color: inherit; }
 .study-prose-source::backdrop { background: #1f281e70; }
 .study-prose-source form { display: flex; justify-content: end; }
 .study-prose-source .study-quote { white-space: pre-wrap; overflow-wrap: anywhere; }
+
+/* 动宾范围与原文引句分列，避免把短语切分叠加在正文上。 */
+.study-vo {display:flex;gap:.45rem;flex-wrap:wrap;}
+.study-vo span{padding:.24rem .7rem;background:#e8f1eb;color:#234937;border-radius:.3rem;font-weight:600}
+.study-vo span+span{background:#f4eee0;color:#70501f}
+.study [hidden]{display:none!important}

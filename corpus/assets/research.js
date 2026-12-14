@@ -83,6 +83,7 @@
   };
 
   const examples = {
+    syntax:[['动宾结构'],['古诗中的述宾短语'],['《曹刿论战》中“之”作宾语'],['以“求”为动词的动宾短语']],
     word: [['使动'], ['宾语前置标记'], ['其 推测']],
     reading: [['陋室铭'], ['何陋之有'], ['予观夫']],
     activation: [['名词作状语'], ['使动'], ['意动']],
@@ -111,6 +112,11 @@
     ...Object.values(label.functions), ...Object.values(additionalFunctions)
   ])];
   const modes = {
+    syntax:{
+      title:'动宾结构',
+      detail:'只列人工确认范围的动宾短语。选中宾语时，仍可对照完整短语。词性和活用另行辨析。',
+      filter:'宾语特点',types:[['pronoun','代词作宾语'],['long','多字宾语']],statuses:[]
+    },
     word: {
       title: '词性与语法',
       detail: '在词形、语境词性、句法角色与用法标签之间反查。各词位可回到原句。',
@@ -187,6 +193,7 @@
     if ([...select.options].some(option => option.value === desired)) select.value = desired;
   }
   function eligible() {
+    if(view==='syntax')return [...articles.values()].filter(a=>!nodes.genre.value||a.genre===nodes.genre.value);
     if (view === 'all-activation') return [...allActivationArticles.values()].filter(a => !nodes.genre.value || a.genre === nodes.genre.value);
     if (view === 'prose') return [...proseArticles.values()];
     if (modes[view].genre) return [...poetryArticles.values()].filter(a => a.genre === modes[view].genre);
@@ -197,7 +204,7 @@
   function syncControlVisibility() {
     const showLabels = !hasReviewUnits() || nodes.secondary.value !== 'lines';
     get('category-label').hidden = !showLabels;
-    get('status-filter-label').hidden = !showLabels || (view === 'reading' && nodes.category.value === 'segments');
+    get('status-filter-label').hidden = view==='syntax' || !showLabels || (view === 'reading' && nodes.category.value === 'segments');
   }
   function featured(query, mode, category = '') {
     const button = element('button', query);
@@ -223,14 +230,14 @@
     view = target;
     const meta = modes[view];
     fill(nodes.genre, Object.entries(genreLabels), '全部体裁', supplied.genre);
-    get('genre-label').hidden = view !== 'all-activation';
+    get('genre-label').hidden = !['all-activation','syntax'].includes(view);
     refreshDocuments(supplied.document || '');
     fill(nodes.category, meta.types, view === 'reading' ? '' : '全部', supplied.category);
     fill(nodes['status-filter'], meta.statuses, '全部状态', supplied.status);
     fill(nodes.secondary, [['cases','按词位'],['lines','按句段']], '', supplied.unit);
     get('secondary-label').hidden = !hasReviewUnits();
     get('category-title').textContent = meta.filter;
-    nodes.query.placeholder = view === 'all-activation' ? '输入字词、原句或用自然语言描述用法' : '字词、用法或释义，多条件以空格分开';
+    nodes.query.placeholder = view==='syntax'?'查动宾短语、宾语、篇名或原句':view === 'all-activation' ? '输入字词、原句或用自然语言描述用法' : '字词、用法或释义，多条件以空格分开';
     overview.textContent = meta.detail;
     document.querySelectorAll('.study-views button').forEach(button => {
       button.setAttribute('aria-pressed', String(button.dataset.view === view));
@@ -463,6 +470,24 @@
   function resultCard(row) {
     const { a,start,end,kind,raw,tags,status } = row;
     const card = element('article','','study-result');
+    if(kind==='syntax'){
+      const h=raw;
+      card.dataset.scopeReviewed='phrase';
+      card.dataset.document=a.id;card.dataset.start=start;card.dataset.end=end;
+      card.append(element('h3',h.form+'　'+(a.title.startsWith('《')?a.title:'《'+a.title+'》')),
+        element('p',[a.author,a.volume,genreLabels[a.genre]].filter(Boolean).join(' · '),'study-source'),
+        markedQuote(a,h.start,h.end,start,end));
+      const split=element('p',undefined,'study-vo');
+      split.append(element('span','动词　'+h.verb),element('span','宾语　'+h.object));
+      card.append(split);
+      addParagraph(card,h.phraseNote);
+      const noteDb=(a.genre==='文言文'?prose.notes:review.textbookNotes)||{};
+      const refs=h.noteRefs.filter(([id])=>Object.hasOwn(noteDb,id)).map(([id])=>id);
+      if(refs.length)addTextbookNotes(card,a,refs);
+      for(const [id,p,n] of h.noteRefs)if(!refs.includes(id))addParagraph(card,'对照教材第 '+p+' 页注 '+n+'。本页解说由项目整理。','study-note');
+      card.append(badges([status,...tags]),link(a,start,end));
+      return card;
+    }
     const name = text(a,start,end).trim();
     card.append(element('h3', ['word','case','activation','cross'].includes(kind) ? name+' · '+a.title : a.title));
     card.append(element('p',[view === 'all-activation' ? genreLabels[a.genre] : '',a.author,a.dynasty,a.volume]
@@ -521,7 +546,7 @@
   function paint(focus = false) {
     const pages = Math.max(1,Math.ceil(result.length / pageSize));
     const totals = new Map();
-    if (view === 'all-activation') {
+    if (view === 'all-activation'||view==='syntax') {
       for (const row of result) totals.set(row.a.genre,(totals.get(row.a.genre) || 0) + 1);
     }
     const breakdown = Object.entries(genreLabels).filter(([genre]) => totals.has(genre))
@@ -535,7 +560,7 @@
     nodes.export.disabled = !result.length;
     nodes['result-list'].replaceChildren(...result.slice(page*pageSize,(page+1)*pageSize).map(resultCard));
     if (!result.length) {
-      const hint=get('related-time')?.childElementCount ? '未找到符合条件的活用词位。可展开上方常规用法，对照原句和释义。' : currentIntent?.unknownTitle ? '书名没有对应的篇目。请检查篇名或版本。' :
+      const hint=view==='syntax'?'试查“动宾结构”，或清空篇名和筛选条件。':get('related-time')?.childElementCount ? '未找到符合条件的活用词位。可展开上方常规用法，对照原句和释义。' : currentIntent?.unknownTitle ? '书名没有对应的篇目。请检查篇名或版本。' :
         currentIntent?.passage || currentIntent?.terms?.length ? '没有词位同时满足原文、用法与筛选条件。可以先查原句，核对这个字的词界和原注。' :
         '暂无匹配。可缩短关键词，或清空篇目与标签条件。';
       nodes['result-list'].append(element('p',hint,'study-empty'));
@@ -563,7 +588,10 @@
     if (focus) nodes['results-heading'].focus();
   }
   function run({ focus = false, update = true } = {}) {
-    const params = options();
+    let params = options();
+    if(view==='word'&&!params.category&&!params.status&&window.CorpusSyntax?.recognize(params.query)){
+      configure('syntax',{document:params.document});params=options();update=true;
+    }
     const semantic = view==='all-activation' || (hasReviewUnits() && params.unit==='cases');
     const intent = semantic && params.query ? parseActivation?.(params.query) : null;
     currentIntent=intent;
@@ -572,7 +600,15 @@
     inferred.hidden = !conditions.length;
     inferred.textContent=conditions.length?'识别条件　'+conditions.join(' · '):'';
     if (intent?.sourcePos) inferred.textContent+='。原词性为检索推定，须结合原注和上下文复核。';
-    result = matchingRows(params, intent);
+    if(view==='syntax'){
+      const scope=eligible().filter(a=>!params.document||a.id===params.document);
+      const batch=window.CorpusSyntax?.search(params.query,scope,{catalog:[...articles.values()],explicit:true,role:params.category});
+      result=batch?batch.rows.flatMap(a=>batch.byArticle.get(a.id).map(h=>({
+        a,start:h.hitStart,end:h.hitEnd,kind:'syntax',raw:h,tags:[h.isPronoun?'代词宾语':'动宾结构'],status:'动宾范围已核'
+      }))):[];
+      inferred.hidden=false;
+      inferred.textContent=batch?.syntax.message||'尚未载入已核范围，暂不显示结果。';
+    }else result = matchingRows(params, intent);
     let related=get('related-time');
     if(!related){
       related=element('div');
@@ -612,7 +648,7 @@
     const address = new URL(location.href);
     address.search = '';
     if (view !== 'word') address.searchParams.set('view',view);
-    if (view === 'all-activation' && params.genre) address.searchParams.set('genre',params.genre);
+    if (['syntax','all-activation'].includes(view) && params.genre) address.searchParams.set('genre',params.genre);
     if (params.query) address.searchParams.set('q',params.query);
     if (params.document) address.searchParams.set('document',params.document);
     if (params.category && (view !== 'reading' || params.category !== 'rhythm')) address.searchParams.set('category',params.category);
@@ -623,12 +659,19 @@
   function exportResult() {
     const download = result.map(row => {
       const { a,start,end,kind,tags,status,raw } = row;
-      const [left,right] = kind === 'case' ? raw.line : kind === 'line' ? raw : context(a,start,end);
+      const [left,right] = kind==='syntax'?[raw.start,raw.end]:kind === 'case' ? raw.line : kind === 'line' ? raw : context(a,start,end);
       const fields = {
         document: a.id, title: a.title, author: a.author, volume: a.volume,
         start, end, offsetUnit: 'Unicode 码点', form: text(a,start,end), sentence: text(a,left,right),
         type: kind, tags, status
       };
+      if(kind==='syntax'){
+        const noteDb=(a.genre==='文言文'?prose.notes:review.textbookNotes)||{};
+        return JSON.stringify({...fields,genre:a.genre,manualScope:'动宾短语范围',unit:'左闭右开',phrase:raw.form,
+          relation:raw.relation,head:raw.verb,object:raw.object,projectExplanation:raw.phraseNote,
+          contextStart:left,contextEnd:right,textbookLocators:raw.noteRefs,
+          textbookNotes:textbookNotes(a,raw.noteRefs.filter(([id])=>Object.hasOwn(noteDb,id)).map(([id])=>id))});
+      }
       const evidence = (refs, phenomenon) => {
         if (a.genre === '文言文') return {textbookNotes:textbookNotes(a,refs),phenomenon};
         if (!review.textbookNotes) return {pages:refs};

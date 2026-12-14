@@ -58,6 +58,9 @@ function collectResults() {
   } else {
     const category = get('examCategory').value;
     const external = get('includeExternal').checked && !get('annotatedOnly').checked && filterNames.every(id => !get(id).value);
+    const syntax=window.CorpusSyntax?.search(query,articles,{catalog:DATA,category});
+    if(syntax) found=syntax;
+    else {
     found = searchEngine.search(activationReader.prepare(query) || category, {
       ids:new Set(articles.map(a=>a.id)), external, candidates:false, fuzzy:get('fuzzySearch').checked
     });
@@ -79,6 +82,7 @@ function collectResults() {
         }
       }
     }
+    }
   }
   const score = a => found.byArticle.get(a.id)?.[0]?.priority || 0;
   found.rows.sort((a,b) => groupIndex(a)-groupIndex(b) || score(b)-score(a) || bookOrder.get(a.id)-bookOrder.get(b.id));
@@ -99,9 +103,26 @@ function evidenceCard(hit) {
   if (Number.isInteger(hit.hitStart)) activationReader.quote(quote,hit);
   else quote.textContent=hit.example;
   card.append(node('h4',title),quote);
-  if (!fragment) card.append(node('p', hit.explanation));
+  if(hit.scopeReviewed)card.append(node('p',hit.phraseNote));
+  else if(!fragment)card.append(node('p',hit.explanation));
   const source = hit.external ? '课外例证《'+hit.title+'》' : hit.basis;
   card.append(node('small', [source, ...hit.tags, hit.match_reason].filter(Boolean).join(' · ')));
+  if(hit.scopeReviewed){
+    card.dataset.scopeReviewed='phrase';
+    const focus=node('button','定位原文','plainbtn');
+    focus.type='button';
+    focus.onclick=()=>{
+      if(!activeArticle || activeArticle.id!==hit.article_id)return;
+      readerFocus={id:hit.article_id,start:hit.hitStart,end:hit.hitEnd,syntax:true};
+      get('text').replaceChildren();get('notesList').replaceChildren();
+      renderBody(activeArticle,'');
+      get('text').querySelector('.reader-focus')?.scrollIntoView({block:'center'});
+    };
+    const link=node('a','查看研究记录');
+    link.href='research.html?'+new URLSearchParams({view:'syntax',document:hit.article_id,q:hit.form});
+    const actions=node('div',undefined,'toolbar');
+    actions.append(focus,link);card.append(actions);
+  }
   return card;
 }
 
@@ -170,6 +191,10 @@ function showArticle(article) {
     matches.append(node('h3', '本篇匹配依据'));
     for (const hit of hits) matches.append(evidenceCard(hit));
   }
+  if(article && result.syntax && hits[0]){
+    const focus=hits.find(h=>readerFocus?.id===article.id&&h.hitStart===readerFocus.start&&h.hitEnd===readerFocus.end)||hits[0];
+    readerFocus={id:article.id,start:focus.hitStart,end:focus.hitEnd,syntax:true};
+  }else if(readerFocus?.syntax) readerFocus=null;
   if (article) renderBody(article, result.scope === 'reverse' ? (result.parsed?.fragment || '') : result.query);
   window.dispatchEvent(new CustomEvent('corpus:article', {detail: article || null}));
   for(const button of get('list').querySelectorAll('button')) {
@@ -215,7 +240,13 @@ function render(preferredId) {
   const interpretation = get('queryInterpretation');
   interpretation.textContent = p && (result.query || get('examCategory').value) ?
     [p.intent, p.unknownTitle ? '未收录《'+p.unknownTitle+'》' : p.titles.join('、'), ...p.tags, ...p.glosses, ...p.categories].filter(Boolean).join(' · ') : '';
-  if (p && result.analysis) activationReader.banner(interpretation,result,result.query,get('genre').value);
+  if (result.syntax) {
+    interpretation.textContent=result.syntax.message+' ';
+    const check=node('a','按篇目与宾语筛选');
+    const params=new URLSearchParams({view:'syntax',q:result.query});
+    if(get('genre').value)params.set('genre',get('genre').value);
+    check.href='research.html?'+params;interpretation.append(check);
+  }else if (p && result.analysis) activationReader.banner(interpretation,result,result.query,get('genre').value);
   else if (p && get('examCategory').value==='词类活用') {
     const link=node('a','查全库活用例句');
     const params=new URLSearchParams({view:'all-activation'});

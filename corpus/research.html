@@ -4,14 +4,16 @@
 <meta name="viewport" content="width=device-width,initial-scale=1">
 <meta name="description" content="按篇目和语法标签检索古诗文词性、句读、词类活用及逐句复核。">
 <title>古诗文语料库 · 研究检索</title>
-<link rel="stylesheet" href="assets/research.css?v=f9125edc55ed">
+<link rel="stylesheet" href="assets/research.css?v=b941fa478b8a">
+<script defer src="assets/syntax-reviewed.js?v=006b19439995"></script>
+<script defer src="assets/syntax-search.js?v=5b9232ecf2c4"></script>
 <script defer src="assets/knowledge.js?v=347d26235459"></script>
 <script defer src="assets/activation-query.js?v=ff34edd16de0"></script>
 <script defer src="assets/exam-engine.js?v=f679e2e60cbc"></script>
 <script defer src="assets/research-words-data.js?v=2534ea333943"></script>
 <script defer src="assets/research-review-data.js?v=6e6b6b9100d3"></script>
 <script defer src="assets/research-prose-data.js?v=9eff23b6bcd6"></script>
-<script defer src="assets/research.js?v=7ccc7642fafa"></script>
+<script defer src="assets/research.js?v=6cbc0a9449d2"></script>
 </head>
 <body class="study">
 <header class="study-header">
@@ -26,6 +28,7 @@
     <h2 id="research-controls" class="visually-hidden">选择检索内容</h2>
     <div class="study-views" aria-label="研究内容" role="group">
       <button type="button" data-view="word" aria-pressed="true">词性与语法</button>
+      <button type="button" data-view="syntax" aria-pressed="false">动宾结构</button>
       <button type="button" data-view="reading" aria-pressed="false">句读细读</button>
       <button type="button" data-view="all-activation" aria-pressed="false">全库活用检索</button>
       <button type="button" data-view="activation" aria-pressed="false">活用初筛</button>
