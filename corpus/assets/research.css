@@ -21,7 +21,7 @@
   background: var(--surface);
   padding-block: .85rem 1.7rem;
 }
-.study-nav { display: flex; justify-content: space-between; gap: .75rem; font-size: .9rem; }
+.study-nav { display: flex; flex-wrap: wrap; justify-content: space-between; gap: .3rem .75rem; font-size: .9rem; }
 a { color: var(--accent); text-underline-offset: .2em; }
 .study-header h1 {
   font-family: "Noto Serif CJK SC", "Songti SC", SimSun, serif;
@@ -63,6 +63,7 @@ a { color: var(--accent); text-underline-offset: .2em; }
 .study-filters input, .study-filters select { width: 100%; min-width: 0; font-weight: 400; }
 .study-search-actions, .study-examples { display: flex; flex-wrap: wrap; gap: .5rem; }
 .study .study-primary { background: var(--accent); border-color: var(--accent); color: white; }
+.study .study-primary:hover:enabled { background: var(--ink); }
 .study .study-primary:hover { background: #184939; }
 .study-examples { align-items: center; color: var(--muted); margin-top: .7rem; font-size: .85rem; }
 .study-examples button { min-height: 2rem; padding: .15rem .62rem; }

@@ -10,7 +10,7 @@
 }
 .workspace-inner { width: min(1320px, calc(100% - 48px)); margin: 0 auto; }
 .site-header { background: #102f25; color: #f5fcf8; padding: 0; border-bottom: 0; }
-.site-top { min-height: 56px; display: flex; justify-content: space-between; gap: 16px; align-items: center; border-bottom: 1px solid #365649; }
+.site-top { min-height: 56px; display: flex; justify-content: space-between; gap: 16px; align-items: center; padding-block: .4rem; border-bottom: 1px solid #365649; }
 .site-links { display: flex; flex-wrap: wrap; gap: 24px; }
 .site-top a { text-decoration: none; color: #e0f1e7; font-size: 14px; }
 .site-top a:hover { text-decoration: underline; text-underline-offset: 4px; }
