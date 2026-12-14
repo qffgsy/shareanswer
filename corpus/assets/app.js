@@ -58,13 +58,15 @@ function collectResults() {
   } else {
     const category = get('examCategory').value;
     const external = get('includeExternal').checked && !get('annotatedOnly').checked && filterNames.every(id => !get(id).value);
-    const syntax=window.CorpusSyntax?.search(query,articles,{catalog:DATA,category});
+    const canonical=window.KnowledgeRoute?.canonical(query)||query;
+    const units=window.KnowledgeRoute?.search(query,articles,{category,external});
+    const syntax=units||window.CorpusSyntax?.search(canonical,articles,{catalog:DATA,category});
     if(syntax) found=syntax;
     else {
-    found = searchEngine.search(activationReader.prepare(query) || category, {
+    found = searchEngine.search(activationReader.prepare(canonical) || category, {
       ids:new Set(articles.map(a=>a.id)), external, candidates:false, fuzzy:get('fuzzySearch').checked
     });
-    found=activationReader.enhance(found,articles,query,category);
+    found=activationReader.enhance(found,articles,canonical,category);
     if (category) {
       for (const [id, hits] of found.byArticle) {
         const filtered = hits.filter(hit => hit.categories.includes(category));
@@ -90,7 +92,7 @@ function collectResults() {
 }
 
 function evidenceText(hit) {
-  return [hit.basis, hit.term, hit.pos, ...hit.tags, hit.meaning, hit.example, hit.explanation]
+  return [hit.basis, hit.term, hit.pos, ...hit.tags, hit.meaning, hit.example, hit.explanation,hit.aligned?'原文第 '+(hit.hitStart+1)+'–'+hit.hitEnd+' 字（含标点）':'']
     .filter(Boolean).join(' · ');
 }
 
@@ -107,8 +109,9 @@ function evidenceCard(hit) {
   else if(!fragment)card.append(node('p',hit.explanation));
   const source = hit.external ? '课外例证《'+hit.title+'》' : hit.basis;
   card.append(node('small', [source, ...hit.tags, hit.match_reason].filter(Boolean).join(' · ')));
-  if(hit.scopeReviewed){
-    card.dataset.scopeReviewed='phrase';
+  if(hit.scopeReviewed||hit.aligned){
+    if(hit.scopeReviewed)card.dataset.scopeReviewed='phrase';
+    if(hit.aligned)card.dataset.knowledge=hit.aligned;
     const focus=node('button','定位原文','plainbtn');
     focus.type='button';
     focus.onclick=()=>{
@@ -121,7 +124,7 @@ function evidenceCard(hit) {
     const link=node('a','查看研究记录');
     link.href='research.html?'+new URLSearchParams({view:'syntax',document:hit.article_id,q:hit.form});
     const actions=node('div',undefined,'toolbar');
-    actions.append(focus,link);card.append(actions);
+    actions.append(focus);if(hit.scopeReviewed)actions.append(link);card.append(actions);
   }
   return card;
 }
@@ -191,7 +194,7 @@ function showArticle(article) {
     matches.append(node('h3', '本篇匹配依据'));
     for (const hit of hits) matches.append(evidenceCard(hit));
   }
-  if(article && result.syntax && hits[0]){
+  if(article && (result.syntax||result.aligned) && hits[0]){
     const focus=hits.find(h=>readerFocus?.id===article.id&&h.hitStart===readerFocus.start&&h.hitEnd===readerFocus.end)||hits[0];
     readerFocus={id:article.id,start:focus.hitStart,end:focus.hitEnd,syntax:true};
   }else if(readerFocus?.syntax) readerFocus=null;
@@ -240,7 +243,8 @@ function render(preferredId) {
   const interpretation = get('queryInterpretation');
   interpretation.textContent = p && (result.query || get('examCategory').value) ?
     [p.intent, p.unknownTitle ? '未收录《'+p.unknownTitle+'》' : p.titles.join('、'), ...p.tags, ...p.glosses, ...p.categories].filter(Boolean).join(' · ') : '';
-  if (result.syntax) {
+  if (result.aligned) interpretation.textContent=result.aligned.message;
+  else if (result.syntax) {
     interpretation.textContent=result.syntax.message+' ';
     const check=node('a','按篇目与宾语筛选');
     const params=new URLSearchParams({view:'syntax',q:result.query});
@@ -374,4 +378,5 @@ window.PublicCorpusReader = {
       get('text').querySelector('.reader-focus')?.scrollIntoView({block:'center'}));
   },
 };
+window.KnowledgeRoute?.controls(()=>render());
 render(initialId);
