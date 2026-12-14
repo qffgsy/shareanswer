@@ -160,8 +160,9 @@
       fields.append(key,cell);
     }
     const explanation=document.createElement('p'), provenance=document.createElement('small');
-    explanation.textContent=word.segment.reason;
-    provenance.textContent=word.segment.source==='fine' && data.approved_pilots?.[record.id]?.status==='reviewed'
+    const correction=word.segment.corrected_terms?.find(t=>t.start===word.start&&t.end===word.end);
+    explanation.textContent=correction?.reason||word.segment.reason;
+    provenance.textContent=correction?'本词据教材订正 · 停顿另行复核':word.segment.source==='fine' && data.approved_pilots?.[record.id]?.status==='reviewed'
       ? '已认可的逐句细读'
       : (sourceNames[word.segment.source]||'词性初标')+' · 待复核';
     structureDetail.replaceChildren(fields,explanation,provenance);

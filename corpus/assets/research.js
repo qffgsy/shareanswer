@@ -43,7 +43,7 @@
   const number = new Intl.NumberFormat('zh-CN');
   const modelNames = ['通义千问', '书生·浦语'];
   const statuses = {
-    word: { focus: '优先复核', initial: '待复核初标' },
+    word: { focus: '优先复核', initial: '待复核初标', textbook: '据教材订正' },
     reading: { continuous: '可连读', defer: '暂缓分组', proposed: '有拟议停点', mixed: '含待复核停点' },
     activation: { agree: '两模型同类候选', single: '仅一模型提示', disagree: '模型有分歧', pending: '待判', excluded: '常规候选' },
     poetry: { supported: '语境支持', debate: '保留异说', ordinary: '常规或其他句法' },
@@ -316,7 +316,7 @@
         if (view === 'word') {
           for (const token of words.documents[a.id].tokens) {
             const tags = tagsOf(gram(token));
-            const status = token[7] ? 'focus' : 'initial';
+            const status = token[9] === 'textbook' ? 'textbook' : token[7] ? 'focus' : 'initial';
             if ((params.category && !tags.includes(params.category)) || (params.status && params.status !== status)) continue;
             emit(a,token[0],token[1],'word',token,tags,statuses.word[status],[token[8]],true);
           }

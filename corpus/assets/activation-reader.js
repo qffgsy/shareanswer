@@ -8,7 +8,7 @@
   const local=scripts.dataset.edition==='personal';
   const base=new URL('.',scripts.src);
   const files=local?['prose-activation-data.js','poem-activation-data.js','ci-activation-data.js']:
-    ['research-review-data.js?v=6e6b6b9100d3','research-prose-data.js?v=8d06e46f747a'];
+    ['research-review-data.js?v=6e6b6b9100d3','research-prose-data.js?v=9eff23b6bcd6'];
   let load=null,cache=null,problem='',skip='',refresh=()=>{};
   function attach(file) {
     return new Promise((resolve,reject)=>{
