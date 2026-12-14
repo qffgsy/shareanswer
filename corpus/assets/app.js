@@ -7,7 +7,8 @@ const get = id => document.getElementById(id);
 const books = window.PREVIEW_VOLUME_ORDER;
 const entries = window.PREVIEW_EXAM.entries;
 const searchEngine = window.ExamSearch.create({articles: DATA, entries});
-const parseActivation = window.ExamSearch.createActivationParser(DATA);
+const activationReader = window.ActivationReader;
+activationReader.onReady(()=>render());
 const groups = ['古文', '古诗', '其他形式'];
 const filterNames = ['stage', 'volume', 'genre', 'collection'];
 const bookOrder = new Map(Object.values(books).flat().map((id, index) => [id, index]));
@@ -57,9 +58,10 @@ function collectResults() {
   } else {
     const category = get('examCategory').value;
     const external = get('includeExternal').checked && !get('annotatedOnly').checked && filterNames.every(id => !get(id).value);
-    found = searchEngine.search(query || category, {
+    found = searchEngine.search(activationReader.prepare(query) || category, {
       ids:new Set(articles.map(a=>a.id)), external, candidates:false, fuzzy:get('fuzzySearch').checked
     });
+    found=activationReader.enhance(found,articles,query,category);
     if (category) {
       for (const [id, hits] of found.byArticle) {
         const filtered = hits.filter(hit => hit.categories.includes(category));
@@ -93,7 +95,10 @@ function evidenceCard(hit) {
   const fragment = hit.id.startsWith('fragment:');
   const title = fragment ? (hit.approximate ? '近似原句' : '原文命中') :
     [hit.term, hit.pos, hit.meaning].filter(Boolean).join(' · ');
-  card.append(node('h4', title), node('blockquote', hit.example));
+  const quote=node('blockquote');
+  if (Number.isInteger(hit.hitStart)) activationReader.quote(quote,hit);
+  else quote.textContent=hit.example;
+  card.append(node('h4',title),quote);
   if (!fragment) card.append(node('p', hit.explanation));
   const source = hit.external ? '课外例证《'+hit.title+'》' : hit.basis;
   card.append(node('small', [source, ...hit.tags, hit.match_reason].filter(Boolean).join(' · ')));
@@ -210,14 +215,13 @@ function render(preferredId) {
   const interpretation = get('queryInterpretation');
   interpretation.textContent = p && (result.query || get('examCategory').value) ?
     [p.intent, p.unknownTitle ? '未收录《'+p.unknownTitle+'》' : p.titles.join('、'), ...p.tags, ...p.glosses, ...p.categories].filter(Boolean).join(' · ') : '';
-  if (p && (result.query && parseActivation(result.query,p).activation || get('examCategory').value === '词类活用')) {
-    const params = new URLSearchParams({view:'all-activation'});
-    if (result.query) params.set('q',result.query);
-    const genre = get('genre').value;
-    if (['文言文','古诗','词'].includes(genre)) params.set('genre',genre);
-    const link = node('a','查全库活用例句');
-    link.href = 'research.html?'+params;
-    interpretation.append(interpretation.textContent ? ' · ' : '', link);
+  if (p && result.analysis) activationReader.banner(interpretation,result,result.query,get('genre').value);
+  else if (p && get('examCategory').value==='词类活用') {
+    const link=node('a','查全库活用例句');
+    const params=new URLSearchParams({view:'all-activation'});
+    if(result.query)params.set('q',result.query);
+    if(get('genre').value)params.set('genre',get('genre').value);
+    link.href='research.html?'+params; interpretation.append('　',link);
   }
   const outside = get('externalExamples');
   outside.replaceChildren();

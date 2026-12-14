@@ -35,6 +35,7 @@
     ...Object.entries(review.poetrySupplements || {}).map(([id,a]) => [id,supplementalArticle(a)])
   ]);
   const allActivationArticles = new Map([...proseArticles,...poetryArticles]);
+  const aq = window.ActivationQuery;
   const parseActivation = window.ExamSearch?.createActivationParser([...allActivationArticles.values()]);
   const hasUnifiedReview = Boolean(prose && review.textbookNotes && review.poetrySupplements);
   if (!prose) document.querySelector('button[data-view="prose"]').hidden = true;
@@ -85,7 +86,8 @@
     word: [['使动'], ['宾语前置标记'], ['其 推测']],
     reading: [['陋室铭'], ['何陋之有'], ['予观夫']],
     activation: [['名词作状语'], ['使动'], ['意动']],
-    'all-activation': [['古诗里表示方向的名词作状语'], ['把……当作……的用法'], ['凋朱颜']],
+    'all-activation': [['古诗里表示方向的名词作状语'], ['把……当作……的用法'], ['凋朱颜'],
+      ['名词修饰动作，说明在什么地方或朝哪边'], ['《劝学》里哪个“水”字是在说游泳'], ['词作中像某物一样的名词作状语'], ['《小石潭记》修饰“行”的名词']],
     prose: [['不蔓不枝'], ['为动'], ['朝发白帝'], ['使动']],
     poem: [['凋朱颜'], ['倒装', 'lines'], ['使动']],
     ci: [['凭高'], ['省略', 'lines'], ['形容词名物化']],
@@ -132,7 +134,7 @@
     },
     'all-activation': {
       title: '全库活用检索',
-      detail: `${number.format(allActivationArticles.size)} 篇古文、古诗和词作。可组合筛选活用类型、体裁与篇目。`,
+      detail: `${number.format(allActivationArticles.size)} 篇古文、古诗和词作。可描述用法，也可指定篇目、原句和字词。按语境支持程度排序，保留异说。`,
       filter: '活用类型',
       types: reviewTypes(allActivationArticles.values()),
       statuses: Object.entries(statuses.poetry)
@@ -175,6 +177,7 @@
   const requested = queryParams.get('view');
   let view = Object.hasOwn(modes, requested) && (requested !== 'prose' || prose) &&
     (requested !== 'all-activation' || hasUnifiedReview) ? requested : 'word';
+  let currentIntent = null;
   let result = [];
   let page = 0;
   const pageSize = 14;
@@ -268,19 +271,13 @@
       : vote;
   }
   function matchesActivation(article, line, item, intent) {
-    if (!intent?.active) return true;
-    const [start,end,,type,gloss,reason] = item;
-    if (intent.types.length && !intent.types.includes(type)) return false;
-    if (intent.term && !normalize(text(article,start,end)).includes(normalize(intent.term))) return false;
-    if (intent.pattern.length && !window.ExamSearch.matchesPattern(text(article,line[0],line[1]),intent.pattern)) return false;
-    return !intent.meanings.length || intent.meanings.some(name =>
-      window.ExamSearch.activationHasMeaning(name,item[8],gloss,reason));
+    return !intent?.active || aq.matches(aq.fromItem(article,line,item),intent);
   }
   function matchingRows(params, intent) {
     if (intent?.unknownTitle) return [];
     const terms = (intent?.active ? intent.fragment : params.query).split(/\s+/).map(normalize).filter(Boolean);
     const scoped = eligible().filter(a => (!params.document || a.id === params.document) &&
-      (!intent?.genres.length || intent.genres.includes(a.genre)) && (!intent?.titles.length || intent.titles.includes(a.title)));
+      (!intent?.active || aq.scopeOK(a,intent)));
     const out = [];
     function emit(a, start, end, kind, raw, tags, status, extra, wordsOnly = false) {
       const ownText = text(a,start,end);
@@ -292,7 +289,9 @@
       if (matchTerms([...shared,...extra],terms)) {
         const relevance = terms.reduce((score, term) => score +
           (normalize(ownText) === term ? 3 : tags.some(tag => normalize(tag).includes(term)) ? 2 : 0), 0);
-        out.push({ a,start,end,kind,raw,tags,status,relevance });
+        const data=kind==='case' && intent?.active ? aq.fromItem(a,raw.line,raw.item) : null;
+        out.push({ a,start,end,kind,raw,tags,status,relevance:relevance+(data?aq.score(data,intent):0),
+          queryHints:data?aq.hints(data,intent):[] });
       }
     }
 
@@ -351,7 +350,7 @@
         }
       }
     }
-    if (terms.length) out.sort((a,b) => b.relevance - a.relevance);
+    if (terms.length || intent?.active) out.sort((a,b) => b.relevance - a.relevance);
     return out;
   }
 
@@ -514,6 +513,7 @@
       if (kind === 'word') addParagraph(card,raw[8]);
       if (kind === 'activation' || kind === 'cross') addModels(card,row);
     }
+    if(row.queryHints?.length) addParagraph(card,'匹配依据　'+row.queryHints.join(' · '),'study-note');
     card.append(badges([status,...tags]),link(a,start,end));
     return card;
   }
@@ -527,10 +527,34 @@
     const breakdown = Object.entries(genreLabels).filter(([genre]) => totals.has(genre))
       .map(([genre,label]) => label+' '+number.format(totals.get(genre))+' 条');
     nodes['result-status'].textContent = ['找到 '+number.format(result.length)+' 条',...(totals.size>1?breakdown:[])].join(' · ');
+    if(view==='all-activation' && result.length){
+      const counts=new Map();
+      for(const r of result)counts.set(r.status,(counts.get(r.status)||0)+1);
+      nodes['result-status'].textContent+='　'+Object.values(aq.states).filter(k=>counts.has(k)).map(k=>k+' '+counts.get(k)).join(' · ');
+    }
     nodes.export.disabled = !result.length;
     nodes['result-list'].replaceChildren(...result.slice(page*pageSize,(page+1)*pageSize).map(resultCard));
     if (!result.length) {
-      nodes['result-list'].append(element('p','暂无匹配。可缩短关键词，或清空篇目与标签条件。','study-empty'));
+      const hint=get('related-time')?.childElementCount ? '未找到符合条件的活用词位。可展开上方常规用法，对照原句和释义。' : currentIntent?.unknownTitle ? '书名没有对应的篇目。请检查篇名或版本。' :
+        currentIntent?.passage || currentIntent?.terms?.length ? '没有词位同时满足原文、用法与筛选条件。可以先查原句，核对这个字的词界和原注。' :
+        '暂无匹配。可缩短关键词，或清空篇目与标签条件。';
+      nodes['result-list'].append(element('p',hint,'study-empty'));
+      if(currentIntent?.passage && !currentIntent.unknownTitle) {
+        // 明确区分严格词位命中和仅在正文中找到的片段，不纳入计数、导出和评测。
+        const lines=eligible().filter(a=>(!nodes.document.value||a.id===nodes.document.value)&&aq.scopeOK(a,currentIntent))
+          .flatMap(a=>reviewLines(a).filter(line=>normalize(text(a,line[0],line[1])).includes(normalize(currentIntent.passage)))
+          .map(line=>({a,line})));
+        if(lines.length){
+          const other=details(nodes['result-list'],'核对原句（'+lines.length+' 个句段，不计入词位命中）');
+          for(const {a,line} of lines.slice(0,8)){
+            const block=element('div','','study-evidence');
+            block.append(element('strong',a.title),element('p',text(a,line[0],line[1])));
+            if(a.genre==='文言文')addTextbookNotes(block,a,line[4]);
+            block.append(link(a,line[0],line[1]));other.append(block);
+          }
+          if(lines.length>8)other.append(element('p','只列前 8 个句段，可指定篇目缩小范围。','study-note'));
+        }
+      }
     }
     nodes.pages.hidden = pages <= 1;
     nodes['page-status'].textContent = '第 '+(page+1)+' 页 / '+pages+' 页';
@@ -540,16 +564,47 @@
   }
   function run({ focus = false, update = true } = {}) {
     const params = options();
-    const intent = view === 'all-activation' && params.query ? parseActivation?.(params.query) : null;
+    const semantic = view==='all-activation' || (hasReviewUnits() && params.unit==='cases');
+    const intent = semantic && params.query ? parseActivation?.(params.query) : null;
+    currentIntent=intent;
     const inferred = get('intent');
-    const conditions = intent?.active ? [
-      ...intent.genres.map(genre => genreLabels[genre]), ...intent.titles.map(title => '《'+title+'》'),
-      ...intent.types, ...intent.meanings.map(meaning => '句中义 '+meaning), intent.term,
-      intent.pattern.join('…'), intent.unknownTitle ? '未收录《'+intent.unknownTitle+'》' : ''
-    ].filter(Boolean) : [];
+    const conditions=aq.describe(intent);
     inferred.hidden = !conditions.length;
-    inferred.textContent = conditions.length ? '识别条件　'+conditions.join(' · ') : '';
+    inferred.textContent=conditions.length?'识别条件　'+conditions.join(' · '):'';
+    if (intent?.sourcePos) inferred.textContent+='。原词性为检索推定，须结合原注和上下文复核。';
     result = matchingRows(params, intent);
+    let related=get('related-time');
+    if(!related){
+      related=element('div');
+      related.id='study-related-time';
+      nodes['result-list'].before(related);
+    }
+    related.replaceChildren();
+    if(semantic && !params.status && !params.category && aq.withTimeContext(intent)){
+      const records=[];
+      for(const a of eligible()){
+        if((params.document && a.id!==params.document) || !aq.scopeOK(a,intent))continue;
+        for(const line of reviewLines(a))for(const item of line[3]){
+          if(item[2]!=='ordinary')continue;
+          const r=aq.fromItem(a,line,item);
+          if(aq.timeContext(r,a,intent))records.push({a,start:r.start,end:r.end,kind:'case',raw:{item,line},
+            tags:tagsOf([item[3],item[8]]),status:statuses.poetry.ordinary,queryHints:['按时间功能参看，保留原判类']});
+        }
+      }
+      if(records.length){
+        const d=details(related,'另查时间用法（'+records.length+' 处常规用法，不计入命中与导出）');
+        d.addEventListener('toggle',()=>{
+          if(d.open&&!d.dataset.loaded){d.dataset.loaded='1';d.append(...records.map(resultCard));}
+        });
+      }
+    }
+    if (semantic && intent?.active && !intent.status && (params.status==='supported' ||
+        !params.status && result.some(x=>x.raw.item[2]==='debate'))){
+      const toggle=element('button',params.status==='supported'?'恢复全部状态':'仅看语境支持');
+      toggle.type='button';
+      toggle.onclick=()=>{nodes['status-filter'].value=params.status?'':'supported';run();};
+      inferred.append('　',toggle);
+    }
     page = 0;
     syncControlVisibility();
     paint(focus);
@@ -563,7 +618,7 @@
     if (params.category && (view !== 'reading' || params.category !== 'rhythm')) address.searchParams.set('category',params.category);
     if (params.status && !get('status-filter-label').hidden) address.searchParams.set('status',params.status);
     if (hasReviewUnits() && params.unit === 'lines') address.searchParams.set('unit','lines');
-    history.replaceState(null,'',address);
+    if(location.protocol!=='file:') history.replaceState(null,'',address);
   }
   function exportResult() {
     const download = result.map(row => {
@@ -581,6 +636,7 @@
         return {textbookNotes:notes,pages:notes.map(note => [note.printedPage,note.originalNumber])};
       };
       if (kind === 'case' || kind === 'line') fields.genre = a.genre;
+      if(kind==='case' && currentIntent?.active) Object.assign(fields,{query:currentIntent.raw,queryConditions:aq.describe(currentIntent),queryHints:row.queryHints||[]});
       if (kind === 'case') Object.assign(fields,{ gloss:raw.item[4],reason:raw.item[5],alternative:raw.item[6],...evidence(raw.item[7],raw.item[8]) });
       if (kind === 'line') {
         Object.assign(fields,{ analysis:raw[2],cases:raw[3].map(([s,e,state,tag,gloss,reason,alternative,refs,phenomenon]) => ({
