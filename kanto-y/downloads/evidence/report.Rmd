@@ -1,0 +1,249 @@
+---
+title: "关东平原沿线空气污染的季节、风场与城市活动"
+subtitle: "KANTO-Y 研究增补报告｜2022 至 2024 财政年度"
+lang: zh-CN
+output:
+  html_document:
+    self_contained: true
+    theme: null
+    highlight: null
+    mathjax: null
+    toc: true
+    toc_depth: 1
+    number_sections: true
+---
+
+<style>
+body{font:17px/1.86 "Microsoft YaHei","PingFang SC",sans-serif;color:#243b38;margin:0 auto;padding:4vw min(4vw,40px);max-width:940px;border-top:5px solid #f88c3e}
+h1,h2,h3{color:#1c2927;line-height:1.42;text-wrap:balance}
+h1{border-top:1px solid #b2c0ba;padding-top:1em;margin:2.2em 0 .72em;font-size:1.65em}
+h1.title{border:0;margin:0 0 .3em;font-size:clamp(1.65em,5vw,2.3em)}
+.subtitle,h2{font-size:1.2em;margin-top:.45em;color:#8d431d}
+a{color:#914314;text-underline-offset:4px}
+img{display:block;width:100%;height:auto;margin:1.35em auto}
+table{display:block;overflow:auto;max-width:100%;border-collapse:collapse;font-variant-numeric:tabular-nums;font-size:.96em;margin:1.5em 0}th,td{border-block:1px solid #d7ded9;text-align:left;padding:.4em .9em;white-space:nowrap}th{background:#f3f1e9}
+pre{overflow:auto;line-height:1.6;background:#f5f4ef;padding:1em}
+#TOC ul{list-style:none;padding-left:0;font-size:.98em;line-height:2}
+p{max-width:48em}
+blockquote{margin:1.5em 0;padding:.2em 1em;border-left:3px solid #f99b47}
+@media print{body{font-size:11pt;max-width:none}img{max-height:45vh;object-fit:contain}table,img{break-inside:avoid}h1,h2{break-after:avoid}}
+</style>
+
+```{r setup,echo=FALSE,include=FALSE}
+knitr::opts_chunk$set(echo=FALSE, message=FALSE, warning=FALSE,fig.align="center",out.width="100%")
+library(data.table)
+tab <- function(stem)fread(file.path("results",paste0(stem,".csv")),encoding="UTF-8")
+chart <- function(stem)knitr::include_graphics(paste0("plots/",stem,".png"))
+sc <- tab("season_levels")[sample=="eligible"]
+sp <- c(OX="Ox",NO2="NO₂",SPM="SPM",PM25="PM₂.₅")
+sn <- c(Spring="春",Summer="夏",Autumn="秋",Winter="冬")
+stopifnot(sum(sc[pollutant=="OX",n])==19292L,nrow(tab("profile_cells"))==6432L)
+```
+
+**研究问题**　湘南沿海、东京核心区与大宫以北两支线在何时出现污染高值？哪些差异可能与通勤、旅游、港口活动和近地风场有关？
+
+> 18 个节点的典型日均水平中，Ox 以春季最高，SPM 以夏季最高，NO₂ 以冬季最高。东京工作日晚间近路增量较大，横滨一般局在湾侧来风时 NO₂ 较高。前者同时出现在中午，后者随活动指标而改变。两项观测都不足以给出特定来源的排放份额。
+
+# 数据如何进入分析
+
+从[日本国立环境研究所（NIES）公开下载站](https://tenbou.nies.go.jp/download/index.html)批量取得测定局属性和逐时记录。铁路节点用于布设研究样带，东京至大宫以北的成分变化还受土地利用和天气等多重因素影响。车站与测站的配对不意味着铁路是污染源或输送路径。
+
+2022 年 4 月 1 日至 2025 年 3 月 31 日共 1,096 天。按日本标准时间（JST）保留原报告日，报时 1–24 顺序映射为 0–23 小时格。遇到 9997、9998、9999 分别保留错误、未测或填充、缺测状态，真实零值保留。日本祝日、经核实的道路与铁路异常和生产转换日期用外部记录标记。主分析保留全体合格样本；常态运行检验重新拟合剔除所标日期的子集。低浓度不构成排除依据。
+
+```{r audit,results='asis'}
+wc <- tab("wind_coverage")
+a <- data.frame(对象=c("理论站点小时","三项同站同时有效","三项及风向、风速合格","合格日均组合","三项均完整24小时","可做两项首轮分析的共同站点日"),
+     数量=c(sum(wc$planned),sum(wc$all3),sum(wc$wind_and_all3),sum(sc[pollutant=="OX",n]),sum(tab('ox_high')$n),15125),
+     单位=c(rep("站点小时",3),rep("站点日",3)))
+knitr::kable(a,format="html")
+```
+
+**指标**　[日本的光化学氧化剂 Ox](https://www.env.go.jp/kijun/taiki.html)以臭氧为主，定义排除二氧化氮，不能直接当成单一臭氧。NO₂ 受燃烧、氮氧化物转化和通风共同影响。两者使用 ppb，即十亿分之一的混合比。SPM 指日本规范下的悬浮颗粒物，以微克每立方米（µg/m³）表示。[粒径切割口径与 PM₁₀ 不同](https://www.nies.go.jp/pr/publications/news/20/20-5/20-5-05.html)。PM₂.₅ 只作补充。
+
+# 季节差异会改变读图结论
+
+先取各站每日均值的季节中位数，再对 18 个站取中位数。这可以降低少数站点记录更多带来的影响。三项分别至少有 18 个有效小时才保留该日。春为 3–5 月、夏为 6–8 月、秋为 9–11 月、冬为 12–2 月。
+
+```{r}
+chart("season_levels")
+```
+
+春季 Ox 为 40.85 ppb，夏季 SPM 为 17.24 µg/m³。NO₂ 在冬季达到 13.15 ppb，约为夏季的 2.2 倍。竖线表示中间 50% 站点的变化范围。改用普通运行日和三项均完整的日期，结果如下。
+
+```{r samplecheck,results='asis'}
+z <- tab("season_levels")
+z[,口径:=c(eligible="全部合格",ordinary="常态代理",all24="三项均完整")[sample]]
+z[,季节:=factor(sn[season],levels=sn)]
+y <- dcast(z,口径+季节+n~pollutant,value.var="level")
+setnames(y,c('n','OX','NO2','SPM'),c("站点日","Ox（ppb）","NO₂（ppb）","SPM（µg/m³）"))
+knitr::kable(y,format='html',digits=2)
+```
+
+```{r}
+chart("ox_high")
+```
+
+上图只用三项都有 24 小时的 14,862 个站点日。先求每站每天 Ox 的最高小时值，再在各站内估计这些日最高值的中位数和第 95 百分位，最后取站间中位数。春夏典型日最高值都为 56 ppb，但夏季高端约 100 ppb，春季约 84 ppb。春季日常浓度较高和夏季出现更突出的高峰可以同时成立。
+
+## 气温和湿度配对
+
+```{r}
+chart("temperature_sites")
+```
+
+同站同年月同小时的气温中位数将 12–16 格分成较暖和较凉两边，等于中位数的小时不进入这项对比。限工作日属性、来向和风速档相同，按两边较少的小时数加权，月份等权，至少有 6 个匹配月份才纳入当季比较。夏季 8 个可用站点中有 6 个的 Ox 差值为正，SPM 为 8 个，NO₂ 为 4 个。大矶 Ox 为 −3.08 ppb，品川为 +11.48 ppb。不能把内陆或市区的关系简单套在沿海。
+
+进一步按相对湿度低于 50%、50% 至不足 75%、至少 75% 匹配。同样六个站点的 Ox 差值中位数从 +12.35 降为 +5.13 ppb，有效匹配权重也从 1,942 降至 912。气温、日照、气团和湿度之间有关联。这里没有估计每升温一度带来的独立浓度变化。
+
+# 日曲线与日均组合
+
+单独对每一天的 24 小时值减去当日均值，再除以当日标准差，排除缺时和零方差日。保留此前 Ox、NO₂、PM₂.₅ 的原始类别，新增 SPM 也在 2 至 7 个候选类数上比较。形态只解释高低起伏与时刻。
+
+```{r groups,results='asis'}
+z <- tab("shape_classes")
+z[,说明:=fcase(pollutant=="OX",ifelse(cluster==1L,"午后较平缓","午后起伏大"),pollutant=="PM25"&cluster==1,"上午峰",cluster==1,"早峰",default="晚峰")]
+knitr::kable(z[,.(指标=sp[pollutant],类别=cluster,说明,站点日=n,中心峰格=peak,日均中位数=level,振幅中位数=amplitude)],format="html",digits=2)
+```
+
+```{r}
+chart("shape_seasons")
+```
+
+夏季 81.2% 的 Ox 合格曲线属于午后起伏较大的第 2 类，冬季为 62.1%。NO₂ 晚峰型占比从夏季 43.8% 升至冬季 61.2%。SPM 的两类合计 17,530 条曲线；常态运行子集 16,488 条的调整兰德指数（ARI）为 0.997。轮廓系数只有 0.197，说明重新拟合相近的同时，类别边界仍有重叠。
+
+```{r}
+chart("curve_SPM")
+```
+
+**同样本比较。** 三项日均浓度按列标准化，每站、每财政年度、每季抽 10 个站点日，共 2,160 个。K-means 用中心概括典型组合，DBSCAN 寻找密集区和少见样本，Ward.D2 层次法展示合并关系。DBSCAN 以 0.618 左右的邻域半径和 12 个最少邻域点得到两个组及 88 个未归群样本。未归群并不说明数据错误。
+
+在共同归群的 2,072 个站点日上，DBSCAN、K-means 和 Ward.D2 的轮廓系数分别为 0.356、0.296 和 0.265。逐次留出时间块或站点组重拟合，ARI 中位数分别为 0.882、0.968 和 0.043。DBSCAN 第二组仅 8 个，占已归群样本的 0.39%，低于 2.5% 的预设门槛。基于分组规模和稳定性，本研究以 K-means 重新拟合 19,292 个站点日。
+
+```{r combo,results='asis'}
+z <- tab("combination_classes")
+knitr::kable(z[,.(组合=B_cluster,特征=c("SPM较低","NO₂较高且Ox较低","Ox与SPM较高")[B_cluster],站点日=n,Ox=OX,`NO₂`=NO2,SPM)],format="html",digits=2)
+```
+
+```{r}
+chart("combination_seasons")
+```
+
+日均组合按季节汇总，第 2 类由夏季 5.8% 变为冬季 38.5%。它的含义与日曲线的第 2 类不同。下面只在同站同日且两类标签都齐全时交叉统计。
+
+```{r}
+chart("shape_combination_links")
+```
+
+NO₂ 晚峰日落在 NO₂ 较高组合中的比例是 22.5%，早峰日为 10.3%。但超过一半的晚峰日属于 SPM 较低组。克拉默关联强度 V 介于 0 与 1 之间。按财政年、季节重抽全网同步的 14 天日期块 250 次，给出中间 95% 分块区间。两类输入共享同一监测记录，不能视为独立验证。
+
+```{r v,results='asis'}
+q <- tab("shape_combination_v")
+knitr::kable(q[,.(指标=sp[pollutant],匹配站点日=n,V,下限=lo,上限=hi)],format="html",digits=3)
+```
+
+# 先读剖面，再按同日配对
+
+每行一个站点，里程从小田原起算。横读一行是一天内的峰谷，竖读一列是同一时段各站的浓度。各站行高一致，颜色按同一污染物统一范围。32 幅剖面中的共用主轴重复出现在两条线路图中，统计时不重复计数。与逐小时数据对照，6,432 个有值格的中位数和有效日期数均吻合。
+
+```{r}
+chart("profiles/OX_northwest_Summer")
+```
+
+在高崎方向，大宫的中位数曲线在第 13 和 14 格同为 54 ppb，高崎在第 15 格为 52 ppb。末端站距铁路约 6.02 公里，所见是周边区域的大气状况。
+
+```{r}
+chart("profiles/OX_northeast_Summer")
+```
+
+宇都宫夏季中位数曲线的最高格为 13，浓度 50 ppb。不能把两个终点季节曲线的高点直接当成同一团污染到达的时间。两条支线的合格日期可能不同，平峰也没有唯一时刻。
+
+```{r}
+chart("branch_dates")
+```
+
+只保留当天唯一峰。沿海 5 站与各支线 3 站须同日且 10–16 格平均来向一致，风速至少 0.5 米/秒、有效风向至少 4 小时、平均单位向量长度至少 0.4。按 24 小时循环计算内陆减沿海，取当天配对中位数。双支线都能配对的夏季南风日共 87 天，高崎方向较晚 52 天、相同 9 天、较早 26 天。逐日相减中位数为 +1 小时，中间一半为 −1 至 +1.5 小时。常态子集 82 天仍为 +1 小时。[海风](https://www.kankyo.metro.tokyo.lg.jp/air/air_pollution/voc/summer/why_ox/)、局地反应和边界层发展都可能解释部分差异。
+
+# 风速与城市活动
+
+```{r}
+chart("wind_contrasts")
+```
+
+**通风。** 同站、同年月、同小时、同工作日属性和同来向，比较 0.5 至不足 2 米/秒与至少 2 米/秒。两组较少的小时数作为权重，先汇总月内差异，再按月等权。至少 24 个可比月的 17 站中，NO₂ 和 SPM 在弱风时均较高，差值中位数 +3.72 ppb 和 +2.54 µg/m³。16 站 Ox 较低，17 站中位差 −4.97 ppb。局地累积、一氧化氮消耗臭氧和气团来源变化都值得考虑。
+
+## 下班时段与道路影响
+
+```{r}
+chart("road_emissions")
+```
+
+[日本环境省机动车排放总量资料](https://www.env.go.jp/content/000443845.pdf#page=19)记录 2024 财政年度东京都、神奈川县对策地区机动车 NOₓ 排放分别为 9,421 和 7,704 吨，颗粒物为 522 和 369 吨。统计按行政管理区域和年度汇总，NOₓ 与 NO₂、排放颗粒物与悬浮颗粒物浓度都不可等同。年总量不提供通勤者或旅游者的份额。
+
+```{r}
+chart("commute_profiles")
+```
+
+15 个节点可作道路站对照，其中品川、东京和上野代表核心区。比较一般局与道路自排局的同小时 NO₂，将工作日和周末分开，排除法定祝日。每个站、月、3 小时窗需要至少 2 个可匹配小时。先汇总每个站和月，再让各月等权。
+
+```{r}
+chart("road_contrasts")
+```
+
+17–19 格的路边增量从周末 4.77 ppb 到工作日 6.02 ppb，相差 +1.25 ppb，36 个月中 28 个月为正。普通运行子集和再匹配风速档、风向后分别为 +1.26 与 +1.55 ppb。中午也相差 +1.62 ppb，日间货运、配送与其他出行混在其中。
+
+```{r}
+chart("commute_season")
+```
+
+冬季的工作日绝对浓度最高，工作日与周末的路边增量差却为 0.44 ppb，小于春季的 2.39 ppb。两种比较对应不同问题。[冬季扩散条件](https://www.pref.kanagawa.jp/documents/5207/r7.pdf)可能抬高一般局与道路局共同背景。
+
+## 热海方向
+
+[石桥收费站交通量图](https://www.ktr.mlit.go.jp/ktr_content/content/000962455.pdf#page=3)显示，2024 自然年休日平均 12,600 辆/日，平日 8,560 辆/日。车辆并非都去热海，热海也没有作为第 19 个测点加入。下图上方是[热海市营停车场使用台次](https://www.city.atami.lg.jp/shisei/toukei/1001295/1001296.html)按每月天数折算的日均量，下方是小田原一般局日均 NO₂ 的月均值。
+
+```{r}
+chart("atami_months")
+```
+
+停车台次三个财政年度合计分别为 475,770、487,860、509,618。36 对月值的原始秩相关为 −0.242，按公历月份和财政年度调整后为 −0.209。在 35 个可比月里，小田原中午路边增量工作日约为 2.63 ppb，周末和祝日约为 2.28 ppb。没有观察到与休日车流增幅相应的持续上升，不能反推旅游产生净化作用。
+
+```{r}
+chart("traffic_wind")
+```
+
+图中的来风分组固定了同月、同小时、站点和风速档。东京傍晚四个来向都是正差值。小田原中午北风为负，支持权重只有 27，南风正差值的权重为 478。权重为两组配对单元较少小时数之和，不等于独立重复次数。
+
+## 横滨港
+
+```{r}
+chart("wharf_share")
+```
+
+[2024 自然年横滨港分码头表](https://www.city.yokohama.lg.jp/city-info/yokohamashi/yokohamako/kkihon/tokei/ypopendata/YP_opendata_2024.html)中，南本牧与本牧占全港约 97.5% 的标准箱量。[港未来 21](https://www.city.yokohama.lg.jp/kurashi/machizukuri-kankyo/toshiseibi/mm21/gaiyo.html)属于滨水城区，不宜直接当作主要集装箱码头。TEU 为二十英尺标准箱当量，不代表燃油消耗。
+
+```{r}
+chart("port_wind")
+```
+
+横滨一般局采用神奈川区広台太田。同年月、小时、工作日属性与风速档，比较东至不足南和西至不足北两个相对扇区。两边分别有 2,090 与 2,034 个可比小时。NO₂ 平均差 +3.42 ppb，SPM +2.77 µg/m³，Ox +0.56 ppb。来自湾侧的空气也途经城市道路、工业和岸线，不能把差值全部算给船舶。
+
+```{r}
+chart("activity_ranks")
+```
+
+将[港湾统计](https://www.city.yokohama.lg.jp/city-info/yokohamashi/yokohamako/kkihon/tokei/geppou-ichiran.html)月总量除以当月天数，与一般局的月平均日浓度配对。将各指标转换为秩，分别回归到公历月份和财政年度，计算残差之间的相关。图中线段是每次去掉一个月后的结果范围，并非置信区间。横滨 NO₂ 与入港船次、货物吨数、标准箱量的调整后相关为 0.239、0.101、0.345，去掉 2025 年 1–3 月暂定统计后为 0.460、0.245、0.311。把 NO₂ 换成来风浓度差后，36 个月的结果分别为 0.408、0.249、−0.051。活动指标和来风定义都会影响判断。
+
+# 逐年剔除与解释边界
+
+```{r leaveout,results='asis'}
+r <- tab("leave_fiscal_year")
+r[,对比:=c(NW_minus_NE="高崎方向减宇都宫方向",Tokyo_evening="东京晚间路边增量差",Tokyo_noon="东京中午路边增量差",Odawara_noon="小田原中午路边增量差",Yokohama_bay="横滨湾侧来风差",weak_minus_faster="弱风减较强风")[contrast]]
+r[,指标:=fcase(pollutant=="SPM","SPM（µg/m³）",pollutant=="NO2","NO₂（ppb）",pollutant=="OX","Ox（ppb）",default="Ox峰时（小时）")]
+t <- dcast(r,对比+指标~excluded_fy,value.var="value")
+setnames(t,c("2022","2023","2024","none"),c("去掉2022","去掉2023","去掉2024","全期"))
+knitr::kable(t,format="html",digits=2)
+```
+
+每次去掉一个财政年度，其余月份仍用相同配对规则。弱风与近路 NO₂ 的方向跨年度一致，横滨 Ox 差值则会改变符号。三年只够作探索性比较。验证输送需要气团轨迹、风场垂直结构和前体物，验证交通与船舶影响需要逐时路段流量、车辆类别、码头活动及局地排放清单。
+
+**复现入口**　完整 R 工程的 `11_深化研究` 目录包括本报告源文件、公开数据采集脚本、聚类与匹配过程、图表、结果表、运行环境版本和校验。数据表重绘入口为 `Rscript --vanilla 11_深化研究/run_deep.R --figures-only`。图与表来自小组的原始 R 脚本。配色灵感来自 JR 东日本。

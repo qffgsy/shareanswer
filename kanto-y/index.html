@@ -4,10 +4,11 @@
 <meta name="description" content="沿东海道线从湘南海岸进入东京，经大宫分赴两个内陆方向。小组在 18 个铁路节点附近查找大气监测站，比较污染峰时、日内曲线与多污染物组合。">
 <title>研究总览 · KANTO-Y | ShareAnswer</title>
 <link rel="icon" href="../nnu-emblem.png"><link rel="stylesheet" href="../station.css"><link rel="stylesheet" href="../air-quality-research/study.css"><link rel="stylesheet" href="kanto-y.css">
-<script defer src="actual-data.js"></script><script defer src="kanto-y.js"></script><script defer src="guided-reading.js"></script><script defer src="overview-atlas.js"></script></head>
-<body class="ky-study" data-page="index"><a class="study-skip" href="#main">跳至正文</a>
+<script defer src="actual-data.js"></script><script defer src="kanto-y.js"></script><script defer src="guided-reading.js"></script><script defer src="overview-atlas.js"></script><link rel="stylesheet" href="reading.css">
+<script defer src="reading.js"></script></head>
+<body class="ky-study ky-journal" data-page="index"><a class="study-skip" href="#main">跳至正文</a>
 <header class="site-header"><div class="header-inner wrap"><a class="identity study-identity" href="../index.html#papers"><img src="../nnu-emblem.png" width="50" height="52" alt=""><span><strong>ShareAnswer</strong><small>返回课程首页</small></span></a><p class="study-local">KANTO-Y</p></div></header>
-<nav class="study-nav" aria-label="KANTO-Y 研究导航"><div class="wrap"><a href="index.html" aria-current="page">研究总览</a><a href="map.html">Y 形研究地图</a><a href="diurnal.html">专题 A</a><a href="machine-learning.html">专题 B</a><a href="integrated.html">综合分析</a><a href="methods.html">方法与数据</a><a href="learning.html">互动学习</a><a href="downloads.html">成果下载</a></div></nav>
+<nav class="study-nav" aria-label="KANTO-Y 研究导航"><div class="wrap"><a href="index.html" aria-current="page">研究总览</a><a href="map.html">Y 形研究地图</a><a href="diurnal.html">日变化聚类</a><a href="machine-learning.html">多污染物组合</a><a href="integrated.html">综合分析</a><a href="methods.html">方法与数据</a><a href="learning.html">互动学习</a><a href="downloads.html">成果下载</a></div></nav>
 <section class="study-top" aria-labelledby="page-title">
   <div class="wrap ky-hero-layout">
     <div class="ky-hero-copy">
@@ -19,7 +20,7 @@
         <div><dt>取样范围</dt><dd>18 个铁路节点</dd></div>
       </dl>
       <div class="ky-hero-actions">
-        <a class="ky-hero-primary" href="#reading">查看研究结果</a>
+        <a class="ky-hero-primary" href="#season">先看季节差异</a>
         <a class="ky-hero-secondary" href="map.html">打开完整地图</a>
       </div>
     </div>
@@ -50,6 +51,27 @@
   </div>
 </section>
 <main id="main" class="study-main wrap" tabindex="-1">
+<section class="study-section ky-chapter " id="season"><h2 class="study-h2">三种污染物的高值分属不同季节</h2>
+<p>春季的光化学氧化剂（Ox）典型水平最高，夏季悬浮颗粒物（SPM）较高，冬季二氧化氮（NO₂）明显升高。把全年混在一起，容易把季节变化误读成某个站点或某种活动的影响。</p><p class="ky-shortcuts"><a href="#pollutants">认识三种污染物</a><a href="integrated.html#profiles">读沿线剖面</a><a href="integrated.html#commute">看通勤、旅游与港口活动</a></p><p class="ky-origin">小组原生制图　从<a href="https://tenbou.nies.go.jp/download/index.html">日本国立环境研究所（NIES）官网</a>批量下载监测档案，用 R 脚本清洗、计算和绘图。每张图下可取原图、数据与代码。<a href="methods.html#pipeline">查看数据流程</a></p><figure class="ky-plate" id="fig-season_levels" data-reveal>
+    <header><span class="ky-fig-no">图 01</span><h3>春季 Ox、夏季 SPM、冬季 NO₂ 各有一个高点</h3></header>
+    <p class="ky-read">横向看同一污染物的四季。每个点代表 18 个站点的中位水平，竖线包含中间一半站点，三角标明该项最高的季节。</p>
+    <a class="ky-enlarge" href="assets/evidence/season_levels.png" aria-label="打开高清图，春季 Ox、夏季 SPM、冬季 NO₂ 各有一个高点"><img loading="lazy" decoding="async" src="assets/evidence/season_levels.png" width="2030" height="761" alt="春季 Ox、夏季 SPM、冬季 NO₂ 各有一个高点。横向看同一污染物的四季。每个点代表 18 个站点的中位水平，竖线包含中间一半站点，三角标明该项最高的季节。"></a>
+    <figcaption><p>春季 Ox 为 <strong>40.85 ppb</strong>，夏季 SPM 为 <strong>17.24 µg/m³</strong>。冬季 NO₂ 达 <strong>13.15 ppb</strong>，是夏季 5.98 ppb 的约 2.2 倍。冬季近地面空气不易混合时，即使排放没有增加，污染物也可能积累。</p><p class="ky-limits">春为 3–5 月，夏为 6–8 月，秋为 9–11 月，冬为 12–2 月。三项各至少有 18 个有效小时的站点日共 19,292 个。先在各站取当季日均值的中位数，再让 18 站等权。竖线表示站间差异。</p><p class="ky-ref"><a href="https://www.pref.kanagawa.jp/documents/5207/r7.pdf">神奈川县的冬季气象说明</a>　<a href="methods.html#season-base">季节统计口径</a></p>
+    <div class="ky-fig-links"><span>小组 R 制图</span><a href="assets/evidence/season_levels.png">查看大图</a><a href="assets/evidence/season_levels.pdf">矢量图 PDF</a><a href="downloads/evidence/tables/season_levels.csv" download>图源表 CSV</a><a href="downloads/evidence/scripts/plots.R" download>绘图脚本 R</a></div></figcaption></figure>
+    <figure class="ky-plate" id="fig-ox_high" data-reveal>
+    <header><span class="ky-fig-no">图 02</span><h3>为什么夏季更容易看到很高的 Ox 峰值？</h3></header>
+    <p class="ky-read">每天取 Ox 最高的一个小时，分别看这些日最高值的中位数和第 95 百分位。后者表示约 95% 的日最高值不高于该数。</p>
+    <a class="ky-enlarge" href="assets/evidence/ox_high.png" aria-label="打开高清图，为什么夏季更容易看到很高的 Ox 峰值？"><img loading="lazy" decoding="async" src="assets/evidence/ox_high.png" width="2030" height="822" alt="为什么夏季更容易看到很高的 Ox 峰值？。每天取 Ox 最高的一个小时，分别看这些日最高值的中位数和第 95 百分位。后者表示约 95% 的日最高值不高于该数。"></a>
+    <figcaption><p>春夏两季日最高值的典型水平都是 56 ppb，但高端水平从春季约 <strong>84 ppb</strong> 升至夏季约 <strong>100 ppb</strong>。盛夏强日照有利于光化学反应。日常水平和少数高峰回答了两个问题。</p><p class="ky-limits">这张图要求三项都有完整的 24 小时，共 14,862 个站点日。先在站内求分位数，再汇总 18 站。图上数值不能用来推算超标天数。</p><p class="ky-ref"><a href="https://www.kankyo.metro.tokyo.lg.jp/air/air_pollution/voc/summer/why_ox/">东京都光化学氧化剂说明</a>　<a href="diurnal.html#season-shapes">比较季节与日内峰形</a></p>
+    <div class="ky-fig-links"><span>小组 R 制图</span><a href="assets/evidence/ox_high.png">查看大图</a><a href="assets/evidence/ox_high.pdf">矢量图 PDF</a><a href="downloads/evidence/tables/ox_high.csv" download>图源表 CSV</a><a href="downloads/evidence/scripts/plots.R" download>绘图脚本 R</a></div></figcaption></figure>
+    </section>
+<section class="study-section ky-chapter " id="pollutants"><h2 class="study-h2">三个指标分别告诉我们什么？</h2>
+<dl class="ky-pollutants">
+    <dt>Ox <span>光化学氧化剂</span></dt><dd>看阳光下的二次生成。含氮氧化物（NOₓ）和挥发性有机物（VOC）的空气在日照下发生反应，下午可能出现高值。日本监测的 Ox 以臭氧（O₃）为主，还包括其他能氧化碘化钾的氧化性物质，定义中排除 NO₂。图里的 Ox 不能直接改标为臭氧。<a href="https://www.kankyo.metro.tokyo.lg.jp/air/air_pollution/voc/summer/why_ox/">光化学过程</a> · <a href="https://www.env.go.jp/kijun/taiki.html">日本环境省定义</a></dd>
+    <dt>NO₂ <span>二氧化氮</span></dt><dd>看燃烧排放和近地层积累。汽车、船舶和工业燃烧都可能贡献氮氧化物。一氧化氮（NO）也能在空气中与臭氧反应生成 NO₂，消耗局地臭氧。路边与一般局之间的浓度差能提示近路影响，不能直接折算成车流量。<a href="https://www.env.go.jp/press/1152.html">机动车与氮氧化物</a></dd>
+    <dt>SPM <span>悬浮颗粒物</span></dt><dd>看空气中颗粒物的质量浓度。扬尘、燃烧排出的粒子和大气反应形成的二次颗粒都可能改变读数。日本 SPM 采用 10 微米完全切割口径，PM₁₀ 采用 10 微米处约 50% 切割的口径。两列数据不能互换。<a href="https://www.nies.go.jp/pr/publications/news/20/20-5/20-5-05.html">粒径口径</a> · <a href="https://www.env.go.jp/content/000049544.pdf">颗粒来源</a></dd>
+    </dl><p class="ky-limits">Ox 和 NO₂ 用 ppb 表示气体体积混合比，即十亿分之一。SPM 用 µg/m³，表示每立方米空气含多少微克颗粒物。量纲不同，不能把三个读数直接相加。粒径更小的 PM₂.₅ 只作补充分析。</p><p class="ky-aside"><a href="methods.html#terms">查缩写与单位</a>　<a href="learning.html#check">试着解读一组数据</a></p></section>
+
 <section id="reading" class="study-section ky-reading" aria-labelledby="reading-title">
   <h2 id="reading-title" class="study-h2">沿四个问题查证</h2>
   <form id="reading-controls" hidden>
@@ -94,18 +116,19 @@
 </section>
 <section class="study-section" aria-labelledby="overview-coverage-title">
 <h2 class="study-h2" id="overview-coverage-title">18 个节点，经过三道覆盖检查</h2>
-<p>先看车站附近有没有一般局，再核查小时数据是否有效，最后检查两专题共用的站点日。这样能看出为什么地理上可配对的节点，在正式分析中仍可能缺席。</p>
+<p>先看车站附近有没有一般环境大气测定局（一般局），再核查小时数据是否有效，最后检查两项研究共用的站点日。这样能看出为什么地理上可配对的节点，在正式分析中仍可能缺席。</p>
 <div id="overview-coverage" aria-live="polite"></div>
 <p id="overview-status" class="study-callout"></p>
 <p id="overview-study" hidden></p>
 <a href="map.html">查看各节点与测定局</a>
 </section>
-<div class="study-jumps" aria-label="研究专题">
-  <a href="diurnal.html"><strong>专题 A · 一天里的峰谷</strong><span>从 24 小时曲线读出典型形态、峰时与季节差异。</span></a>
-  <a href="machine-learning.html"><strong>专题 B · 多污染物组合</strong><span>在同一批站点日比较三种聚类的表现与局限。</span></a>
-  <a href="integrated.html"><strong>综合分析 · 大宫以北</strong><span>在相同日期和来风条件下，比较两支线相对沿海的峰时。</span></a>
+<div class="study-jumps" aria-label="研究内容">
+  <a href="diurnal.html"><strong>日变化曲线聚类</strong><span>从 24 小时曲线读出典型形态、峰时与季节差异。</span></a>
+  <a href="machine-learning.html"><strong>多污染物组合识别</strong><span>在同一批站点日比较三种聚类的表现与局限。</span></a>
+  <a href="integrated.html"><strong>风场、活动与沿线剖面</strong><span>比较两支线峰时，检验通勤、热海旅游与横滨港货运的可能影响。</span></a>
 </div>
 <section class="study-section" id="overview-results" hidden><h2 class="study-h2">研究结果</h2><ul id="overview-result-list"></ul></section>
-</main>
-<footer class="site-footer"><div class="wrap footer"><div><strong>ShareAnswer</strong><p>环境大数据分析课程研究 · 课程研究成果</p></div><div class="footer-links"><a href="../index.html#papers">课程大屏</a><a href="../air-quality-research/index.html">此前空气质量聚类研究</a></div></div></footer>
+
+<nav aria-label="继续阅读" class="ky-endlinks"><a href="#main">↑ 返回本页开头</a><a href="diurnal.html">日变化曲线聚类 →</a></nav></main>
+<footer class="site-footer"><div class="wrap footer"><div><strong>ShareAnswer</strong><p>环境大数据分析 · 南京师范大学</p></div><div class="footer-links"><a href="../index.html#papers">课程大屏</a><a href="../air-quality-research/index.html">此前空气质量聚类研究</a></div></div></footer>
 </body></html>

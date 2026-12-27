@@ -30,9 +30,9 @@
     denominator: '固定分母', numerator: '纳入节点数', n_nodes: '纳入节点数', n: '数量', nodes: '纳入节点数',
     coverage: '覆盖比例', coverage_pct: '覆盖率（%）', period: '观测期', scenario: '分析口径', branch: '方向', stage: '审计阶段', radius_km: '距离上限（km）', rate: '覆盖率',
     trunk: '共用主轴', northwest: '高崎方向', northeast: '宇都宫方向', reason: '依据', label: '覆盖指标',
-    geographic: '地理候选', effective: '有效数据', common: 'A/B 共同', status: '审计状态', years: '财政年度', omiya: '覆盖大宫', geography_ok: '满足地理门槛',
+    geographic: '地理候选', effective: '有效数据', common: '两项研究共同', status: '审计状态', years: '财政年度', omiya: '覆盖大宫', geography_ok: '满足地理门槛',
     node_id: '节点', scheduled_dates: '理论节点日', holidays: '法定假日', traffic_dates: '相关交通事件日', production_transition_dates: '生产转换窗', typical_proxy_dates: '普通运行代理日',
-    topic: '专题', pollutant: '污染物', algorithm: '算法', cohort: '对照子集', sample_scope: '样本范围', full_n: '全部合格样本', cohort_n: '子集样本',
+    topic: '研究内容', pollutant: '污染物', algorithm: '算法', cohort: '对照子集', sample_scope: '样本范围', full_n: '全部合格样本', cohort_n: '子集样本',
     full_clusters: '全样本类数', cohort_clusters: '子集类数', cohort_noise: '子集噪声率', ari: 'ARI（含噪声标记）', ari_no_noise: 'ARI（两边均分群）',
   };
   const rawColumns = rows => [...new Set(rows.flatMap(Object.keys))].map(key => [key, tableLabels[key] || key]);
@@ -43,7 +43,7 @@
       const fields = [['distance_limit_km', '距离上限（km）'], ['fixed_denominator', '固定分母'], ['geographic_n', '地理候选节点'], ['geographic_rate', '地理覆盖率'], ['trunk_n', '共用主轴'], ['northwest_n', '高崎方向'], ['northeast_n', '宇都宫方向']];
       return table('一般局地理候选覆盖', fields, rows);
     }
-    const stages = { geographic: '地理候选', effective_hourly: '有效小时', AB_common: 'A/B 共同' };
+    const stages = { geographic: '地理候选', effective_hourly: '有效小时', AB_common: '两项研究共同' };
     const rows = data.coverage.map(source => {
       const row = { ...source };
       if ('stage' in row) row.stage = stages[row.stage] || row.stage;
@@ -60,18 +60,14 @@
     byId('overview-coverage').innerHTML = coverageTable();
     const topics = data.assets.filter(asset => asset.type === 'figures' && asset.group);
     byId('overview-status').textContent = data.coverage.length ?
-      (topics.length ? '本页列出 R 工程本次构建提供的审计和分析成果。覆盖率的适用期及口径见表。' : '本页已接入正式覆盖率审计。专题页显示当前构建可提供的分析材料。') :
-      (data.geography.length ? '地理候选覆盖已核对。此构建尚未接入有效小时和两专题共同覆盖统计。' : '固定研究节点为 18 个。目前此构建尚未接入正式站点覆盖统计，站点图中的地理候选需继续核对小时记录。');
+      (topics.length ? '在 5 公里内，18 个节点虽然都能找到候选站，仍有 4 个未满足两项研究的共同条件。其中 3 个都在高崎方向。' : '本页已接入正式覆盖率审计。研究页显示当前构建可提供的分析材料。') :
+      (data.geography.length ? '地理候选覆盖已核对。此构建尚未接入有效小时和两项研究共同覆盖统计。' : '固定研究节点为 18 个。目前此构建尚未接入正式站点覆盖统计，站点图中的地理候选需继续核对小时记录。');
     if (data.design) {
       const design = data.design;
       const pollutants = design.pollutants.split('/').map(name => pollutantNames[name] || name).join('、');
       const pass = Number(design.ab_nodes) >= 12 && selected(design.geography_ok);
       const status = pass ? '达到主研究的共同覆盖与地理门槛' : '当前口径未通过主研究覆盖门槛';
-      const description = [`审计选定 ${design.years.split('/').join('、')} 财政年度，B 共同特征为 ${pollutants}，共 ${design.ab_nodes}/18 个 A/B 共同节点，${status}。`];
-      const joint5 = data.coverage.find(row => row.stage === 'AB_common' && Number(row.radius_km) === 5);
-      if (joint5 && Number(joint5.nodes) < Number(design.ab_nodes)) {
-        description.push(`限制在 5 km 时，共同覆盖为 ${joint5.nodes}/18，高崎方向 ${joint5.northwest} 个。`);
-      }
+      const description = [`采用 ${design.years.split('/').join('、')} 财政年度的监测数据。以 ${pollutants} 进行组合分析，放宽至 10 公里后，两项研究共同覆盖 ${design.ab_nodes}/18 个节点，${status}。`];
       const includingPM = (data.scenarios || []).find(row => row.years === design.years && row.pollutants === 'OX/NO2/PM25/SPM');
       if (includingPM && Number(includingPM.ab_nodes) < Number(design.ab_nodes)) {
         description.push(`将 PM₂.₅ 加入共同特征后，共同覆盖为 ${includingPM.ab_nodes}/18。`);
@@ -91,16 +87,16 @@
         const total = classes.reduce((n, row) => n + Number(row.n), 0).toLocaleString('zh-CN');
         return `${esc(pollutantNames[pollutant] || pollutant)} ${classes.length} 类（日曲线 ${total} 条）`;
       });
-      points.push(`专题 A 识别的标准化形态包括 ${best.join('、')}。 <a href="diurnal.html">查看原单位浓度与峰时</a>`);
+      points.push(`日变化聚类识别的标准化形态包括 ${best.join('、')}。 <a href="diurnal.html">查看原单位浓度与峰时</a>`);
     }
     const chosen = data.results.B.find(row => selected(row.reference));
     if (chosen) {
       const name = ({ Kmeans: 'K-means', Ward: 'Ward.D2' })[chosen.algorithm] || chosen.algorithm;
-      points.push(`专题 B 在同一批 ${Number(chosen.n).toLocaleString('zh-CN')} 个站点日上比较三算法，综合研究以 ${esc(name)} 为参照。 <a href="machine-learning.html">查看三算法评价</a>`);
+      points.push(`多污染物组合研究在同一批 ${Number(chosen.n).toLocaleString('zh-CN')} 个站点日上比较三算法，综合研究以 ${esc(name)} 为参照。 <a href="machine-learning.html">查看三算法评价</a>`);
     }
     if (data.results.C.length) {
       const values = data.results.C.filter(row => validNumber(row.v)).map(row => `${esc(pollutantNames[row.pollutant] || row.pollutant)} ${Number(row.v).toFixed(3)}`);
-      if (values.length) points.push(`匹配站点日后，Cramér’s V 为 ${values.join('、')}。 <a href="integrated.html">查看共同样本量与分块区间</a>`);
+      if (values.length) points.push(`匹配站点日后，分类关联强度（Cramér’s V）分别为 ${values.join('、')}。 <a href="integrated.html">查看共同样本量与分块区间</a>`);
     }
     if (points.length) {
       byId('overview-result-list').innerHTML = points.map(point => `<li>${point}</li>`).join('');
@@ -189,7 +185,7 @@
         return;
       }
       const years = String(paired.available_years || '').split(/[;/]/).filter(Boolean).map(esc).join('、');
-      const details = [['A_valid_days', 'A 有效日'], ['B_valid_days', 'B 有效日'], ['AB_overlap_days', 'A/B 共同有效日']]
+      const details = [['A_valid_days', '日变化有效日'], ['B_valid_days', '组合有效日'], ['AB_overlap_days', '两项研究共同有效日']]
         .filter(([key]) => validNumber(paired[key]))
         .map(([key, label]) => `${label} ${Number(paired[key]).toLocaleString('zh-CN')}`).join(' · ');
       const closer = data.candidates.filter(row =>
@@ -316,7 +312,7 @@
   const sizeLabel = bytes => bytes >= 2 ** 20 ? `${(bytes / 2 ** 20).toFixed(1)} MB` : `${Math.max(1, Math.round(bytes / 2 ** 10))} KB`;
   function downloadList(assets, fallbackText = '当前构建暂无可下载文件。') {
     if (!assets.length) return fallback(fallbackText);
-    return `<ul class="study-downloads">${assets.map(asset => `<li><a href="${assetURL(asset)}" download>${esc(asset.file)}</a><p>${esc(fileType[asset.type])} · ${sizeLabel(asset.size)}</p></li>`).join('')}</ul>`;
+    return `<ul class="study-downloads">${assets.map(asset => `<li><a href="${assetURL(asset)}" download>${esc(asset.label || asset.file)}</a><p>${esc(fileType[asset.type])} · ${sizeLabel(asset.size)}</p></li>`).join('')}</ul>`;
   }
 
   function artifactFilters(container) {
@@ -337,13 +333,32 @@
     const visibleAssets = data.assets.slice().sort((a, b) =>
       order.get(artifactCategory(a)) - order.get(artifactCategory(b)) ||
       a.group.localeCompare(b.group) || a.file.localeCompare(b.file, 'zh-CN'));
+    selector.insertAdjacentHTML('afterend','<label for="library-search">查找</label><input id="library-search" type="search" placeholder="站点、风向、NO₂、原文件名…" autocomplete="off">');
+    container.insertAdjacentHTML('beforeend','<div class="ky-library-actions"><button id="library-more" type="button">继续查看</button><a href="#archive">回到筛选</a></div>');
+    const q=byId('library-search'), next=byId('library-more');
+    const clean=word=>word.normalize('NFKC').toLowerCase().replace(/[\s_.-]+/g,'').replace(/wind|来向/g,'风向').replace(/二氧化氮/g,'no2').replace(/光化学氧化剂/g,'ox').replace(/悬浮颗粒物/g,'spm').replace(/停车|旅游/g,'热海').replace(/下班|上下班/g,'通勤');
+    const pageSize=18;
+    let limit=pageSize;
     const update = () => {
-      const visible = visibleAssets.filter(asset => !selector.value || artifactCategory(asset) === selector.value);
-      byId('download-matches').innerHTML = downloadList(visible);
-      byId('download-count').textContent = `${visible.length} 份`;
+      const words=q.value.trim().split(/\s+/).map(clean);
+      const items=visibleAssets.filter(a=>(!selector.value||artifactCategory(a)===selector.value) &&
+        words.every(w=>clean([a.file,a.label,fileType[a.type],a.group==='A'?'日变化':a.group==='B'?'多污染物':a.group==='C'?'综合分析':''].join(' ')).includes(w)));
+      const view=items.slice(0,limit);
+      byId('download-matches').innerHTML=downloadList(view,'没有匹配的资料。可以清除搜索词或换一个资料类型。');
+      byId('download-count').textContent=items.length+' 份，已显示 '+view.length+' 份';
+      next.hidden=limit>=items.length;
+      next.textContent='再看 '+Math.min(pageSize,Math.max(0,items.length-limit))+' 份';
     };
-    selector.addEventListener('change', update);
+    const reset=()=>{limit=pageSize;update();};
+    selector.addEventListener('change',reset);
+    q.addEventListener('input',reset);
+    next.addEventListener('click',()=>{
+      const origin=limit;
+      limit+=pageSize;update();
+      byId('download-matches').querySelectorAll('a')[origin]?.focus({preventScroll:true});
+    });
     update();
+
   }
 
   function artifactCategory(asset) {
@@ -354,102 +369,6 @@
 
   const pollutantNames = { OX: 'Ox', PM25: 'PM₂.₅', NO2: 'NO₂', SPM: 'SPM', NOX: 'NOx', SO2: 'SO₂', CO: 'CO' };
   const pollutantUnits = { OX: 'ppb', PM25: 'µg/m³', NO2: 'ppb', SPM: 'µg/m³', NOX: 'ppb', SO2: 'ppb', CO: 'ppm' };
-  const pollutantsIn = name => Object.keys(pollutantNames).filter(key => new RegExp(`(?:^|[^A-Z0-9])${key}(?:[^A-Z0-9]|$)`, 'i').test(name));
-  const figureTitles = {
-    shape: '标准化日内形态', raw: '原单位日内浓度', heat: '变化热力图', season: '季节比较', station: '站点比较', stability: '稳定性',
-    peak: '峰值与峰时', pca: 'PCA 二维投影', knn: '近邻距离', dendrogram: '层次树状图', grid: '参数网格',
-    profile: '浓度剖面', association: '专题关联', wind: '风向与风速', coverage: '研究覆盖', algorithm: '算法比较',
-    observed: '原单位日内浓度', levels: '按原量纲分组', sites: '测定局的类别组成', model: '类别数诊断',
-    date_hour: '日期与小时浓度', weather: '气象条件对照', comparison: '三算法分类对比',
-    ward: '层次树状图', fingerprints: '多污染物浓度特征', reference: '参考算法的浓度分布',
-    northwest: '高崎方向的距离—小时剖面', northeast: '宇都宫方向的距离—小时剖面',
-    operational: '城市运行日期稳健性',
-  };
-  const evidenceCaptions = {
-    'A07_date_hour.png': '大宫测定局 Ox 日期—小时热图。灰色为缺测，色阶单位为 ppb。',
-    'B06_fingerprints.png': '三种算法识别的多污染物浓度特征。按列查看同一污染物在各类别的标准化浓度中位数。',
-    'C02_OX_northwest.png': '经大宫转向高崎的 Ox 距离—小时剖面。',
-    'C02_OX_northeast.png': '经大宫转向宇都宫的 Ox 距离—小时剖面。',
-  };
-  function evidenceFigures(container) {
-    const files = container.dataset.evidence.split(' ');
-    const figures = files.map(file => data.assets.find(asset => asset.type === 'figures' && asset.file === file)).filter(Boolean);
-    if (!figures.length) {
-      container.innerHTML = fallback('当前构建尚未接入对应科研图。');
-      return;
-    }
-    container.innerHTML = figures.map(figure => {
-      const title = evidenceCaptions[figure.file];
-      const source = data.assets.find(asset => asset.input === figure.input.replace(/\.png$/i, '_source.csv'));
-      const sourceLink = source ? ` <a href="${assetURL(source)}" download>图源 CSV</a>` : '';
-      return `<figure class="ky-graphic"><a href="${assetURL(figure)}"><img src="${assetURL(figure)}" alt="${esc(title)}"></a><figcaption>${esc(title)}${sourceLink}</figcaption></figure>`;
-    }).join('');
-  }
-  function plotList(container) {
-    const group = container.dataset.group;
-    const figures = data.assets.filter(asset => asset.type === 'figures' && asset.group === group && /\.png$/i.test(asset.file));
-    if (!figures.length) {
-      container.innerHTML = fallback('本次构建未取得此专题的可展示科研图，已取得的前置数据见审计与地图。');
-      return;
-    }
-    const available = [...new Set(figures.flatMap(figure => pollutantsIn(figure.file)))];
-    const html = figures.map(figure => {
-      const tags = pollutantsIn(figure.file);
-      const kind = Object.keys(figureTitles).find(token => figure.file.toLowerCase().includes(token));
-      const title = [tags.map(tag => pollutantNames[tag]).join('、'), figureTitles[kind] || figure.file.replace(/\.png$/i, '')].filter(Boolean).join(' · ');
-      const source = data.assets.find(asset => asset.input === figure.input.replace(/\.png$/i, '_source.csv'));
-      const sourceLink = source ? `<a href="${assetURL(source)}" download>下载图源 CSV</a>` : '';
-      return `<figure class="study-figure" data-pollutants="${tags.join(' ')}"><a href="${assetURL(figure)}" aria-label="查看大图：${esc(title)}"><img src="${assetURL(figure)}" loading="lazy" alt="${esc(title)}"></a><figcaption><h3>${esc(title)}</h3><p class="study-source">${sourceLink || esc(figure.file)}</p></figcaption></figure>`;
-    }).join('');
-    const filter = available.length > 1 ? `<div class="study-filter"><label for="figure-pollutant">污染物</label><select id="figure-pollutant"><option value="">全部图表</option>${available.map(key => `<option value="${key}">${pollutantNames[key]}</option>`).join('')}</select><output id="figure-counter" aria-live="polite"></output></div>` : '';
-    container.innerHTML = `${filter}<div class="study-gallery">${html}</div>`;
-    if (filter) {
-      const select = byId('figure-pollutant');
-      const update = () => {
-        let count = 0;
-        for (const figure of container.querySelectorAll('figure')) {
-          figure.hidden = Boolean(select.value && !figure.dataset.pollutants.split(' ').includes(select.value));
-          if (!figure.hidden) count++;
-        }
-        byId('figure-counter').textContent = `显示 ${count} 幅图`;
-      };
-      select.addEventListener('change', update);
-      update();
-    }
-  }
-
-  function resultTable(container) {
-    const group = container.dataset.group;
-    const actual = data.results[group];
-    if (!actual.length) return;
-    const decimal = (value, digits = 3) => validNumber(value) ? Number(value).toFixed(digits) : '';
-    const percent = value => validNumber(value) ? `${decimal(Number(value) * 100, 1)}%` : '';
-    if (group === 'A') {
-      const rows = actual.map(row => ({ ...row,
-        pollutant: pollutantNames[row.pollutant] || row.pollutant,
-        median_level: `${decimal(row.median_level, 1)} ${pollutantUnits[row.pollutant] || ''}`,
-        median_amplitude: `${decimal(row.median_amplitude, 1)} ${pollutantUnits[row.pollutant] || ''}`,
-      }));
-      container.innerHTML = table('各类日内形态的原单位概况', [['pollutant', '污染物'], ['cluster', '类别'], ['n', '站点日'], ['median_level', '日均的中位数'], ['median_amplitude', '日振幅中位数'], ['unambiguous_peak_days', '单峰值时点的天数']], rows);
-    }
-    if (group === 'B') {
-      const algorithm = value => ({ Kmeans: 'K-means', Ward: 'Ward.D2' })[value] || value;
-      const rows = actual.map(row => ({ ...row,
-        algorithm: algorithm(row.algorithm), noise: percent(row.noise), common_silhouette: decimal(row.common_silhouette),
-        common_CH: decimal(row.common_CH, 1), common_DB: decimal(row.common_DB), median_block_ari: decimal(row.median_block_ari),
-        reference: selected(row.reference) ? '纳入综合模块' : '',
-      }));
-      container.innerHTML = table('同一非噪声子集上的内部指标与分块稳定性', [['algorithm', '算法'], ['n', '共同基准样本'], ['clusters', '类别'], ['noise', '噪声比例'], ['common_n', '同一非噪声子集'], ['common_silhouette', '轮廓系数'], ['common_CH', 'CH'], ['common_DB', 'DB'], ['median_block_ari', '分块 ARI 中位数'], ['reference', '参考算法']], rows);
-    }
-    if (group === 'C') {
-      const rows = actual.map(row => ({ ...row,
-        pollutant: pollutantNames[row.pollutant] || row.pollutant,
-        v: decimal(row.v), block: `${decimal(row.block_ci_low)}–${decimal(row.block_ci_high)}`,
-      }));
-      container.innerHTML = table('站点日匹配与分类关联', [['pollutant', 'A 污染物'], ['a_station_days', 'A 站点日'], ['b_station_days', 'B 站点日'], ['overlap', '共同站点日'], ['nonnoise_overlap', '共同且分群的站点日'], ['v', 'Cramér’s V'], ['block', '分块区间']], rows);
-    }
-  }
-
   function exercise() {
     const nodeCount = byId('count');
     if (!nodeCount) return;
@@ -532,26 +451,27 @@
     const shape = main.filter(row => row.topic === 'A' && row.algorithm === 'Kmeans shape')
       .map(row => row.ari).filter(validNumber).map(Number);
     const summary = [];
-    if (shape.length) summary.push(`A 标准化形态的 ARI 为 ${Math.min(...shape).toFixed(3)} 至 ${Math.max(...shape).toFixed(3)}。`);
-    if (full && validNumber(full.ari)) summary.push(`B 的 K-means 在所有合格站点日上重拟合，ARI 为 ${Number(full.ari).toFixed(3)}。`);
+    if (shape.length) summary.push(`日变化标准化形态的 ARI 为 ${Math.min(...shape).toFixed(3)} 至 ${Math.max(...shape).toFixed(3)}。`);
+    if (full && validNumber(full.ari)) summary.push(`组合分析的 K-means 在所有合格站点日上重拟合，ARI 为 ${Number(full.ari).toFixed(3)}。`);
     if (ward && validNumber(ward.ari)) summary.push(`Ward.D2 在同一分层比较样本的重拟合 ARI 为 ${Number(ward.ari).toFixed(3)}。`);
     if (summary.length) {
       byId('operations-findings').textContent = summary.join('');
       byId('operations-findings').hidden = false;
     }
     const group = { typical_proxy: '普通运行代理（±7 日窗口）', typical_proxy_narrow: '普通运行代理（仅转换当日）' };
-    const sampleLabels = { 'all eligible A station-days': 'A 所有合格站点日', 'all eligible B station-days': 'B 所有合格站点日', 'same stratified B benchmark': 'B 同一分层比较样本' };
+    const sampleLabels = { 'all eligible A station-days': '日变化全部合格站点日', 'all eligible B station-days': '组合分析全部合格站点日', 'same stratified B benchmark': '组合分析同一分层比较样本' };
     const rows = data.operationsSensitivity.map(row => ({ ...row,
       cohort: group[row.cohort] || row.cohort,
-      algorithm: ({ Kmeans: 'K-means', Ward: 'Ward.D2', 'Kmeans shape': 'K-means（形态）', 'Kmeans raw_level': 'K-means（原量纲）' })[row.algorithm] || row.algorithm,
+      topic: ({ A: "日变化聚类", B: "多污染物组合" })[row.topic] || row.topic,
+      algorithm: ({ Kmeans: 'K-means', Ward: 'Ward.D2', 'Kmeans shape': 'K-means（按形态）', 'Kmeans raw_level': 'K-means（原单位）' })[row.algorithm] || row.algorithm,
       pollutant: row.pollutant.split('/').map(value => pollutantNames[value] || value).join('、'),
       sample_scope: sampleLabels[row.sample_scope] || row.sample_scope,
       cohort_noise: validNumber(row.cohort_noise) ? `${(Number(row.cohort_noise) * 100).toFixed(1)}%` : '',
       ari: validNumber(row.ari) ? Number(row.ari).toFixed(3) : '',
       ari_no_noise: validNumber(row.ari_no_noise) ? Number(row.ari_no_noise).toFixed(3) : '',
     }));
-    const file = data.assets.find(asset => asset.file === 'operational_sensitivity.csv');
-    const link = file ? `<p><a href="${assetURL(file)}" download>下载完整运行敏感性比较</a></p>` : '';
+    const file = data.assets.find(asset => asset.file === 'operational_extensions.csv');
+    const link = file ? `<p><a href="${assetURL(file)}" download>下载含 SPM 在内的运行日期比较</a></p>` : '';
     const container = byId('operations-sensitivity');
     if (rows.length) {
       const cohorts = [...new Set(rows.map(row => row.cohort))];
@@ -559,7 +479,7 @@
       const options = items => items.map(item => `<option value="${esc(item)}">${esc(item)}</option>`).join('');
       container.innerHTML = `<div class="study-filter">
         <label for="operations-cohort">日期对照</label><select id="operations-cohort">${options(cohorts)}</select>
-        <label for="operations-topic">专题</label><select id="operations-topic"><option value="">全部专题</option>${options(topics)}</select>
+        <label for="operations-topic">研究内容</label><select id="operations-topic"><option value="">全部研究</option>${options(topics)}</select>
         <output id="operations-count" aria-live="polite"></output>
         </div><div id="operations-comparison"></div>${link}`;
       const cohort = byId('operations-cohort');
@@ -568,7 +488,7 @@
         const shown = rows.filter(row => row.cohort === cohort.value && (!topic.value || row.topic === topic.value));
         byId('operations-count').textContent = `${shown.length} 组比较`;
         const columns = [
-          ['topic', '专题'], ['algorithm', '算法'], ['pollutant', '污染物'], ['ari', 'ARI（含噪声标记）'],
+          ['topic', '研究内容'], ['algorithm', '算法'], ['pollutant', '污染物'], ['ari', 'ARI（含噪声标记）'],
           ['ari_no_noise', 'ARI（两边均分群）'], ['full_n', '全部合格样本'], ['cohort_n', '子集样本'],
           ['cohort_noise', '子集噪声率'], ['sample_scope', '样本范围'], ['full_clusters', '全样本类数'],
           ['cohort_clusters', '子集类数'],
@@ -582,13 +502,13 @@
   }
   if (byId('maps')) byId('maps').innerHTML = downloadList(data.assets.filter(asset => asset.type === 'map'));
   if (byId('download-list')) artifactFilters(byId('download-list'));
-  document.querySelectorAll('[data-evidence]').forEach(evidenceFigures);
-  if (byId('topic-results')) resultTable(byId('topic-results'));
-  if (byId('topic-figures')) plotList(byId('topic-figures'));
+
+
+
   if (byId('topic-downloads')) {
     const node = byId('topic-downloads');
-    const links = data.assets.filter(asset => asset.group === node.dataset.group && ['report', 'table', 'slide', 'notes'].includes(asset.type));
-    if (links.length) node.innerHTML = '<details><summary>本专题下载</summary>' + downloadList(links) + '</details>';
+    const links = data.assets.filter(asset => asset.group === node.dataset.group && ['report', 'table', 'slide', 'notes'].includes(asset.type) && !asset.url.startsWith('downloads/evidence/'));
+    if (links.length) node.innerHTML = '<details><summary>本研究的原始报告与结果表</summary>' + downloadList(links) + '</details>';
   }
   if (byId('learning-downloads')) byId('learning-downloads').innerHTML = downloadList(data.assets.filter(asset => asset.type === 'learning'));
 })();

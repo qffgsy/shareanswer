@@ -1,0 +1,19 @@
+PASS   Fixed 18 nodes and 1096 calendar days
+PASS   Three analytes at same hour and station, directional wind subset
+PASS   Same hourly support in all speed and direction cells
+PASS   No duplicate season profiles, 6432 occupied cells
+PASS   Shape totals include 17530 complete SPM days
+PASS   All eight shape peaks
+PASS   Shares per season sum to 1 and 19292 station-days
+PASS   Benchmark denominator 2160 per method and species
+PASS   Linked denominators recomputed separately
+PASS   Seasonal station medians
+PASS   Both branches, same dates, same sector
+PASS   Tokyo difference-in-differences of hourly station contrasts
+PASS   MOE 2024 summary cross-check
+PASS   36 monthly samples and three provisional port months
+PASS   Calendar 2024 wharf statistics
+PASS   21 illustrations, 32 route panels and vector originals
+PASS   Temperature contrasts on the same six sites
+PASS   Leave-year-out contrasts
+PASS   Learning exercises

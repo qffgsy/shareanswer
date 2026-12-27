@@ -1,30 +1,44 @@
 <!doctype html>
 <html lang="zh-CN">
 <head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><meta name="theme-color" content="#fcfcf8">
-<meta name="description" content="区分地理候选、质量合格与 A/B 共同可分析覆盖。">
-<title>方法与数据 · KANTO-Y | ShareAnswer</title>
+<meta name="description" content="从日本官方小时档案到本站 R 图，核对测定局、样本口径、运行日历、气象配对和统计符号。">
+<title>数据来源与研究方法 · KANTO-Y | ShareAnswer</title>
 <link rel="icon" href="../nnu-emblem.png"><link rel="stylesheet" href="../station.css"><link rel="stylesheet" href="../air-quality-research/study.css"><link rel="stylesheet" href="kanto-y.css">
-<script defer src="actual-data.js"></script><script defer src="kanto-y.js"></script></head>
-<body class="ky-study" data-page="methods"><a class="study-skip" href="#main">跳至正文</a>
+<script defer src="actual-data.js"></script><script defer src="kanto-y.js"></script><link rel="stylesheet" href="reading.css">
+<script defer src="reading.js"></script></head>
+<body class="ky-study ky-journal" data-page="methods"><a class="study-skip" href="#main">跳至正文</a>
 <header class="site-header"><div class="header-inner wrap"><a class="identity study-identity" href="../index.html#papers"><img src="../nnu-emblem.png" width="50" height="52" alt=""><span><strong>ShareAnswer</strong><small>返回课程首页</small></span></a><p class="study-local">KANTO-Y</p></div></header>
-<nav class="study-nav" aria-label="KANTO-Y 研究导航"><div class="wrap"><a href="index.html">研究总览</a><a href="map.html">Y 形研究地图</a><a href="diurnal.html">专题 A</a><a href="machine-learning.html">专题 B</a><a href="integrated.html">综合分析</a><a href="methods.html" aria-current="page">方法与数据</a><a href="learning.html">互动学习</a><a href="downloads.html">成果下载</a></div></nav>
-<section class="study-top" aria-labelledby="page-title"><div class="wrap"><div><h1 id="page-title" class="study-title">数据来源、质量审计与复现</h1><p class="study-subtitle">区分地理候选、质量合格与 A/B 共同可分析覆盖。</p></div></div></section>
-<main id="main" class="study-main wrap" tabindex="-1"><section class="study-section"><h2 class="study-h2">监测覆盖与日样本</h2>
+<nav class="study-nav" aria-label="KANTO-Y 研究导航"><div class="wrap"><a href="index.html">研究总览</a><a href="map.html">Y 形研究地图</a><a href="diurnal.html">日变化聚类</a><a href="machine-learning.html">多污染物组合</a><a href="integrated.html">综合分析</a><a href="methods.html" aria-current="page">方法与数据</a><a href="learning.html">互动学习</a><a href="downloads.html">成果下载</a></div></nav>
+<section class="study-top" aria-labelledby="page-title"><div class="wrap"><div><h1 id="page-title" class="study-title">数据来源与研究方法</h1><p class="study-subtitle">从日本官方小时档案到本站 R 图，核对测定局、样本口径、运行日历、气象配对和统计符号。</p></div></div></section>
+<main id="main" class="study-main wrap" tabindex="-1">
+<nav class="ky-journal-nav" aria-label="本页目录"><a href="#pipeline">图的来源</a><a href="#season-base">样本口径</a><a href="#operations">特殊日期</a><a href="#wind-method">风场配对</a><a href="#activity-method">活动统计</a><a href="#terms">缩写与单位</a></nav><section class="study-section ky-chapter " id="pipeline"><h2 class="study-h2">图从哪里来？</h2>
+<p>小组用 Python 脚本访问日本国立环境研究所（NIES）公开下载网站，按财政年度和地区批量获取测定局属性与小时观测压缩档。R 脚本负责识别站号、处理时间和缺测码、计算覆盖率、聚类，再用 ggplot2 生成图像和图源表。</p>
+<p>网站展示小组从原始记录计算的图。沿线示意图和交互地图由网页按铁路几何和测站坐标绘制，科研剖面、曲线与统计图由 R 直接输出。图像链接提供高清文件，CSV 是可在 R 或表格软件中打开的逗号分隔表。</p><ol class="ky-source-steps"><li><a href="https://tenbou.nies.go.jp/download/index.html">取得官方观测</a>　<a href="downloads/evidence/scripts/00_download_nies.py" download>下载采集脚本</a></li><li><a href="downloads/evidence/scripts/01b_nies_hourly.R" download>识别原始时码与单位</a>　<a href="downloads/evidence/tables/hourly_flags.csv" download>检查有效、缺测与静风记录</a></li><li><a href="downloads/evidence/scripts/01_shapes.R" download>拟合 SPM 日变化</a>　<a href="downloads/evidence/scripts/03_season_wind.R" download>按季节与来风进行配对</a></li><li><a href="downloads/evidence/scripts/plots.R" download>生成统计图</a>　<a href="downloads/evidence/scripts/07_profiles.R" download>生成所有剖面</a>　<a href="downloads.html#reproduce">取得包含依赖脚本的完整工程</a></li></ol><p class="ky-limits">外部活动资料另取自日本地方政府和国土交通省。热海与横滨的报表由脚本下载解析，石桥收费站按原图核对读数。观测年份早于本次网页制作，页面没有实时传感器数据。</p></section>
+<section class="study-section ky-chapter " id="season-base"><h2 class="study-h2">为什么每一页的样本量不同？</h2>
+<div class="ky-scientific ky-wide-note" tabindex="0" role="region" aria-label="按研究问题选择分母，可横向滚动"><table class="study-table"><caption>按研究问题选择分母</caption><thead><tr><th scope="col">研究用途</th><th scope="col">样本数</th><th scope="col">纳入条件</th></tr></thead><tbody><tr><th scope="row">理论覆盖</th><td>19,728 个站点日</td><td>18 个节点 × 1,096 天</td></tr><tr><th scope="row">两项研究共同覆盖</th><td>15,125 个站点日</td><td>Ox 和 NO₂ 均有完整日曲线，三项达到日均门槛</td></tr><tr><th scope="row">三项日均浓度组合</th><td>19,292 个站点日</td><td>三项各至少 18 个有效小时</td></tr><tr><th scope="row">三算法比较</th><td>2,160 个站点日</td><td>按测定局、财政年和季节分层，各取 10 个</td></tr><tr><th scope="row">三项完整日的高峰统计</th><td>14,862 个站点日</td><td>三项同一天各有 24 小时</td></tr><tr><th scope="row">同站三项小时观测</th><td>459,223 个小时</td><td>三项同一站、同一小时都有效</td></tr><tr><th scope="row">有明确来向的三项小时观测</th><td>389,769 个小时</td><td>同一一般局有有效来向，风速至少 0.5 米/秒</td></tr></tbody></table></div><p>日变化按单个指标独立筛选，必须有 24 个有效小时且日内标准差大于零。连接到多污染物组合时，只要求该指标有曲线且当天三项日均都合格。例如，Ox 可配对 16,047 个站点日，不要求 NO₂ 同时有完整的 24 小时。</p>
+<p>季节按报告日期划分。春、夏、秋、冬依次为 3–5、6–8、9–11、12–2 月。日本财政年度从 4 月开始，到翌年 3 月结束。季节浓度比较先取各站日均值的季节中位数，再取站间中位数。类别比例按当季合格站点日计数。</p><p class="ky-ref"><a href="downloads/evidence/tables/wind_coverage.csv">逐站小时覆盖</a>　<a href="downloads/evidence/tables/season_levels.csv">全样本、常态和全小时三种口径</a></p></section>
+<section class="study-section"><h2 class="study-h2">监测覆盖与日样本</h2>
 <p>距离优先 5 km，必要时 10 km。主结果优先用一般环境大气测定局，同一局只代表一个研究节点。主研究共同可分析覆盖至少为 12/18，并审查大宫、沿海、都市核心与两北支线的代表性。</p>
-<div id="coverage-table"></div><div id="audit-figure"></div>
+<div id="coverage-table"></div><figure class="ky-plate" id="fig-QA01_completeness" data-reveal>
+    <header><span class="ky-fig-no">图 01</span><h3>逐站核对完整率，分清低浓度和缺测</h3></header>
+    <p class="ky-read">各行对应测定局，各列对应财政年度。分面分别为 NO₂、Ox、细颗粒物和 SPM。颜色表示有效小时的比例。</p>
+    <a class="ky-enlarge" href="assets/06_Figures/QA01_completeness.png" aria-label="打开高清图，逐站核对完整率，分清低浓度和缺测"><img loading="lazy" decoding="async" src="assets/06_Figures/QA01_completeness.png" width="3000" height="2250" alt="逐站核对完整率，分清低浓度和缺测。各行对应测定局，各列对应财政年度。分面分别为 NO₂、Ox、细颗粒物和 SPM。颜色表示有效小时的比例。"></a>
+    <figcaption><p>整年有效率接近也不保证同一天、同一小时都齐全。PM₂.₅ 有成段空白，加入主分析会减少共同节点。图里展示的是数据覆盖情况，颜色不代表污染水平。</p>
+    <div class="ky-fig-links"><span>小组 R 制图</span><a href="assets/06_Figures/QA01_completeness.png">查看大图</a><a href="assets/06_Figures/QA01_completeness.svg">原始矢量图</a><a href="downloads/06_Figures/QA01_completeness_source.csv" download>图源表 CSV</a><a href="downloads/evidence/scripts/06_figures.R" download>绘图脚本 R</a><a href="assets/06_Figures/QA01_completeness.pdf">PDF</a></div></figcaption></figure>
+
 </section>
 <section class="study-section" id="operations"><h2 class="study-h2">城市运行代表性审计</h2>
 <p>先保留满足监测质量要求的所有日期，再按预先标注的运行事件划分普通运行代理子集。标记包括日本法定假日、相关区段有官方记录的公路和铁路异常，以及川崎相关生产转换窗口。常规周末以及满足质量要求的低浓度日继续计入。日期标记的依据是外部记录。<a href="https://www8.cao.go.jp/chosei/shukujitsu/syukujitsu.csv">日本内阁府历年法定假日 CSV</a></p>
-<p>较长的工业运行阶段是结构状态，用于分组解释。无法核实的停产、小范围扰动与未记录因素仍可能影响观测。铁路事件只代表运行背景。</p>
+<p>长期工业运行阶段单独保留作背景。无法核实的停产、小范围扰动与未记录因素仍可能影响观测。铁路事件只代表运行背景。</p>
 <div id="operation-audit"></div>
 <div id="operation-events"></div>
 </section>
 <section class="study-section"><h2 class="study-h2">时间与定义</h2>
 <ul>
 <li>目标期间为 2022-04-01 至 2025-03-31（JST）。分析保留 NIES 的当地报告日和 1–24 原报时，再一对一编号为 0–23 日内时段，例如图上格 14 对应原报时 15。精确测定窗以原档和官方监测说明为依据。<a href="https://tenbou.nies.go.jp/download/explain_values.html">NIES 测定值说明</a></li>
-<li>Ox 指日本的光化学氧化剂指标，SPM 指日本规范定义的悬浮颗粒物。Ox 和 NO₂ 用 ppb，PM₂.₅ 和 SPM 用 µg/m³。</li>
+<li>Ox 指日本的光化学氧化剂指标，SPM 指日本监测规范定义的悬浮颗粒物。Ox 和 NO₂ 用 ppb，PM₂.₅ 和 SPM 用 µg/m³。</li>
 <li>先保留原档码，再识别 9997 错误、9998 未监测或填充、9999 缺测。真实零值保留，有效小时以实际记录和理论时数分别统计。</li>
-<li>一般环境局与道路自排局采用相应分组。地点、站型、数据年份、逐小时有效率及两专题纳入情况见站点审计。</li>
+<li>一般环境局与道路自排局采用相应分组。地点、站型、数据年份、逐小时有效率及两项研究纳入情况见站点审计。</li>
 <li>共同分析基于站点－日期连接，保持每个键唯一。季节、十进制经纬度、JST 小时以及 ppm、ppb 或 µg/m³ 的实际口径见报告与数据字典。</li></ul>
 </section>
 <section class="study-section"><h2 class="study-h2">官方入口</h2><ul>
@@ -32,6 +46,23 @@
 <li><a href="https://nlftp.mlit.go.jp/ksj/gml/datalist/KsjTmplt-N02-2024.html">国土交通省｜2024 年铁路地理数据</a></li>
 <li><a href="https://ds.data.jma.go.jp/risk/obsdl/">日本气象厅｜历史气象数据</a></li>
 </ul><p>下载版本、气象匹配状态与清洗日志以本地 R 工程记录为准。<a href="downloads.html">查找审计表、报告和复现文件</a></p></section>
-</main>
-<footer class="site-footer"><div class="wrap footer"><div><strong>ShareAnswer</strong><p>环境大数据分析课程研究 · 课程研究成果</p></div><div class="footer-links"><a href="../index.html#papers">课程大屏</a><a href="../air-quality-research/index.html">此前空气质量聚类研究</a></div></div></footer>
+<section class="study-section ky-chapter " id="wind-method"><h2 class="study-h2">把来风、时段和日期对齐</h2>
+<p>风向指来向。原始 16 方位码转为角度后，以北、东、南、西为中心各划 90°。例如南风为 135° 至不足 225°。风速按 0.5 至不足 2、2 至不足 4、4 米/秒及以上分组。静风码 17、风速不足 0.5 米/秒或风向缺测时不分配来向，仍保留可用污染物读数。</p>
+<p>比较弱风和较强风时，在同一站、同一年月、同一小时、同一日期类型和同一来风扇区内配对。比较湾侧与相反来风时，则固定风速档。每个小组用两侧较少的小时数加权，先求月内差，再让各月等权。风向表中的原始中位数没有做这一步。</p>
+<p>温度比较只用有同站气温的 12–16 格。在每站、每个年月、每个小时分别按温度中位数分组，恰好等于中位数的观测不参加高低对照。同月、同小时、同来向、同风速档和同工作日类型比较两组，按较小组小时数加权，再按月等权，站点每季至少须有 6 个可比月份。敏感性分析再分相对湿度低于 50%、50% 至不足 75%、至少 75% 三档，在同样的站点集合上复算。</p>
+<p>通勤分析用同节点的一般局和道路自排局同小时 NO₂，先算每站、每月、每小时的路边增量。在 3 小时观察窗中要求至少 2 格可比，再按站点和月份汇总。周一到周五遇祝日不作工作日。东京比较去掉祝日，小田原旅游比较把祝日计入休息日。</p>
+<p>峰时差另用日尺度来向。10–16 格至少 4 个有效风向，风速至少 0.5 米/秒，单位向量平均后的长度不低于 0.4 才确定方向。同日、同来向的站点两两匹配，内陆峰时减沿海峰时，按 24 小时循环折回 −12 到不足 12 小时。先汇总当日所有可比站对，再汇总所有日期。</p><p class="ky-ref"><a href="downloads/evidence/tables/road_pairs.csv">15 组道路配对表</a>　<a href="downloads/evidence/tables/paired_branch_dates.csv">同日两支线差值</a>　<a href="downloads/evidence/tables/wind_exclusions.csv">静风、弱风与缺测</a></p></section>
+<section class="study-section ky-chapter " id="activity-method"><h2 class="study-h2">外部活动资料能检验什么？</h2>
+<p>将热海市营停车台次与小田原一般局、横滨全港入港船次及货物量与横滨一般局分别对齐到同一个月。活动月总量除以当月天数，浓度取合格日均浓度的月平均。使用 2022 年 4 月至 2025 年 3 月的 36 对月值。横滨另去掉最后三个月的暂定统计复算。</p>
+<p>先分别把活动量与浓度转为从小到大的名次，对并列取平均名次。用公历月份和财政年度解释各自名次，再求两组剩余量之间的相关系数。这样可以减少重复的季节差异和跨年度水平变化的影响，仍不能排除天气和活动结构等混杂因素。</p>
+<p>36 个月只覆盖三个年度。每次去掉一个月并重排名次，给出结果的最小和最大值。这个范围用来检查单月影响，不表示因果关系，也没有经过多重检验校正。</p><p class="ky-ref"><a href="https://www.city.atami.lg.jp/shisei/toukei/1001295/1001296.html">热海市观光统计</a>　<a href="https://www.ktr.mlit.go.jp/ktr_content/content/000962455.pdf#page=3">石桥收费站交通量</a>　<a href="https://www.city.yokohama.lg.jp/city-info/yokohamashi/yokohamako/kkihon/tokei/ypopendata/YP_opendata_2024.html">横滨港开放统计</a>　<a href="https://www.city.yokohama.lg.jp/city-info/yokohamashi/yokohamako/kkihon/tokei/geppou-ichiran.html">横滨港月报</a>　<a href="https://www.city.yokohama.lg.jp/city-info/yokohamashi/yokohamako/kkihon/tokei/link.files/02_WharfCodes2021-04.pdf">码头代码对照</a>　<a href="downloads/evidence/tables/official_materials.csv">来源、缓存时间与文件校验值</a></p></section>
+<section class="study-section ky-chapter " id="terms"><h2 class="study-h2">图表里的简写怎么读？</h2>
+<dl class="ky-pollutants">
+    <dt>Ox <span>光化学氧化剂</span></dt><dd>看阳光下的二次生成。含氮氧化物（NOₓ）和挥发性有机物（VOC）的空气在日照下发生反应，下午可能出现高值。日本监测的 Ox 以臭氧（O₃）为主，还包括其他能氧化碘化钾的氧化性物质，定义中排除 NO₂。图里的 Ox 不能直接改标为臭氧。<a href="https://www.kankyo.metro.tokyo.lg.jp/air/air_pollution/voc/summer/why_ox/">光化学过程</a> · <a href="https://www.env.go.jp/kijun/taiki.html">日本环境省定义</a></dd>
+    <dt>NO₂ <span>二氧化氮</span></dt><dd>看燃烧排放和近地层积累。汽车、船舶和工业燃烧都可能贡献氮氧化物。一氧化氮（NO）也能在空气中与臭氧反应生成 NO₂，消耗局地臭氧。路边与一般局之间的浓度差能提示近路影响，不能直接折算成车流量。<a href="https://www.env.go.jp/press/1152.html">机动车与氮氧化物</a></dd>
+    <dt>SPM <span>悬浮颗粒物</span></dt><dd>看空气中颗粒物的质量浓度。扬尘、燃烧排出的粒子和大气反应形成的二次颗粒都可能改变读数。日本 SPM 采用 10 微米完全切割口径，PM₁₀ 采用 10 微米处约 50% 切割的口径。两列数据不能互换。<a href="https://www.nies.go.jp/pr/publications/news/20/20-5/20-5-05.html">粒径口径</a> · <a href="https://www.env.go.jp/content/000049544.pdf">颗粒来源</a></dd>
+    </dl><p class="ky-limits">Ox 和 NO₂ 用 ppb 表示气体体积混合比，即十亿分之一。SPM 用 µg/m³，表示每立方米空气含多少微克颗粒物。量纲不同，不能把三个读数直接相加。粒径更小的 PM₂.₅ 只作补充分析。</p><div class="ky-scientific ky-wide-note" tabindex="0" role="region" aria-label="时间、单位与气象，可横向滚动"><table class="study-table"><caption>时间、单位与气象</caption><thead><tr><th scope="col">简写</th><th scope="col">含义与使用方法</th></tr></thead><tbody><tr><th scope="row">NIES / JST / FY</th><td>日本国立环境研究所 / 日本标准时间（比协调世界时快 9 小时）/ 财政年度。</td></tr><tr><th scope="row">ppm / ppb</th><td>百万分之一 / 十亿分之一。气体以同一混合比计，1 ppm 等于 1,000 ppb。</td></tr><tr><th scope="row">µg/m³ / µm</th><td>微克每立方米，表示质量浓度。微米，表示粒子直径。</td></tr><tr><th scope="row">NO / NOₓ / VOC</th><td>一氧化氮 / 氮氧化物的总称 / 挥发性有机物。后两者参与光化学反应。</td></tr><tr><th scope="row">O₃ / Ox / OX</th><td>臭氧 / 日本光化学氧化剂监测指标。原档和部分旧图将 Ox 写为 OX。</td></tr><tr><th scope="row">PM₂.₅ / PM25</th><td>细颗粒物。PM25 是数据字段写法，在主分析中作为补充指标。</td></tr><tr><th scope="row">WD / WS</th><td>风向与风速。N、E、S、W 分别为北、东、南、西。NE 指东北，NW 指西北。</td></tr><tr><th scope="row">TEU</th><td>二十英尺标准箱当量。它描述装卸规模，与船次、货物吨数和排放量含义不同。</td></tr><tr><th scope="row">PNG / PDF / SVG / CSV</th><td>位图 / 文档 / 矢量图 / 逗号分隔数据表。R 为统计计算和绘图使用的语言。</td></tr></tbody></table></div><div class="ky-scientific ky-wide-note" tabindex="0" role="region" aria-label="统计与聚类，可横向滚动"><table class="study-table"><caption>统计与聚类</caption><thead><tr><th scope="col">图上的符号</th><th scope="col">读法</th></tr></thead><tbody><tr><th scope="row">n / N / %</th><td>样本数 / 计数 / 百分比。要看单位是站点日、小时还是月份。</td></tr><tr><th scope="row">z / SD</th><td>标准化值 / 标准差。日曲线在一天内标准化，日均组合按各污染物跨样本标准化。</td></tr><tr><th scope="row">Q1、Q3 / IQR</th><td>第 25 和 75 百分位 / 四分位距。中间一半样本落在 Q1 至 Q3 之间。</td></tr><tr><th scope="row">K / Class</th><td>类别总数 / 组别编号。1、2、3 不代表污染等级，不在不同算法间通用。</td></tr><tr><th scope="row">WSS</th><td>类内平方和。越小表示样本越靠近本组中心，类数增加时通常也会下降。</td></tr><tr><th scope="row">PCA / PC1、PC2</th><td>主成分分析 / 前两个主成分。用于降维显示，不是污染物名称。</td></tr><tr><th scope="row">DBSCAN / eps / minPts</th><td>基于密度的带噪声空间聚类 / 邻域半径 ε / 含自身的最少邻域点数。标为 0 的点未归群。</td></tr><tr><th scope="row">Ward.D2</th><td>层次聚类的一种合并规则，选择类内平方和增加最少的一对。</td></tr><tr><th scope="row">Silhouette</th><td>轮廓系数，取值从 −1 到 1，越高通常表示本组较紧密且与邻组分开。</td></tr><tr><th scope="row">CH / DB</th><td>Calinski–Harabasz 指数倾向较高。Davies–Bouldin 指数倾向较低。两者都只能评价当前特征空间内的分组。</td></tr><tr><th scope="row">ARI</th><td>调整兰德指数，衡量两次分类的一致性。1 为完全一致，随机一致的期望约为 0，也可能为负。</td></tr><tr><th scope="row">V / ρ</th><td>克拉默关联强度 V 介于 0 与 1，用于两项分类。斯皮尔曼秩相关 ρ 介于 −1 与 1，用于两个量的排序关系。</td></tr><tr><th scope="row">CI / 分块区间</th><td>置信区间。按日期块重抽时保留相邻天之间的联系；图示四分位范围和逐月剔除范围另有含义。</td></tr></tbody></table></div></section>
+
+<nav aria-label="继续阅读" class="ky-endlinks"><a href="#main">↑ 返回本页开头</a><a href="learning.html">读图与复算 →</a></nav></main>
+<footer class="site-footer"><div class="wrap footer"><div><strong>ShareAnswer</strong><p>环境大数据分析 · 南京师范大学</p></div><div class="footer-links"><a href="../index.html#papers">课程大屏</a><a href="../air-quality-research/index.html">此前空气质量聚类研究</a></div></div></footer>
 </body></html>

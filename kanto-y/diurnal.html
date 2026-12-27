@@ -1,26 +1,154 @@
 <!doctype html>
 <html lang="zh-CN">
 <head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><meta name="theme-color" content="#fcfcf8">
-<meta name="description" content="按污染物分析站点日的 24 小时曲线，比较形态、原单位浓度、峰时与季节差异。">
-<title>专题 A · KANTO-Y | ShareAnswer</title>
+<meta name="description" content="沿东海道线走廊，比较 Ox、NO₂ 和 SPM 一天中的起伏。每个样本来自一座测定局的完整一天。">
+<title>污染物日变化曲线聚类 · KANTO-Y | ShareAnswer</title>
 <link rel="icon" href="../nnu-emblem.png"><link rel="stylesheet" href="../station.css"><link rel="stylesheet" href="../air-quality-research/study.css"><link rel="stylesheet" href="kanto-y.css">
-<script defer src="actual-data.js"></script><script defer src="kanto-y.js"></script></head>
-<body class="ky-study" data-page="diurnal"><a class="study-skip" href="#main">跳至正文</a>
+<script defer src="actual-data.js"></script><script defer src="kanto-y.js"></script><link rel="stylesheet" href="reading.css">
+<script defer src="reading.js"></script></head>
+<body class="ky-study ky-journal" data-page="diurnal"><a class="study-skip" href="#main">跳至正文</a>
 <header class="site-header"><div class="header-inner wrap"><a class="identity study-identity" href="../index.html#papers"><img src="../nnu-emblem.png" width="50" height="52" alt=""><span><strong>ShareAnswer</strong><small>返回课程首页</small></span></a><p class="study-local">KANTO-Y</p></div></header>
-<nav class="study-nav" aria-label="KANTO-Y 研究导航"><div class="wrap"><a href="index.html">研究总览</a><a href="map.html">Y 形研究地图</a><a href="diurnal.html" aria-current="page">专题 A</a><a href="machine-learning.html">专题 B</a><a href="integrated.html">综合分析</a><a href="methods.html">方法与数据</a><a href="learning.html">互动学习</a><a href="downloads.html">成果下载</a></div></nav>
-<section class="study-top" aria-labelledby="page-title"><div class="wrap"><div><h1 id="page-title" class="study-title">专题 A｜大气污染日内变化</h1><p class="study-subtitle">按污染物分析站点日的 24 小时曲线，比较形态、原单位浓度、峰时与季节差异。</p></div></div></section>
-<main id="main" class="study-main wrap" tabindex="-1"><section class="study-section ky-evidence" aria-labelledby="omiyadiurnal-title">
-  <div class="ky-feature-copy">
-    <h2 class="study-h2" id="omiyadiurnal-title">先看分岔点的一天</h2>
-    <p>在大宫，把每个日期的 Ox 小时观测排成一列，沿横轴看季节变化，沿纵轴看日本标准时间下的一天。把缺测画成灰格，就能和实际低浓度区分。</p>
-    <p>热图展示一个节点的日期和小时变化。走廊的典型日内形态由各纳入站点的完整曲线聚类后识别，再用原单位对照每类浓度水平。</p>
-  </div>
-  <div class="ky-evidence-figures" data-evidence="A07_date_hour.png"></div>
-</section>
-<section class="study-section"><h2 class="study-h2">典型曲线与原单位对照</h2>
-<p>每个样本是一站一天。完整日曲线由同一污染物的 24 小时观测组成。逐日标准化用于比较峰谷形态，原单位曲线用于理解浓度水平和振幅。</p>
-<div id="topic-results" data-group="A"></div><div id="topic-figures" data-group="A"></div><div id="topic-downloads" data-group="A"></div></section>
-<section class="study-section"><h2 class="study-h2">解读峰时</h2><p>记录首末日边界口径，区分平峰、多峰与单一极值。不同小时计法可能移动整条曲线，地区之间的峰值时刻差还受输送、光化学、天气和站点分布影响。</p></section>
-</main>
-<footer class="site-footer"><div class="wrap footer"><div><strong>ShareAnswer</strong><p>环境大数据分析课程研究 · 课程研究成果</p></div><div class="footer-links"><a href="../index.html#papers">课程大屏</a><a href="../air-quality-research/index.html">此前空气质量聚类研究</a></div></div></footer>
+<nav class="study-nav" aria-label="KANTO-Y 研究导航"><div class="wrap"><a href="index.html">研究总览</a><a href="map.html">Y 形研究地图</a><a href="diurnal.html" aria-current="page">日变化聚类</a><a href="machine-learning.html">多污染物组合</a><a href="integrated.html">综合分析</a><a href="methods.html">方法与数据</a><a href="learning.html">互动学习</a><a href="downloads.html">成果下载</a></div></nav>
+<section class="study-top" aria-labelledby="page-title"><div class="wrap"><div><h1 id="page-title" class="study-title">污染物日变化曲线聚类</h1><p class="study-subtitle">沿东海道线走廊，比较 Ox、NO₂ 和 SPM 一天中的起伏。每个样本来自一座测定局的完整一天。</p></div></div></section>
+<main id="main" class="study-main wrap" tabindex="-1">
+<nav class="ky-journal-nav" aria-label="本页目录"><a href="#season-shapes">季节差异</a><a href="#topic-results">读懂类别</a><a href="#curves">典型曲线</a><a href="#junction">大宫与风场</a><a href="#originals">原单位对照</a></nav><section class="study-section ky-chapter " id="season-shapes"><h2 class="study-h2">夏季 Ox 起伏更大，冬季 NO₂ 晚峰更多</h2>
+<p>把一座测定局一天的 24 个小时连起来，就得到一条日曲线。我们按形状分组，先看各类在不同季节出现的频率，再回到原单位查看浓度。</p><figure class="ky-plate" id="fig-shape_seasons" data-reveal>
+    <header><span class="ky-fig-no">图 01</span><h3>同样是第 2 类，代表的峰形各不相同</h3></header>
+    <p class="ky-read">每根柱的分母是该季节、该污染物的完整且有起伏的站点日。虚线表示一半。Ox 的第 2 类指午后起伏大，NO₂ 和 SPM 的第 2 类指晚峰。</p>
+    <a class="ky-enlarge" href="assets/evidence/shape_seasons.png" aria-label="打开高清图，同样是第 2 类，代表的峰形各不相同"><img loading="lazy" decoding="async" src="assets/evidence/shape_seasons.png" width="2030" height="735" alt="同样是第 2 类，代表的峰形各不相同。每根柱的分母是该季节、该污染物的完整且有起伏的站点日。虚线表示一半。Ox 的第 2 类指午后起伏大，NO₂ 和 SPM 的第 2 类指晚峰。"></a>
+    <figcaption><p>夏季 Ox 的午后大起伏型占 <strong>81.2%</strong>，冬季降至 62.1%。NO₂ 晚峰型则从夏季的 43.8% 升到冬季的 <strong>61.2%</strong>。冬天傍晚近地层混合变弱，叠加活动排放，可能使晚峰更突出。</p><p class="ky-limits">SPM 晚峰型夏季占 50.0%，冬季占 58.6%。类别频率与污染程度要分开看，晚峰常见也可以与较低的日均浓度同时出现。</p><p class="ky-ref"><a href="index.html#season">核对各季浓度</a>　<a href="integrated.html#commute">核对路边站差异</a></p>
+    <div class="ky-fig-links"><span>小组 R 制图</span><a href="assets/evidence/shape_seasons.png">查看大图</a><a href="assets/evidence/shape_seasons.pdf">矢量图 PDF</a><a href="downloads/evidence/tables/shape_seasons.csv" download>图源表 CSV</a><a href="downloads/evidence/scripts/plots.R" download>绘图脚本 R</a></div></figcaption></figure>
+    <p class="ky-origin">小组原生制图　从<a href="https://tenbou.nies.go.jp/download/index.html">日本国立环境研究所（NIES）官网</a>批量下载监测档案，用 R 脚本清洗、计算和绘图。每张图下可取原图、数据与代码。<a href="methods.html#pipeline">查看数据流程</a></p></section>
+<section class="study-section ky-chapter " id="topic-results"><h2 class="study-h2">先看污染物，再看类别编号</h2>
+<p>每种污染物单独聚类，编号只在该污染物内部有意义。例如，Ox 的两类都在午后达到高点，主要差别是振幅。NO₂ 的两类则分别在早、晚达到高点。</p><div class="ky-scientific " tabindex="0" role="region" aria-label="日变化形态与原单位浓度，可横向滚动"><table class="study-table"><caption>日变化形态与原单位浓度</caption><thead><tr><th scope="col">污染物与类别</th><th scope="col">形态</th><th scope="col">中心峰时</th><th scope="col">站点日数</th><th scope="col">日均中位数</th><th scope="col">日振幅中位数</th><th scope="col">单位</th></tr></thead><tbody><tr><th scope="row">Ox · 1 类</th><td>午后较平缓</td><td>13 格</td><td>4,369</td><td>28.54</td><td>26</td><td>ppb</td></tr><tr><th scope="row">Ox · 2 类</th><td>午后起伏大</td><td>14 格</td><td>11,916</td><td>31.92</td><td>38</td><td>ppb</td></tr><tr><th scope="row">NO₂ · 1 类</th><td>早峰</td><td>6 格</td><td>7,426</td><td>7.38</td><td>11</td><td>ppb</td></tr><tr><th scope="row">NO₂ · 2 类</th><td>晚峰</td><td>19 格</td><td>8,720</td><td>8.67</td><td>13</td><td>ppb</td></tr><tr><th scope="row">SPM · 1 类</th><td>早峰</td><td>8 格</td><td>7,943</td><td>13.71</td><td>17</td><td>µg/m³</td></tr><tr><th scope="row">SPM · 2 类</th><td>晚峰</td><td>19 格</td><td>9,587</td><td>12.96</td><td>15</td><td>µg/m³</td></tr><tr><th scope="row">PM₂.₅ · 1 类</th><td>上午峰</td><td>9 格</td><td>4,792</td><td>8.38</td><td>11</td><td>µg/m³</td></tr><tr><th scope="row">PM₂.₅ · 2 类</th><td>晚峰</td><td>19 格</td><td>5,504</td><td>8.58</td><td>11</td><td>µg/m³</td></tr></tbody></table></div><p>振幅是当天最高值减最低值。中心峰时来自聚类中心曲线的最高点，单独某天可以有多个峰。日本标准时间（JST）按原报时 1–24 顺序标成 0–23 格。图中 14 格对应原报时 15，不能据此认定排放发生在 14 点整。</p>
+<p>以 SPM 为例，晚峰型有 9,587 天，日均浓度中位数 12.96 µg/m³，低于早峰型的 13.71 µg/m³。仅凭“第 2 类”无法判断空气更差。</p><p class="ky-ref"><a href="downloads/evidence/tables/shape_classes.csv" download>下载全部类别统计</a>　<a href="machine-learning.html#combination">对照多污染物类别</a></p></section>
+<section class="study-section ky-chapter " id="curves"><h2 class="study-h2">把每一天放到相同尺度上看峰谷</h2>
+<p>逐日用每个小时的浓度减去当天均值，再除以当天的标准差，得到标准化值 z。横线 0 是当日平均水平，负数表示低于均值。每条线是该类曲线的平均形态，圆点标最高处。</p><figure class="ky-plate" id="fig-curve_OX" data-reveal>
+    <header><span class="ky-fig-no">图 02</span><h3>Ox 的差别主要在午后抬升的幅度</h3></header>
+    <p class="ky-read">两条线的最高点只差一格。实线在 13 格达到最高，虚线在 14 格达到最高，早晨的低谷更深。</p>
+    <a class="ky-enlarge" href="assets/evidence/curve_OX.png" aria-label="打开高清图，Ox 的差别主要在午后抬升的幅度"><img loading="lazy" decoding="async" src="assets/evidence/curve_OX.png" width="2030" height="813" alt="Ox 的差别主要在午后抬升的幅度。两条线的最高点只差一格。实线在 13 格达到最高，虚线在 14 格达到最高，早晨的低谷更深。"></a>
+    <figcaption><p>第 2 类日振幅的中位数是 38 ppb，第 1 类为 26 ppb。日照、前体物供应和气团更替都可能改变午后抬升幅度。</p>
+    <div class="ky-fig-links"><span>小组 R 制图</span><a href="assets/evidence/curve_OX.png">查看大图</a><a href="assets/evidence/curve_OX.pdf">矢量图 PDF</a><a href="downloads/evidence/tables/shape_curves.csv" download>图源表 CSV</a><a href="downloads/evidence/scripts/plots.R" download>绘图脚本 R</a></div></figcaption></figure>
+    <figure class="ky-plate" id="fig-curve_NO2" data-reveal>
+    <header><span class="ky-fig-no">图 03</span><h3>NO₂ 的高点在清晨和傍晚之间切换</h3></header>
+    <p class="ky-read">实线在 6 格达到最高，虚线在 19 格达到最高。两条线中午都回落。</p>
+    <a class="ky-enlarge" href="assets/evidence/curve_NO2.png" aria-label="打开高清图，NO₂ 的高点在清晨和傍晚之间切换"><img loading="lazy" decoding="async" src="assets/evidence/curve_NO2.png" width="2030" height="813" alt="NO₂ 的高点在清晨和傍晚之间切换。实线在 6 格达到最高，虚线在 19 格达到最高。两条线中午都回落。"></a>
+    <figcaption><p>近路排放的时刻、夜间积累和白天地面升温后的稀释可能共同塑造曲线。要检验通勤解释，还得比较工作日、周末、一般局和道路站。</p>
+    <div class="ky-fig-links"><span>小组 R 制图</span><a href="assets/evidence/curve_NO2.png">查看大图</a><a href="assets/evidence/curve_NO2.pdf">矢量图 PDF</a><a href="downloads/evidence/tables/shape_curves.csv" download>图源表 CSV</a><a href="downloads/evidence/scripts/plots.R" download>绘图脚本 R</a></div></figcaption></figure>
+    <figure class="ky-plate" id="fig-curve_SPM" data-reveal>
+    <header><span class="ky-fig-no">图 04</span><h3>SPM 早峰在 8 格，晚峰在 19 格</h3></header>
+    <p class="ky-read">早峰型上午以后逐渐下降，晚峰型下午抬升。两类按小时标准化后的曲线有明显重叠。</p>
+    <a class="ky-enlarge" href="assets/evidence/curve_SPM.png" aria-label="打开高清图，SPM 早峰在 8 格，晚峰在 19 格"><img loading="lazy" decoding="async" src="assets/evidence/curve_SPM.png" width="2030" height="813" alt="SPM 早峰在 8 格，晚峰在 19 格。早峰型上午以后逐渐下降，晚峰型下午抬升。两类按小时标准化后的曲线有明显重叠。"></a>
+    <figcaption><p>17,530 条完整曲线中识别出两类。颗粒的生成、吸湿、扬尘与沉降会一起影响浓度，晚峰与 NO₂ 同时出现并不说明两者同源。</p><p class="ky-limits">SPM 的抽样轮廓系数约 0.197，分界较模糊。普通运行子集与全体重叠样本的调整兰德指数为 0.997，说明重拟合很相近，两点并不矛盾。</p>
+    <div class="ky-fig-links"><span>小组 R 制图</span><a href="assets/evidence/curve_SPM.png">查看大图</a><a href="assets/evidence/curve_SPM.pdf">矢量图 PDF</a><a href="downloads/evidence/tables/shape_curves.csv" download>图源表 CSV</a><a href="downloads/evidence/scripts/plots.R" download>绘图脚本 R</a></div></figcaption></figure>
+    <details class="ky-fold"><summary>补充指标 PM₂.₅</summary><figure class="ky-plate" id="fig-curve_PM25" data-reveal>
+    <header><span class="ky-fig-no">图 05</span><h3>补充观察，PM₂.₅ 也能分出上午峰和晚峰</h3></header>
+    <p class="ky-read">细颗粒物曲线在 9 格与 19 格分别达到最高点，共有 10,296 条完整曲线。</p>
+    <a class="ky-enlarge" href="assets/evidence/curve_PM25.png" aria-label="打开高清图，补充观察，PM₂.₅ 也能分出上午峰和晚峰"><img loading="lazy" decoding="async" src="assets/evidence/curve_PM25.png" width="2030" height="813" alt="补充观察，PM₂.₅ 也能分出上午峰和晚峰。细颗粒物曲线在 9 格与 19 格分别达到最高点，共有 10,296 条完整曲线。"></a>
+    <figcaption><p>可用站点与 SPM 不完全相同。要判断两种粒径指标的差别，应先限定为同站同日，不能把图上两条线当成颗粒物组成。</p>
+    <div class="ky-fig-links"><span>小组 R 制图</span><a href="assets/evidence/curve_PM25.png">查看大图</a><a href="assets/evidence/curve_PM25.pdf">矢量图 PDF</a><a href="downloads/evidence/tables/shape_curves.csv" download>图源表 CSV</a><a href="downloads/evidence/scripts/plots.R" download>绘图脚本 R</a></div></figcaption></figure>
+    </details></section>
+<section class="study-section ky-chapter " id="junction"><h2 class="study-h2">在分岔点大宫，哪些条件和午后峰同时出现？</h2>
+<figure class="ky-plate" id="fig-A07_date_hour" data-reveal>
+    <header><span class="ky-fig-no">图 06</span><h3>沿日期找季节，沿小时找午后峰</h3></header>
+    <p class="ky-read">横轴从 2022 年 4 月排到 2025 年 3 月，纵轴从下到上是 0–23 格。颜色偏亮表示浓度较高，灰色表示缺测。</p>
+    <a class="ky-enlarge" href="assets/06_Figures/A07_date_hour.png" aria-label="打开高清图，沿日期找季节，沿小时找午后峰"><img loading="lazy" decoding="async" src="assets/06_Figures/A07_date_hour.png" width="2850" height="1410" alt="沿日期找季节，沿小时找午后峰。横轴从 2022 年 4 月排到 2025 年 3 月，纵轴从下到上是 0–23 格。颜色偏亮表示浓度较高，灰色表示缺测。"></a>
+    <figcaption><p>春夏季午后较亮的色带比夜间更连续。中间的空缺记录了观测中断，不应填成零值。单站热图用来认识日变化，沿线差异需要多站比较。</p>
+    <div class="ky-fig-links"><span>小组 R 制图</span><a href="assets/06_Figures/A07_date_hour.png">查看大图</a><a href="assets/06_Figures/A07_date_hour.svg">原始矢量图</a><a href="downloads/06_Figures/A07_date_hour_source.csv" download>图源表 CSV</a><a href="downloads/evidence/scripts/06_figures.R" download>绘图脚本 R</a><a href="assets/06_Figures/A07_date_hour.pdf">PDF</a></div></figcaption></figure>
+    <figure class="ky-plate" id="fig-A08_weather" data-reveal>
+    <header><span class="ky-fig-no">图 07</span><h3>把两类 Ox 曲线放回温度和风速背景</h3></header>
+    <p class="ky-read">左边是日均气温，右边是日均风速。箱内横线为中位数，箱体覆盖中间一半样本。各变量每天至少有 18 个有效小时。</p>
+    <a class="ky-enlarge" href="assets/06_Figures/A08_weather.png" aria-label="打开高清图，把两类 Ox 曲线放回温度和风速背景"><img loading="lazy" decoding="async" src="assets/06_Figures/A08_weather.png" width="2520" height="1530" alt="把两类 Ox 曲线放回温度和风速背景。左边是日均气温，右边是日均风速。箱内横线为中位数，箱体覆盖中间一半样本。各变量每天至少有 18 个有效小时。"></a>
+    <figcaption><p>在有气象记录的站点日中，第 2 类的气温中位数较高，两组风速分布仍有大范围重叠。暖季占比不同也会造成这种差异。</p>
+    <div class="ky-fig-links"><span>小组 R 制图</span><a href="assets/06_Figures/A08_weather.png">查看大图</a><a href="assets/06_Figures/A08_weather.svg">原始矢量图</a><a href="downloads/06_Figures/A08_weather_source.csv" download>图源表 CSV</a><a href="downloads/evidence/scripts/06_figures.R" download>绘图脚本 R</a><a href="assets/06_Figures/A08_weather.pdf">PDF</a></div></figcaption></figure>
+    <figure class="ky-plate" id="fig-temperature_sites" data-reveal>
+    <header><span class="ky-fig-no">图 08</span><h3>同在夏季，气温较高的午后，各站的 Ox 变化并不一致</h3></header>
+    <p class="ky-read">用同站、同年月、同小时的气温中位数分出较暖和较凉两边，再把风向、风速档和工作日属性对齐。横轴为暖侧减凉侧，零线右侧表示较暖时浓度较高。各小图量纲和横轴范围不同。</p>
+    <a class="ky-enlarge" href="assets/evidence/temperature_sites.png" aria-label="打开高清图，同在夏季，气温较高的午后，各站的 Ox 变化并不一致"><img loading="lazy" decoding="async" src="assets/evidence/temperature_sites.png" width="2030" height="808" alt="同在夏季，气温较高的午后，各站的 Ox 变化并不一致。用同站、同年月、同小时的气温中位数分出较暖和较凉两边，再把风向、风速档和工作日属性对齐。横轴为暖侧减凉侧，零线右侧表示较暖时浓度较高。各小图量纲和横轴范围不同。"></a>
+    <figcaption><p>有 8 个站点能比较 12–16 格的气温。Ox 在其中 6 站较高，东京核心区三个节点的差约为 +11 至 +15 ppb，大矶为 −3.08 ppb，平冢接近零。SPM 在 8 站都较高。近海气团更替、湿度和日照都可能改变这种空间差异。</p><p class="ky-limits">同样限定在能比较湿度的 6 站，Ox 差值的站间中位数在加配湿度档之前为 +12.35 ppb，之后为 +5.13 ppb。可比小时也随之减少，这个变化无法单独归给湿度。</p><p class="ky-ref"><a href="methods.html#wind-method">温度与湿度的配对规则</a>　<a href="downloads/evidence/tables/temperature_shared_humidity.csv">同站湿度敏感性表</a></p>
+    <div class="ky-fig-links"><span>小组 R 制图</span><a href="assets/evidence/temperature_sites.png">查看大图</a><a href="assets/evidence/temperature_sites.pdf">矢量图 PDF</a><a href="downloads/evidence/tables/temperature_sites.csv" download>图源表 CSV</a><a href="downloads/evidence/scripts/plots.R" download>绘图脚本 R</a></div></figcaption></figure>
+    <figure class="ky-plate" id="fig-A09_wind" data-reveal>
+    <header><span class="ky-fig-no">图 09</span><h3>午后大起伏型更常伴随南风</h3></header>
+    <p class="ky-read">扇形朝向指风吹来的方向，半径代表有明确方向的站点日所占比例。N、E、S、W 分别表示北、东、南、西。</p>
+    <a class="ky-enlarge" href="assets/06_Figures/A09_wind.png" aria-label="打开高清图，午后大起伏型更常伴随南风"><img loading="lazy" decoding="async" src="assets/06_Figures/A09_wind.png" width="2520" height="1530" alt="午后大起伏型更常伴随南风。扇形朝向指风吹来的方向，半径代表有明确方向的站点日所占比例。N、E、S、W 分别表示北、东、南、西。"></a>
+    <figcaption><p>南风在第 2 类中占比更高。海风可以带来另一团空气，也可能与日照共同出现。把每条支线放到同日、同来向条件下，才便于比较峰时。</p><p class="ky-ref"><a href="integrated.html#wind-evidence">比较相同来向下的两支线</a></p>
+    <div class="ky-fig-links"><span>小组 R 制图</span><a href="assets/06_Figures/A09_wind.png">查看大图</a><a href="assets/06_Figures/A09_wind.svg">原始矢量图</a><a href="downloads/06_Figures/A09_wind_source.csv" download>图源表 CSV</a><a href="downloads/evidence/scripts/06_figures.R" download>绘图脚本 R</a><a href="assets/06_Figures/A09_wind.pdf">PDF</a></div></figcaption></figure>
+    </section>
+<section class="study-section ky-chapter " id="originals"><h2 class="study-h2">原单位浓度与分类依据</h2>
+<p>下列首轮 R 图保留原始英文标注。OX 指 Ox，NO2 指 NO₂，PM25 指 PM₂.₅。Class 为类别，Hour 为小时格。新增的 SPM 使用同一规则另行拟合。</p><details class="ky-fold"><summary>Ox 的形态、实际浓度与独立浓度聚类</summary><figure class="ky-plate" id="fig-A01_OX_shape" data-reveal>
+    <header><span class="ky-fig-no">图 10</span><h3>Ox 的类内差异有多大？</h3></header>
+    <p class="ky-read">两幅小图是同一指标的两类。色带从每小时的第 10 百分位延伸到第 90 百分位。</p>
+    <a class="ky-enlarge" href="assets/06_Figures/A01_OX_shape.png" aria-label="打开高清图，Ox 的类内差异有多大？"><img loading="lazy" decoding="async" src="assets/06_Figures/A01_OX_shape.png" width="2520" height="1530" alt="Ox 的类内差异有多大？。两幅小图是同一指标的两类。色带从每小时的第 10 百分位延伸到第 90 百分位。"></a>
+    <figcaption><p>同一类中仍有不少不完全相同的日曲线。两组色带重叠的时段，仅凭这一小时很难判断类别。</p>
+    <div class="ky-fig-links"><span>小组 R 制图</span><a href="assets/06_Figures/A01_OX_shape.png">查看大图</a><a href="assets/06_Figures/A01_OX_shape.svg">原始矢量图</a><a href="downloads/06_Figures/A01_OX_shape_source.csv" download>图源表 CSV</a><a href="downloads/evidence/scripts/06_figures.R" download>绘图脚本 R</a><a href="assets/06_Figures/A01_OX_shape.pdf">PDF</a></div></figcaption></figure>
+    <figure class="ky-plate" id="fig-A02_OX_observed" data-reveal>
+    <header><span class="ky-fig-no">图 11</span><h3>以 ppb 读 Ox 的两类曲线</h3></header>
+    <p class="ky-read">沿用形态分组，再按小时报告实际观测的中位数和第 10–90 百分位。</p>
+    <a class="ky-enlarge" href="assets/06_Figures/A02_OX_observed.png" aria-label="打开高清图，以 ppb 读 Ox 的两类曲线"><img loading="lazy" decoding="async" src="assets/06_Figures/A02_OX_observed.png" width="2520" height="1530" alt="以 ppb 读 Ox 的两类曲线。沿用形态分组，再按小时报告实际观测的中位数和第 10–90 百分位。"></a>
+    <figcaption><p>在这张图上可以比较实际浓度和峰谷范围。每小时的中位数可以来自不同日期，因此整条线不代表某个具体日。</p>
+    <div class="ky-fig-links"><span>小组 R 制图</span><a href="assets/06_Figures/A02_OX_observed.png">查看大图</a><a href="assets/06_Figures/A02_OX_observed.svg">原始矢量图</a><a href="downloads/06_Figures/A02_OX_observed_source.csv" download>图源表 CSV</a><a href="downloads/evidence/scripts/06_figures.R" download>绘图脚本 R</a><a href="assets/06_Figures/A02_OX_observed.pdf">PDF</a></div></figcaption></figure>
+    <figure class="ky-plate" id="fig-A03_OX_levels" data-reveal>
+    <header><span class="ky-fig-no">图 12</span><h3>保留浓度高低后，Ox 会怎样分组？</h3></header>
+    <p class="ky-read">这次直接用 24 个原单位读数重新聚类。纵轴表示各组小时均值。</p>
+    <a class="ky-enlarge" href="assets/06_Figures/A03_OX_levels.png" aria-label="打开高清图，保留浓度高低后，Ox 会怎样分组？"><img loading="lazy" decoding="async" src="assets/06_Figures/A03_OX_levels.png" width="2520" height="1530" alt="保留浓度高低后，Ox 会怎样分组？。这次直接用 24 个原单位读数重新聚类。纵轴表示各组小时均值。"></a>
+    <figcaption><p>两条线的垂直距离反映浓度水平的差别。这是一次独立拟合，与上面按形态分组的 1、2 类没有固定对应。</p>
+    <div class="ky-fig-links"><span>小组 R 制图</span><a href="assets/06_Figures/A03_OX_levels.png">查看大图</a><a href="assets/06_Figures/A03_OX_levels.svg">原始矢量图</a><a href="downloads/06_Figures/A03_OX_levels_source.csv" download>图源表 CSV</a><a href="downloads/evidence/scripts/06_figures.R" download>绘图脚本 R</a><a href="assets/06_Figures/A03_OX_levels.pdf">PDF</a></div></figcaption></figure>
+    </details><details class="ky-fold"><summary>NO₂ 的形态、实际浓度与独立浓度聚类</summary><figure class="ky-plate" id="fig-A01_NO2_shape" data-reveal>
+    <header><span class="ky-fig-no">图 13</span><h3>NO₂ 的类内差异有多大？</h3></header>
+    <p class="ky-read">两幅小图是同一指标的两类。色带从每小时的第 10 百分位延伸到第 90 百分位。</p>
+    <a class="ky-enlarge" href="assets/06_Figures/A01_NO2_shape.png" aria-label="打开高清图，NO₂ 的类内差异有多大？"><img loading="lazy" decoding="async" src="assets/06_Figures/A01_NO2_shape.png" width="2520" height="1530" alt="NO₂ 的类内差异有多大？。两幅小图是同一指标的两类。色带从每小时的第 10 百分位延伸到第 90 百分位。"></a>
+    <figcaption><p>同一类中仍有不少不完全相同的日曲线。两组色带重叠的时段，仅凭这一小时很难判断类别。</p>
+    <div class="ky-fig-links"><span>小组 R 制图</span><a href="assets/06_Figures/A01_NO2_shape.png">查看大图</a><a href="assets/06_Figures/A01_NO2_shape.svg">原始矢量图</a><a href="downloads/06_Figures/A01_NO2_shape_source.csv" download>图源表 CSV</a><a href="downloads/evidence/scripts/06_figures.R" download>绘图脚本 R</a><a href="assets/06_Figures/A01_NO2_shape.pdf">PDF</a></div></figcaption></figure>
+    <figure class="ky-plate" id="fig-A02_NO2_observed" data-reveal>
+    <header><span class="ky-fig-no">图 14</span><h3>以 ppb 读 NO₂ 的两类曲线</h3></header>
+    <p class="ky-read">沿用形态分组，再按小时报告实际观测的中位数和第 10–90 百分位。</p>
+    <a class="ky-enlarge" href="assets/06_Figures/A02_NO2_observed.png" aria-label="打开高清图，以 ppb 读 NO₂ 的两类曲线"><img loading="lazy" decoding="async" src="assets/06_Figures/A02_NO2_observed.png" width="2520" height="1530" alt="以 ppb 读 NO₂ 的两类曲线。沿用形态分组，再按小时报告实际观测的中位数和第 10–90 百分位。"></a>
+    <figcaption><p>在这张图上可以比较实际浓度和峰谷范围。每小时的中位数可以来自不同日期，因此整条线不代表某个具体日。</p>
+    <div class="ky-fig-links"><span>小组 R 制图</span><a href="assets/06_Figures/A02_NO2_observed.png">查看大图</a><a href="assets/06_Figures/A02_NO2_observed.svg">原始矢量图</a><a href="downloads/06_Figures/A02_NO2_observed_source.csv" download>图源表 CSV</a><a href="downloads/evidence/scripts/06_figures.R" download>绘图脚本 R</a><a href="assets/06_Figures/A02_NO2_observed.pdf">PDF</a></div></figcaption></figure>
+    <figure class="ky-plate" id="fig-A03_NO2_levels" data-reveal>
+    <header><span class="ky-fig-no">图 15</span><h3>保留浓度高低后，NO₂ 会怎样分组？</h3></header>
+    <p class="ky-read">这次直接用 24 个原单位读数重新聚类。纵轴表示各组小时均值。</p>
+    <a class="ky-enlarge" href="assets/06_Figures/A03_NO2_levels.png" aria-label="打开高清图，保留浓度高低后，NO₂ 会怎样分组？"><img loading="lazy" decoding="async" src="assets/06_Figures/A03_NO2_levels.png" width="2520" height="1530" alt="保留浓度高低后，NO₂ 会怎样分组？。这次直接用 24 个原单位读数重新聚类。纵轴表示各组小时均值。"></a>
+    <figcaption><p>两条线的垂直距离反映浓度水平的差别。这是一次独立拟合，与上面按形态分组的 1、2 类没有固定对应。</p>
+    <div class="ky-fig-links"><span>小组 R 制图</span><a href="assets/06_Figures/A03_NO2_levels.png">查看大图</a><a href="assets/06_Figures/A03_NO2_levels.svg">原始矢量图</a><a href="downloads/06_Figures/A03_NO2_levels_source.csv" download>图源表 CSV</a><a href="downloads/evidence/scripts/06_figures.R" download>绘图脚本 R</a><a href="assets/06_Figures/A03_NO2_levels.pdf">PDF</a></div></figcaption></figure>
+    </details><details class="ky-fold"><summary>PM₂.₅ 的形态、实际浓度与独立浓度聚类</summary><figure class="ky-plate" id="fig-A01_PM25_shape" data-reveal>
+    <header><span class="ky-fig-no">图 16</span><h3>PM₂.₅ 的类内差异有多大？</h3></header>
+    <p class="ky-read">两幅小图是同一指标的两类。色带从每小时的第 10 百分位延伸到第 90 百分位。</p>
+    <a class="ky-enlarge" href="assets/06_Figures/A01_PM25_shape.png" aria-label="打开高清图，PM₂.₅ 的类内差异有多大？"><img loading="lazy" decoding="async" src="assets/06_Figures/A01_PM25_shape.png" width="2520" height="1530" alt="PM₂.₅ 的类内差异有多大？。两幅小图是同一指标的两类。色带从每小时的第 10 百分位延伸到第 90 百分位。"></a>
+    <figcaption><p>同一类中仍有不少不完全相同的日曲线。两组色带重叠的时段，仅凭这一小时很难判断类别。</p>
+    <div class="ky-fig-links"><span>小组 R 制图</span><a href="assets/06_Figures/A01_PM25_shape.png">查看大图</a><a href="assets/06_Figures/A01_PM25_shape.svg">原始矢量图</a><a href="downloads/06_Figures/A01_PM25_shape_source.csv" download>图源表 CSV</a><a href="downloads/evidence/scripts/06_figures.R" download>绘图脚本 R</a><a href="assets/06_Figures/A01_PM25_shape.pdf">PDF</a></div></figcaption></figure>
+    <figure class="ky-plate" id="fig-A02_PM25_observed" data-reveal>
+    <header><span class="ky-fig-no">图 17</span><h3>以 µg/m³ 读 PM₂.₅ 的两类曲线</h3></header>
+    <p class="ky-read">沿用形态分组，再按小时报告实际观测的中位数和第 10–90 百分位。</p>
+    <a class="ky-enlarge" href="assets/06_Figures/A02_PM25_observed.png" aria-label="打开高清图，以 µg/m³ 读 PM₂.₅ 的两类曲线"><img loading="lazy" decoding="async" src="assets/06_Figures/A02_PM25_observed.png" width="2520" height="1530" alt="以 µg/m³ 读 PM₂.₅ 的两类曲线。沿用形态分组，再按小时报告实际观测的中位数和第 10–90 百分位。"></a>
+    <figcaption><p>在这张图上可以比较实际浓度和峰谷范围。每小时的中位数可以来自不同日期，因此整条线不代表某个具体日。</p>
+    <div class="ky-fig-links"><span>小组 R 制图</span><a href="assets/06_Figures/A02_PM25_observed.png">查看大图</a><a href="assets/06_Figures/A02_PM25_observed.svg">原始矢量图</a><a href="downloads/06_Figures/A02_PM25_observed_source.csv" download>图源表 CSV</a><a href="downloads/evidence/scripts/06_figures.R" download>绘图脚本 R</a><a href="assets/06_Figures/A02_PM25_observed.pdf">PDF</a></div></figcaption></figure>
+    <figure class="ky-plate" id="fig-A03_PM25_levels" data-reveal>
+    <header><span class="ky-fig-no">图 18</span><h3>保留浓度高低后，PM₂.₅ 会怎样分组？</h3></header>
+    <p class="ky-read">这次直接用 24 个原单位读数重新聚类。纵轴表示各组小时均值。</p>
+    <a class="ky-enlarge" href="assets/06_Figures/A03_PM25_levels.png" aria-label="打开高清图，保留浓度高低后，PM₂.₅ 会怎样分组？"><img loading="lazy" decoding="async" src="assets/06_Figures/A03_PM25_levels.png" width="2520" height="1530" alt="保留浓度高低后，PM₂.₅ 会怎样分组？。这次直接用 24 个原单位读数重新聚类。纵轴表示各组小时均值。"></a>
+    <figcaption><p>两条线的垂直距离反映浓度水平的差别。这是一次独立拟合，与上面按形态分组的 1、2 类没有固定对应。</p>
+    <div class="ky-fig-links"><span>小组 R 制图</span><a href="assets/06_Figures/A03_PM25_levels.png">查看大图</a><a href="assets/06_Figures/A03_PM25_levels.svg">原始矢量图</a><a href="downloads/06_Figures/A03_PM25_levels_source.csv" download>图源表 CSV</a><a href="downloads/evidence/scripts/06_figures.R" download>绘图脚本 R</a><a href="assets/06_Figures/A03_PM25_levels.pdf">PDF</a></div></figcaption></figure>
+    </details><details class="ky-fold"><summary>比较站点、季节和分组数量</summary><figure class="ky-plate" id="fig-A04_season" data-reveal>
+    <header><span class="ky-fig-no">图 19</span><h3>逐季比较两类形态的构成</h3></header>
+    <p class="ky-read">每根柱加起来是 100%，蓝色是第 1 类，橙色是第 2 类。按春、夏、秋、冬排列。</p>
+    <a class="ky-enlarge" href="assets/06_Figures/A04_season.png" aria-label="打开高清图，逐季比较两类形态的构成"><img loading="lazy" decoding="async" src="assets/06_Figures/A04_season.png" width="2520" height="1530" alt="逐季比较两类形态的构成。每根柱加起来是 100%，蓝色是第 1 类，橙色是第 2 类。按春、夏、秋、冬排列。"></a>
+    <figcaption><p>观察 NO₂ 的橙色部分在夏、冬的变化。不同污染物每季有不同的有效样本数，柱高表达比例。</p>
+    <div class="ky-fig-links"><span>小组 R 制图</span><a href="assets/06_Figures/A04_season.png">查看大图</a><a href="assets/06_Figures/A04_season.svg">原始矢量图</a><a href="downloads/06_Figures/A04_season_source.csv" download>图源表 CSV</a><a href="downloads/evidence/scripts/06_figures.R" download>绘图脚本 R</a><a href="assets/06_Figures/A04_season.pdf">PDF</a></div></figcaption></figure>
+    <figure class="ky-plate" id="fig-A05_sites" data-reveal>
+    <header><span class="ky-fig-no">图 20</span><h3>哪些站点更常出现晚峰？</h3></header>
+    <p class="ky-read">横向读各站的两类占比，纵向从小田原读到两支线终点。空白是没有可用完整曲线。</p>
+    <a class="ky-enlarge" href="assets/06_Figures/A05_sites.png" aria-label="打开高清图，哪些站点更常出现晚峰？"><img loading="lazy" decoding="async" src="assets/06_Figures/A05_sites.png" width="3060" height="1920" alt="哪些站点更常出现晚峰？。横向读各站的两类占比，纵向从小田原读到两支线终点。空白是没有可用完整曲线。"></a>
+    <figcaption><p>同一类在不同站点的占比不同。比较空间差异时还应核对缺测、站点环境与季节构成。</p>
+    <div class="ky-fig-links"><span>小组 R 制图</span><a href="assets/06_Figures/A05_sites.png">查看大图</a><a href="assets/06_Figures/A05_sites.svg">原始矢量图</a><a href="downloads/06_Figures/A05_sites_source.csv" download>图源表 CSV</a><a href="downloads/evidence/scripts/06_figures.R" download>绘图脚本 R</a><a href="assets/06_Figures/A05_sites.pdf">PDF</a></div></figcaption></figure>
+    <figure class="ky-plate" id="fig-A06_model" data-reveal>
+    <header><span class="ky-fig-no">图 21</span><h3>为什么采用两类概括日变化？</h3></header>
+    <p class="ky-read">横轴 K 是候选类数。四项分别是类内离差占比、轮廓系数、不同初值的一致性和与层次聚类的一致性。大圆点标出入选方案。</p>
+    <a class="ky-enlarge" href="assets/06_Figures/A06_model.png" aria-label="打开高清图，为什么采用两类概括日变化？"><img loading="lazy" decoding="async" src="assets/06_Figures/A06_model.png" width="2520" height="1530" alt="为什么采用两类概括日变化？。横轴 K 是候选类数。四项分别是类内离差占比、轮廓系数、不同初值的一致性和与层次聚类的一致性。大圆点标出入选方案。"></a>
+    <figcaption><p>把更多曲线拆开通常能压低类内离差，但轮廓系数和跨算法一致性未必改善。新增 SPM 的候选数也从 2 比到 7。</p><p><a href="downloads/evidence/tables/spm_scores.csv" download>查看 SPM 的逐项评分</a></p>
+    <div class="ky-fig-links"><span>小组 R 制图</span><a href="assets/06_Figures/A06_model.png">查看大图</a><a href="assets/06_Figures/A06_model.svg">原始矢量图</a><a href="downloads/06_Figures/A06_model_source.csv" download>图源表 CSV</a><a href="downloads/evidence/scripts/06_figures.R" download>绘图脚本 R</a><a href="assets/06_Figures/A06_model.pdf">PDF</a></div></figcaption></figure>
+    </details><div id="topic-downloads" data-group="A"></div><p class="ky-aside"><a href="methods.html#terms">查缩写与单位</a>　<a href="learning.html#check">试着解读一组数据</a></p></section>
+
+<nav aria-label="继续阅读" class="ky-endlinks"><a href="#main">↑ 返回本页开头</a><a href="machine-learning.html">多污染物组合识别 →</a></nav></main>
+<footer class="site-footer"><div class="wrap footer"><div><strong>ShareAnswer</strong><p>环境大数据分析 · 南京师范大学</p></div><div class="footer-links"><a href="../index.html#papers">课程大屏</a><a href="../air-quality-research/index.html">此前空气质量聚类研究</a></div></div></footer>
 </body></html>

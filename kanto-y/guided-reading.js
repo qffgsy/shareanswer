@@ -9,7 +9,7 @@
   const coverageStages = [
     ['geographic', '地理候选'],
     ['effective_hourly', '有效小时'],
-    ['AB_common', 'A/B 共同'],
+    ['AB_common', '两项研究共同'],
   ];
   const formatCount = new Intl.NumberFormat('zh-CN');
   const validNumber = value => value != null && value !== '' && Number.isFinite(Number(value));
@@ -17,7 +17,7 @@
   const offset = value => `${Number(value) > 0 ? '+' : ''}${Number(value).toFixed(2)} 小时`;
   const unavailable = links => ({
     claim: '当前版本没有这项结果',
-    context: '可继续查阅专题中的原始图表和研究方法。',
+    context: '可继续查阅研究中的原始图表和研究方法。',
     metrics: [],
     links,
   });
@@ -34,10 +34,10 @@
         ? [[label, `${row.nodes}/${row.denominator}`]]
         : [];
     });
-    const claim = `${radius} km 内，两专题共同覆盖 ${common.nodes}/${common.denominator} 个节点`;
+    const claim = `${radius} km 内，两项研究共同覆盖 ${common.nodes}/${common.denominator} 个节点`;
     const context = chosenResult(common.geography_ok)
-      ? `高崎方向有 ${common.northwest} 个共同节点，此距离上限下两专题共同覆盖通过地理门槛。`
-      : `高崎方向有 ${common.northwest} 个共同节点，此距离上限下两专题共同覆盖未通过地理门槛。地理候选还需经过小时和站点日两轮核查。`;
+      ? `高崎方向有 ${common.northwest} 个共同节点，此距离上限下两项研究共同覆盖通过地理门槛。`
+      : `高崎方向有 ${common.northwest} 个共同节点，此距离上限下两项研究共同覆盖未通过地理门槛。地理候选还需经过小时和站点日两轮核查。`;
     return { claim, context, metrics, links };
   }
 
@@ -78,7 +78,7 @@
   }
 
   function describeBranches() {
-    const links = [['比较不同季节和风向', 'integrated.html#wind-evidence'], ['查看双支线时空剖面', 'integrated.html']];
+    const links = [['比较不同季节和风向', 'integrated.html#wind-evidence'], ['查看双支线时空剖面', 'integrated.html#profiles']];
     const rows = (data.windPeakOffsets || []).filter(row => row.season === 'Summer' && row.wind_sector === 'S');
     const names = [['northwest', '高崎相对沿海'], ['northeast', '宇都宫相对沿海']];
     const metrics = names.flatMap(([branch, label]) => {

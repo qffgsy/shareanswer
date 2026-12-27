@@ -1,15 +1,17 @@
 <!doctype html>
 <html lang="zh-CN">
 <head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><meta name="theme-color" content="#fcfcf8">
-<meta name="description" content="沿海、都市核心与两个北部方向共享统一的站点筛选口径。">
+<meta name="description" content="沿线查看 18 个研究节点和附近测定局。括号中的参考车站不重复计数。">
 <title>Y 形研究地图 · KANTO-Y | ShareAnswer</title>
 <link rel="icon" href="../nnu-emblem.png"><link rel="stylesheet" href="../station.css"><link rel="stylesheet" href="../air-quality-research/study.css"><link rel="stylesheet" href="kanto-y.css"><link rel="stylesheet" href="map-focus.css">
-<script defer src="actual-data.js"></script><script defer src="kanto-y.js"></script></head>
-<body class="ky-study" data-page="map"><a class="study-skip" href="#main">跳至正文</a>
+<script defer src="actual-data.js"></script><script defer src="kanto-y.js"></script><link rel="stylesheet" href="reading.css">
+<script defer src="reading.js"></script></head>
+<body class="ky-study ky-journal" data-page="map"><a class="study-skip" href="#main">跳至正文</a>
 <header class="site-header"><div class="header-inner wrap"><a class="identity study-identity" href="../index.html#papers"><img src="../nnu-emblem.png" width="50" height="52" alt=""><span><strong>ShareAnswer</strong><small>返回课程首页</small></span></a><p class="study-local">KANTO-Y</p></div></header>
-<nav class="study-nav" aria-label="KANTO-Y 研究导航"><div class="wrap"><a href="index.html">研究总览</a><a href="map.html" aria-current="page">Y 形研究地图</a><a href="diurnal.html">专题 A</a><a href="machine-learning.html">专题 B</a><a href="integrated.html">综合分析</a><a href="methods.html">方法与数据</a><a href="learning.html">互动学习</a><a href="downloads.html">成果下载</a></div></nav>
-<section class="study-top" aria-labelledby="page-title"><div class="wrap"><div><h1 id="page-title" class="study-title">18 节点与监测站</h1><p class="study-subtitle">沿海、都市核心与两个北部方向共享统一的站点筛选口径。</p></div></div></section>
-<main id="main" class="study-main wrap" tabindex="-1"><section class="study-section" aria-labelledby="map-heading">
+<nav class="study-nav" aria-label="KANTO-Y 研究导航"><div class="wrap"><a href="index.html">研究总览</a><a href="map.html" aria-current="page">Y 形研究地图</a><a href="diurnal.html">日变化聚类</a><a href="machine-learning.html">多污染物组合</a><a href="integrated.html">综合分析</a><a href="methods.html">方法与数据</a><a href="learning.html">互动学习</a><a href="downloads.html">成果下载</a></div></nav>
+<section class="study-top" aria-labelledby="page-title"><div class="wrap"><div><h1 id="page-title" class="study-title">Y 形研究地图</h1><p class="study-subtitle">沿线查看 18 个研究节点和附近测定局。括号中的参考车站不重复计数。</p></div></div></section>
+<main id="main" class="study-main wrap" tabindex="-1">
+<section class="study-section" aria-labelledby="map-heading">
 <h2 class="study-h2" id="map-heading">沿线测定局配对</h2>
 <p>可按方向、铁路节点和站型筛选，也可直接点选地图中的铁路节点。</p>
 <div class="ky-map-workbench">
@@ -31,15 +33,22 @@
     </form>
     <p id="map-status" role="status"></p>
   </div>
-  <div id="interactive-map"></div>
+  <div id="interactive-map" data-reveal></div>
   <section id="paired-monitor-summary" class="study-callout" aria-labelledby="paired-monitor-title" hidden></section>
 </div>
 <div class="ky-map-results">
   <div id="station-table"></div>
-  <p>东海道线及上野东京线构成小田原至大宫的共用主轴。高崎方向包括熊谷、本庄和高崎，宇都宫方向包括栗桥、小山和宇都宫。</p>
+  <p>东海道线及上野东京线构成小田原至大宫的共用主轴。高崎方向包括熊谷、本庄和高崎，宇都宫方向包括栗桥（本次取古河）、小山和宇都宫。</p>
   <p>圆点为铁路节点，蓝色菱形为一般局，三角形为自排局。节点号可与表格对应。配对距离采用车站至测定局的大地直线距离，纳入资格按 <a href="methods.html">数据质量审计</a> 判定。</p>
 </div>
-</section><section class="study-section"><h2 class="study-h2">下载科研地图</h2><div id="maps"></div></section>
-</main>
-<footer class="site-footer"><div class="wrap footer"><div><strong>ShareAnswer</strong><p>环境大数据分析课程研究 · 课程研究成果</p></div><div class="footer-links"><a href="../index.html#papers">课程大屏</a><a href="../air-quality-research/index.html">此前空气质量聚类研究</a></div></div></footer>
+</section><section class="study-section"><h2 class="study-h2">下载科研地图</h2><figure class="ky-plate" id="fig-M0_Y_corridor_audited" data-reveal>
+    <header><span class="ky-fig-no">图 01</span><h3>从小田原到大宫，再看两条支线</h3></header>
+    <p class="ky-read">先读铁路节点的位置，再看一般局和道路自排局的分布。车站只用来寻找附近的空气质量观察点。</p>
+    <a class="ky-enlarge" href="assets/06_Figures/M0_Y_corridor_audited.png" aria-label="打开高清图，从小田原到大宫，再看两条支线"><img loading="lazy" decoding="async" src="assets/06_Figures/M0_Y_corridor_audited.png" width="2610" height="2910" alt="从小田原到大宫，再看两条支线。先读铁路节点的位置，再看一般局和道路自排局的分布。车站只用来寻找附近的空气质量观察点。"></a>
+    <figcaption><p>14 个研究节点能在 5 公里内共同覆盖，放宽至 10 公里可覆盖 18 个。在高崎方向，测站与车站距离较远，因此只能把结果解释为沿线区域对照。</p>
+    <div class="ky-fig-links"><span>小组 R 制图</span><a href="assets/06_Figures/M0_Y_corridor_audited.png">查看大图</a><a href="assets/06_Figures/M0_Y_corridor_audited.svg">原始矢量图</a><a href="downloads/evidence/tables/station_lookup.csv" download>图源表 CSV</a><a href="downloads/evidence/scripts/00_spatial_map.R" download>绘图脚本 R</a><a href="assets/06_Figures/M0_Y_corridor_audited.pdf">PDF</a></div></figcaption></figure>
+    <div id="maps"></div></section>
+
+<nav aria-label="继续阅读" class="ky-endlinks"><a href="#main">↑ 返回本页开头</a><a href="integrated.html">沿线剖面 →</a></nav></main>
+<footer class="site-footer"><div class="wrap footer"><div><strong>ShareAnswer</strong><p>环境大数据分析 · 南京师范大学</p></div><div class="footer-links"><a href="../index.html#papers">课程大屏</a><a href="../air-quality-research/index.html">此前空气质量聚类研究</a></div></div></footer>
 </body></html>
