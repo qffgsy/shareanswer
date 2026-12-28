@@ -4821,5 +4821,4583 @@ window.WATER_QUIZ_DATA = [
     "correct": "对",
     "note": "原文答案保留；题目条件或表述存在歧义，请结合解析复习，不计自动评分。",
     "courseSource": "《水污染期中补充题目-1》原文答案；编号方括号为原题标注。"
+  },
+  {
+    "id": "bio-choice-1",
+    "source": "biological",
+    "paper": 1,
+    "section": "选择题",
+    "number": 1,
+    "prompt": "可以省去鼓风机进行曝气的形式是（ ）。",
+    "options": [
+      {
+        "key": "A",
+        "text": "扩散板曝气"
+      },
+      {
+        "key": "B",
+        "text": "穿孔曝气"
+      },
+      {
+        "key": "C",
+        "text": "竖管曝气"
+      },
+      {
+        "key": "D",
+        "text": "射流曝气"
+      }
+    ],
+    "answer": "选 D．射流曝气\n自吸式射流曝气器用高速水流产生负压，把空气吸入水中，可以省去鼓风机。扩散板、穿孔管和普通竖管都要由外部送气。",
+    "grading": "single",
+    "correct": "D",
+    "note": "",
+    "courseSource": "第 4 章第 67–69 页"
+  },
+  {
+    "id": "bio-choice-2",
+    "source": "biological",
+    "paper": 1,
+    "section": "选择题",
+    "number": 2,
+    "prompt": "下列适宜硝化反应的环境条件中，正确的是（ ）。",
+    "options": [
+      {
+        "key": "A",
+        "text": "DO 小于 1 mg/L"
+      },
+      {
+        "key": "B",
+        "text": "BOD₅ 及 DO 较高"
+      },
+      {
+        "key": "C",
+        "text": "温度 20～30 ℃"
+      },
+      {
+        "key": "D",
+        "text": "反应体系中存在高浓度的氨氮"
+      }
+    ],
+    "answer": "选 C．温度 20～30 ℃\n硝化菌适宜的温度为 20～30 ℃。氧不足会限制硝化，高 BOD₅ 会使异养菌争夺氧，游离氨过高也可能抑制硝化。",
+    "grading": "single",
+    "correct": "C",
+    "note": "",
+    "courseSource": "第 4 章第 75–77 页"
+  },
+  {
+    "id": "bio-choice-3",
+    "source": "biological",
+    "paper": 1,
+    "section": "选择题",
+    "number": 3,
+    "prompt": "延时曝气活性污泥法的主要特点是微生物处于（ ）。",
+    "options": [
+      {
+        "key": "A",
+        "text": "适应期"
+      },
+      {
+        "key": "B",
+        "text": "对数增长期"
+      },
+      {
+        "key": "C",
+        "text": "减速增长期"
+      },
+      {
+        "key": "D",
+        "text": "内源呼吸期"
+      }
+    ],
+    "answer": "选 D．内源呼吸期\n延长曝气时间会降低单位污泥获得的外源底物量，微生物更多地消耗自身储存物质和细胞组分，净增殖量小。",
+    "grading": "single",
+    "correct": "D",
+    "note": "",
+    "courseSource": "第 4 章第 18、109 页"
+  },
+  {
+    "id": "bio-choice-4",
+    "source": "biological",
+    "paper": 1,
+    "section": "选择题",
+    "number": 4,
+    "prompt": "活性污泥微生物以异养型原核生物（细菌）为主，数量为（ ）。",
+    "options": [
+      {
+        "key": "A",
+        "text": "10～10² 个/mL"
+      },
+      {
+        "key": "B",
+        "text": "10³～10⁴ 个/mL"
+      },
+      {
+        "key": "C",
+        "text": "10⁵～10⁶ 个/mL"
+      },
+      {
+        "key": "D",
+        "text": "10⁷～10⁸ 个/mL"
+      }
+    ],
+    "answer": "选 D．10⁷～10⁸ 个/mL\n本题考查数量级。按传统教材的估计，每毫升混合液中异养细菌可达千万至亿个。实际数量会随污泥浓度、计数方法和水质变化。",
+    "grading": "single",
+    "correct": "D",
+    "note": "",
+    "courseSource": "第 4 章第 11 页"
+  },
+  {
+    "id": "bio-choice-5",
+    "source": "biological",
+    "paper": 1,
+    "section": "选择题",
+    "number": 5,
+    "prompt": "研究表明，单个悬浮细菌的好氧代谢不受影响的 DO 范围是（ ）。",
+    "options": [
+      {
+        "key": "A",
+        "text": "0.01～0.02 mg/L"
+      },
+      {
+        "key": "B",
+        "text": "0.03～0.06 mg/L"
+      },
+      {
+        "key": "C",
+        "text": "0.07～0.09 mg/L"
+      },
+      {
+        "key": "D",
+        "text": "0.1～0.3 mg/L"
+      }
+    ],
+    "answer": "选 D．0.1～0.3 mg/L\n题目问的是分散的单个好氧细菌。DO 高于约 0.1～0.3 mg/L 时，氧的限制可明显减弱。絮体内部还有扩散阻力，曝气池的整体 DO 要高得多。",
+    "grading": "single",
+    "correct": "D",
+    "note": "",
+    "courseSource": "第 4 章第 61、64 页",
+    "links": [
+      [
+        "《环境工程学报》· 单个细菌与絮体的需氧差异",
+        "https://www.sciengine.com/doi/pdf/B8893276B8154A289453E93FAF24A31D#page=2"
+      ]
+    ]
+  },
+  {
+    "id": "bio-choice-6",
+    "source": "biological",
+    "paper": 1,
+    "section": "选择题",
+    "number": 6,
+    "prompt": "莫诺方程式描述的是哪两者之间的函数关系（ ）。",
+    "options": [
+      {
+        "key": "A",
+        "text": "微生物比增殖速度，污泥龄"
+      },
+      {
+        "key": "B",
+        "text": "微生物比增殖速度，有机底物浓度"
+      },
+      {
+        "key": "C",
+        "text": "污泥龄，有机底物浓度"
+      },
+      {
+        "key": "D",
+        "text": "污泥回流比，有机底物浓度"
+      }
+    ],
+    "answer": "选 B．微生物比增殖速度，有机底物浓度\n莫诺方程 μ = μmax·S/(Kₛ + S)。μ 为比增殖速率，S 为限制性底物浓度。当 S = Kₛ 时，μ 为最大值的一半。",
+    "grading": "single",
+    "correct": "B",
+    "note": "",
+    "courseSource": "第 4 章第 41–42 页"
+  },
+  {
+    "id": "bio-choice-7",
+    "source": "biological",
+    "paper": 1,
+    "section": "选择题",
+    "number": 7,
+    "prompt": "指标 BOD₅ 中的“5”指的是（ ）。",
+    "options": [
+      {
+        "key": "A",
+        "text": "5 s"
+      },
+      {
+        "key": "B",
+        "text": "5 min"
+      },
+      {
+        "key": "C",
+        "text": "5 h"
+      },
+      {
+        "key": "D",
+        "text": "5 d"
+      }
+    ],
+    "answer": "选 D．5 d\n下标 5 表示测定周期为 5 天，通常在 20 ℃、避光条件下测定。结果用每升水样消耗的氧量表示。",
+    "grading": "single",
+    "correct": "D",
+    "note": "",
+    "courseSource": "第 1 章第 34 页"
+  },
+  {
+    "id": "bio-choice-8",
+    "source": "biological",
+    "paper": 1,
+    "section": "选择题",
+    "number": 8,
+    "prompt": "生物处理中（ ）过程属于好氧生物过程。",
+    "options": [
+      {
+        "key": "A",
+        "text": "聚磷菌释放磷"
+      },
+      {
+        "key": "B",
+        "text": "水解酸化"
+      },
+      {
+        "key": "C",
+        "text": "硝化"
+      },
+      {
+        "key": "D",
+        "text": "反硝化"
+      }
+    ],
+    "answer": "选 C．硝化\n硝化用氧把氨氮氧化为亚硝酸盐氮和硝酸盐氮。聚磷菌典型释磷阶段为厌氧，常规反硝化在缺氧条件下进行。",
+    "grading": "single",
+    "correct": "C",
+    "note": "",
+    "courseSource": "第 4 章第 73、78、92 页"
+  },
+  {
+    "id": "bio-choice-9",
+    "source": "biological",
+    "paper": 1,
+    "section": "选择题",
+    "number": 9,
+    "prompt": "普通活性污泥法的 BOD 污泥负荷一般控制在（ ）kg BOD₅/(kg MLSS·d) 左右。",
+    "options": [
+      {
+        "key": "A",
+        "text": "0.1"
+      },
+      {
+        "key": "B",
+        "text": "0.3"
+      },
+      {
+        "key": "C",
+        "text": "0.5"
+      },
+      {
+        "key": "D",
+        "text": "1.0"
+      }
+    ],
+    "answer": "选 B．0.3\n课件列出的传统活性污泥法污泥负荷为 0.2～0.4 kg BOD₅/(kg MLSS·d)，四个选项中取中间值 0.3。",
+    "grading": "single",
+    "correct": "B",
+    "note": "",
+    "courseSource": "第 4 章第 106 页"
+  },
+  {
+    "id": "bio-choice-10",
+    "source": "biological",
+    "paper": 1,
+    "section": "选择题",
+    "number": 10,
+    "prompt": "（ ）是一种介于活性污泥法与生物膜法两者之间的生物处理法，并兼有两者的优点。",
+    "options": [
+      {
+        "key": "A",
+        "text": "深井曝气"
+      },
+      {
+        "key": "B",
+        "text": "生物转盘"
+      },
+      {
+        "key": "C",
+        "text": "生物接触氧化法"
+      },
+      {
+        "key": "D",
+        "text": "高负荷生物滤池"
+      }
+    ],
+    "answer": "选 C．生物接触氧化法\n接触氧化池设有浸没填料，微生物以附着生长为主，同时存在悬浮絮体，池底曝气供氧并促进混合。",
+    "grading": "single",
+    "correct": "C",
+    "note": "",
+    "courseSource": "第 5 章第 61–62 页"
+  },
+  {
+    "id": "bio-choice-11",
+    "source": "biological",
+    "paper": 1,
+    "section": "选择题",
+    "number": 11,
+    "prompt": "活性污泥法的营养需求一般应满足 BOD₅∶N∶P =（ ）。",
+    "options": [
+      {
+        "key": "A",
+        "text": "10：5：1"
+      },
+      {
+        "key": "B",
+        "text": "10：2：1"
+      },
+      {
+        "key": "C",
+        "text": "100：10：1"
+      },
+      {
+        "key": "D",
+        "text": "100：5：1"
+      }
+    ],
+    "answer": "选 D．100：5：1\n好氧处理常按每 100 份 BOD₅ 配 5 份氮、1 份磷估算营养需求。BOD₅ 是有机负荷指标，不能直接当作元素碳的质量。",
+    "grading": "single",
+    "correct": "D",
+    "note": "",
+    "courseSource": "第 4 章第 231 页"
+  },
+  {
+    "id": "bio-choice-12",
+    "source": "biological",
+    "paper": 1,
+    "section": "选择题",
+    "number": 12,
+    "prompt": "下列活性污泥法处理工艺中，（ ）工艺是延时曝气活性污泥法。",
+    "options": [
+      {
+        "key": "A",
+        "text": "传统活性污泥法"
+      },
+      {
+        "key": "B",
+        "text": "深井曝气"
+      },
+      {
+        "key": "C",
+        "text": "氧化沟"
+      },
+      {
+        "key": "D",
+        "text": "接触氧化法"
+      }
+    ],
+    "answer": "选 C．氧化沟\n典型氧化沟采用长泥龄、低负荷的延时曝气运行方式。沟内混合液反复循环，剩余污泥相对少。",
+    "grading": "single",
+    "correct": "C",
+    "note": "",
+    "courseSource": "第 4 章第 109、211–212 页"
+  },
+  {
+    "id": "bio-choice-13",
+    "source": "biological",
+    "paper": 1,
+    "section": "选择题",
+    "number": 13,
+    "prompt": "水分在活性污泥中最主要的存在形式为（ ）。",
+    "options": [
+      {
+        "key": "A",
+        "text": "间隙水"
+      },
+      {
+        "key": "B",
+        "text": "毛细管结合水"
+      },
+      {
+        "key": "C",
+        "text": "表面吸附水"
+      },
+      {
+        "key": "D",
+        "text": "内部水"
+      }
+    ],
+    "answer": "选 A．间隙水\n污泥颗粒间的空隙水又称间隙水，占水分的大部分，最容易通过重力浓缩分离。",
+    "grading": "single",
+    "correct": "A",
+    "note": "",
+    "courseSource": "第 9 章第 40、94 页"
+  },
+  {
+    "id": "bio-choice-14",
+    "source": "biological",
+    "paper": 1,
+    "section": "选择题",
+    "number": 14,
+    "prompt": "活性污泥混合液中溶解氧的浓度，一般控制在（ ）mg/L 左右为宜。",
+    "options": [
+      {
+        "key": "A",
+        "text": "1"
+      },
+      {
+        "key": "B",
+        "text": "6"
+      },
+      {
+        "key": "C",
+        "text": "2"
+      },
+      {
+        "key": "D",
+        "text": "8"
+      }
+    ],
+    "answer": "选 C．2\n普通曝气池好氧段末端通常以约 2 mg/L 为控制值，可兼顾供氧需要与曝气电耗。",
+    "grading": "single",
+    "correct": "C",
+    "note": "",
+    "courseSource": "第 4 章第 61、237 页"
+  },
+  {
+    "id": "bio-choice-15",
+    "source": "biological",
+    "paper": 1,
+    "section": "选择题",
+    "number": 15,
+    "prompt": "紧邻生物处理后的沉淀池通常叫做（ ）。",
+    "options": [
+      {
+        "key": "A",
+        "text": "沉砂池"
+      },
+      {
+        "key": "B",
+        "text": "初沉池"
+      },
+      {
+        "key": "C",
+        "text": "二沉池"
+      },
+      {
+        "key": "D",
+        "text": "隔油池"
+      }
+    ],
+    "answer": "选 C．二沉池\n生物处理后要把出水与生物固体分离，这座沉淀池叫二次沉淀池。初沉池位于生物处理之前。",
+    "grading": "single",
+    "correct": "C",
+    "note": "",
+    "courseSource": "第 4 章第 7–8、154 页"
+  },
+  {
+    "id": "bio-choice-16",
+    "source": "biological",
+    "paper": 1,
+    "section": "选择题",
+    "number": 16,
+    "prompt": "生活污水表示有机物含量的指标中最大的是（ ）。",
+    "options": [
+      {
+        "key": "A",
+        "text": "BOD₅"
+      },
+      {
+        "key": "B",
+        "text": "TOD"
+      },
+      {
+        "key": "C",
+        "text": "CODMn"
+      },
+      {
+        "key": "D",
+        "text": "CODCr"
+      }
+    ],
+    "answer": "选 B．TOD\nTOD 表示总需氧量，反映样品中可氧化物质充分氧化的耗氧量。对一般生活污水，其数值通常大于化学氧化法和五日生化法测得的耗氧量。",
+    "grading": "single",
+    "correct": "B",
+    "note": "",
+    "courseSource": "第 1 章第 34–38 页"
+  },
+  {
+    "id": "bio-choice-17",
+    "source": "biological",
+    "paper": 1,
+    "section": "选择题",
+    "number": 17,
+    "prompt": "水处理技术中生物膜法属于（ ）。",
+    "options": [
+      {
+        "key": "A",
+        "text": "物理法"
+      },
+      {
+        "key": "B",
+        "text": "化学法"
+      },
+      {
+        "key": "C",
+        "text": "物理化学法"
+      },
+      {
+        "key": "D",
+        "text": "生物法"
+      }
+    ],
+    "answer": "选 D．生物法\n生物膜法利用附着在载体表面的微生物代谢去除污染物。填料提供附着场所，主要净化机制是生物作用。",
+    "grading": "single",
+    "correct": "D",
+    "note": "",
+    "courseSource": "第 5 章第 9、15 页"
+  },
+  {
+    "id": "bio-choice-18",
+    "source": "biological",
+    "paper": 1,
+    "section": "选择题",
+    "number": 18,
+    "prompt": "下列元素类物质中，水体富营养化的限制因子是（ ）。",
+    "options": [
+      {
+        "key": "A",
+        "text": "氮"
+      },
+      {
+        "key": "B",
+        "text": "磷"
+      },
+      {
+        "key": "C",
+        "text": "钾"
+      },
+      {
+        "key": "D",
+        "text": "钙"
+      }
+    ],
+    "answer": "参考选项 B．磷\n若按常见淡水湖库的情形，优先选磷。题干未限定水体，部分水域受氮限制，另一些可能受到氮、磷共同限制。限制因子要结合水体和季节判断。",
+    "grading": "review",
+    "correct": "B",
+    "note": "",
+    "courseSource": "第 1 章第 40、43 页",
+    "links": [
+      [
+        "美国 EPA · 湖泊和河流中的限制性营养元素",
+        "https://19january2017snapshot.epa.gov/sites/production/files/2015-10/documents/binational_nutrient_management.pdf#page=11"
+      ]
+    ]
+  },
+  {
+    "id": "bio-choice-19",
+    "source": "biological",
+    "paper": 1,
+    "section": "选择题",
+    "number": 19,
+    "prompt": "下列曝气设备属于鼓风曝气的是（ ）。",
+    "options": [
+      {
+        "key": "A",
+        "text": "表面曝气"
+      },
+      {
+        "key": "B",
+        "text": "叶轮曝气"
+      },
+      {
+        "key": "C",
+        "text": "微孔曝气"
+      },
+      {
+        "key": "D",
+        "text": "转刷曝气"
+      }
+    ],
+    "answer": "选 C．微孔曝气\n微孔曝气器把鼓风机送来的空气分散成小气泡。叶轮和转刷等靠机械运动使水与空气接触。",
+    "grading": "single",
+    "correct": "C",
+    "note": "",
+    "courseSource": "第 4 章第 68–69 页"
+  },
+  {
+    "id": "bio-choice-20",
+    "source": "biological",
+    "paper": 1,
+    "section": "选择题",
+    "number": 20,
+    "prompt": "好氧生物处理工艺中，氧化沟中的活性污泥一般处于细菌生长曲线的（ ）。",
+    "options": [
+      {
+        "key": "A",
+        "text": "迟缓期"
+      },
+      {
+        "key": "B",
+        "text": "对数增长期"
+      },
+      {
+        "key": "C",
+        "text": "减速增长期"
+      },
+      {
+        "key": "D",
+        "text": "内源呼吸期"
+      }
+    ],
+    "answer": "选 D．内源呼吸期\n典型延时曝气氧化沟的污泥龄长，食微比低，系统中内源呼吸占较大比重。不同运行方式下，沟内各处的生长状态会有差异。",
+    "grading": "single",
+    "correct": "D",
+    "note": "",
+    "courseSource": "第 4 章第 18、109、211–212 页"
+  },
+  {
+    "id": "bio-choice-21",
+    "source": "biological",
+    "paper": 1,
+    "section": "选择题",
+    "number": 21,
+    "prompt": "可表示曝气池中活性污泥沉降性能的指标是（ ）。",
+    "options": [
+      {
+        "key": "A",
+        "text": "MLSS"
+      },
+      {
+        "key": "B",
+        "text": "MLVSS"
+      },
+      {
+        "key": "C",
+        "text": "SV"
+      },
+      {
+        "key": "D",
+        "text": "COD"
+      }
+    ],
+    "answer": "选 C．SV\nSV 是静置 30 min 后沉淀污泥体积占原混合液体积的百分比，反映沉降表现。MLSS 和 MLVSS 表示浓度，COD 表示化学需氧量。",
+    "grading": "single",
+    "correct": "C",
+    "note": "",
+    "courseSource": "第 4 章第 27–29 页"
+  },
+  {
+    "id": "bio-choice-22",
+    "source": "biological",
+    "paper": 1,
+    "section": "选择题",
+    "number": 22,
+    "prompt": "活性污泥系统中的指示性生物通常指（ ）。",
+    "options": [
+      {
+        "key": "A",
+        "text": "细菌"
+      },
+      {
+        "key": "B",
+        "text": "原生动物"
+      },
+      {
+        "key": "C",
+        "text": "真菌"
+      },
+      {
+        "key": "D",
+        "text": "藻类"
+      }
+    ],
+    "answer": "选 B．原生动物\n原生动物的种类和数量随处理状态而变，常用作镜检指标。轮虫等后生动物也有指示作用，但不在选项中。",
+    "grading": "single",
+    "correct": "B",
+    "note": "",
+    "courseSource": "第 4 章第 12–13 页"
+  },
+  {
+    "id": "bio-choice-23",
+    "source": "biological",
+    "paper": 1,
+    "section": "选择题",
+    "number": 23,
+    "prompt": "污泥浓缩池只能去除污泥中的（ ）。",
+    "options": [
+      {
+        "key": "A",
+        "text": "间隙水"
+      },
+      {
+        "key": "B",
+        "text": "毛细管结合水"
+      },
+      {
+        "key": "C",
+        "text": "表面吸附水"
+      },
+      {
+        "key": "D",
+        "text": "内部水"
+      }
+    ],
+    "answer": "选 A．间隙水\n重力浓缩主要靠颗粒沉降排出间隙水。毛细管水和结合更紧的水分要通过进一步脱水等方式去除。",
+    "grading": "single",
+    "correct": "A",
+    "note": "",
+    "courseSource": "第 9 章第 40、94 页"
+  },
+  {
+    "id": "bio-choice-24",
+    "source": "biological",
+    "paper": 1,
+    "section": "选择题",
+    "number": 24,
+    "prompt": "敞开式水体中饱和溶解氧浓度随（ ）的升高而增加。",
+    "options": [
+      {
+        "key": "A",
+        "text": "大气压力"
+      },
+      {
+        "key": "B",
+        "text": "水温"
+      },
+      {
+        "key": "C",
+        "text": "水的含盐量"
+      },
+      {
+        "key": "D",
+        "text": "水中的溶解氧浓度"
+      }
+    ],
+    "answer": "选 A．大气压力\n其他条件相同时，大气压力上升使氧分压升高，饱和溶解氧随之增加。升温和盐度增加通常会降低氧的溶解度。",
+    "grading": "single",
+    "correct": "A",
+    "note": "",
+    "courseSource": "第 4 章第 61–62 页"
+  },
+  {
+    "id": "bio-choice-25",
+    "source": "biological",
+    "paper": 1,
+    "section": "选择题",
+    "number": 25,
+    "prompt": "当 SVI=（ ）时曝气池可能发生了污泥膨胀现象。",
+    "options": [
+      {
+        "key": "A",
+        "text": "50"
+      },
+      {
+        "key": "B",
+        "text": "80"
+      },
+      {
+        "key": "C",
+        "text": "100"
+      },
+      {
+        "key": "D",
+        "text": "200"
+      }
+    ],
+    "answer": "选 D．200\n城市污水的 SVI 常为 70～100 mL/g，超过 150 mL/g 要警惕膨胀。200 mL/g 表明相同质量的污泥沉后占据较大体积。",
+    "grading": "single",
+    "correct": "D",
+    "note": "",
+    "courseSource": "第 4 章第 29 页"
+  },
+  {
+    "id": "bio-choice-26",
+    "source": "biological",
+    "paper": 1,
+    "section": "选择题",
+    "number": 26,
+    "prompt": "高负荷生物滤池的（ ）高于普通生物滤池。",
+    "options": [
+      {
+        "key": "A",
+        "text": "水力停留时间"
+      },
+      {
+        "key": "B",
+        "text": "进水 BOD"
+      },
+      {
+        "key": "C",
+        "text": "BOD 容积负荷"
+      },
+      {
+        "key": "D",
+        "text": "出水 BOD"
+      }
+    ],
+    "answer": "参考选项 C．BOD 容积负荷\n高负荷滤池提高的是单位滤料体积每日承受的 BOD 负荷。课件也提到该类滤池的去除率常较低，同进水时出水 BOD 可能偏高，但受具体工况影响，单选以 C 最合适。",
+    "grading": "review",
+    "correct": "C",
+    "note": "",
+    "courseSource": "第 5 章第 48–50 页"
+  },
+  {
+    "id": "bio-choice-27",
+    "source": "biological",
+    "paper": 1,
+    "section": "选择题",
+    "number": 27,
+    "prompt": "下列组合工艺最合理的是（ ）。",
+    "options": [
+      {
+        "key": "A",
+        "text": "曝气生物滤池→二沉池"
+      },
+      {
+        "key": "B",
+        "text": "推流曝气池→二沉池"
+      },
+      {
+        "key": "C",
+        "text": "SBR→二沉池"
+      },
+      {
+        "key": "D",
+        "text": "交替氧化沟→二沉池"
+      }
+    ],
+    "answer": "选 B．推流曝气池→二沉池\n推流曝气池排出含大量悬浮污泥的混合液，通常接二沉池进行泥水分离。常规 SBR 自带沉淀时段，曝气生物滤池有截留功能，部分交替式氧化沟可在沟内沉淀。",
+    "grading": "single",
+    "correct": "B",
+    "note": "",
+    "courseSource": "第 4 章第 106、119、154 页"
+  },
+  {
+    "id": "bio-choice-28",
+    "source": "biological",
+    "paper": 1,
+    "section": "选择题",
+    "number": 28,
+    "prompt": "生物膜的好氧层厚度一般为（ ）。",
+    "options": [
+      {
+        "key": "A",
+        "text": "1 mm"
+      },
+      {
+        "key": "B",
+        "text": "2 mm"
+      },
+      {
+        "key": "C",
+        "text": "3 mm"
+      },
+      {
+        "key": "D",
+        "text": "5 mm"
+      }
+    ],
+    "answer": "选 B．2 mm\n按课件的典型生物膜剖面，好氧层约厚 2 mm。有机物与氧的扩散、反应速率会改变实际好氧层厚度。",
+    "grading": "single",
+    "correct": "B",
+    "note": "",
+    "courseSource": "第 5 章第 12、36 页"
+  },
+  {
+    "id": "bio-choice-29",
+    "source": "biological",
+    "paper": 1,
+    "section": "选择题",
+    "number": 29,
+    "prompt": "高负荷生物滤池的布水装置多使用（ ）。",
+    "options": [
+      {
+        "key": "A",
+        "text": "固定式喷嘴"
+      },
+      {
+        "key": "B",
+        "text": "脉冲布水装置"
+      },
+      {
+        "key": "C",
+        "text": "旋转布水器"
+      },
+      {
+        "key": "D",
+        "text": "淹没式潜孔布水"
+      }
+    ],
+    "answer": "选 C．旋转布水器\n旋转布水器能在较大的水力负荷下连续扫过池面，较均匀地向滤床分配污水与回流水。",
+    "grading": "single",
+    "correct": "C",
+    "note": "",
+    "courseSource": "第 5 章第 50 页"
+  },
+  {
+    "id": "bio-choice-30",
+    "source": "biological",
+    "paper": 1,
+    "section": "选择题",
+    "number": 30,
+    "prompt": "城市污水采用生物膜法时，20 ℃条件下生物膜从形成到成熟大致需要（ ）天。",
+    "options": [
+      {
+        "key": "A",
+        "text": "15"
+      },
+      {
+        "key": "B",
+        "text": "20"
+      },
+      {
+        "key": "C",
+        "text": "30"
+      },
+      {
+        "key": "D",
+        "text": "60"
+      }
+    ],
+    "answer": "选 C．30\n按城市污水、20 ℃ 这一教材例子，从开始挂膜到成熟约需 30 天。水温、负荷和载体都会改变实际所需时间。",
+    "grading": "single",
+    "correct": "C",
+    "note": "",
+    "courseSource": "第 5 章第 9、12 页"
+  },
+  {
+    "id": "bio-choice-31",
+    "source": "biological",
+    "paper": 1,
+    "section": "选择题",
+    "number": 31,
+    "prompt": "关于生物膜，正确的说法是（ ）。",
+    "options": [
+      {
+        "key": "A",
+        "text": "生物膜由好氧层和附着水层构成"
+      },
+      {
+        "key": "B",
+        "text": "生物膜是高度疏水性物质"
+      },
+      {
+        "key": "C",
+        "text": "生物膜上附着高度密集的微生物"
+      },
+      {
+        "key": "D",
+        "text": "有机物降解主要在附着水层中进行"
+      }
+    ],
+    "answer": "选 C．生物膜上附着高度密集的微生物\n生物膜亲水，内部聚集大量微生物。附着水层位于膜外，物质经它传入膜内后才主要由微生物降解。",
+    "grading": "single",
+    "correct": "C",
+    "note": "",
+    "courseSource": "第 5 章第 9、12、15 页"
+  },
+  {
+    "id": "bio-choice-32",
+    "source": "biological",
+    "paper": 1,
+    "section": "选择题",
+    "number": 32,
+    "prompt": "下列沉淀池中，不宜作为活性污泥法系统中二沉池的是（ ）。",
+    "options": [
+      {
+        "key": "A",
+        "text": "平流沉淀池"
+      },
+      {
+        "key": "B",
+        "text": "竖流沉淀池"
+      },
+      {
+        "key": "C",
+        "text": "辐流沉淀池"
+      },
+      {
+        "key": "D",
+        "text": "斜板（管）沉淀池"
+      }
+    ],
+    "answer": "选 D．斜板（管）沉淀池\n活性污泥浓度高，絮体黏附性强，斜板或斜管间容易积泥、堵塞，且二沉池还要浓缩污泥。常规选型中优先考虑其他三类池型。",
+    "grading": "single",
+    "correct": "D",
+    "note": "",
+    "courseSource": "第 4 章第 154–156 页"
+  },
+  {
+    "id": "bio-choice-33",
+    "source": "biological",
+    "paper": 1,
+    "section": "选择题",
+    "number": 33,
+    "prompt": "F/M 是有机物量与活性污泥量的比值，它是活性污泥处理系统设计运行一项非常重要的参数。在工程应用上，F/M 值是以（ ）表示的。",
+    "options": [
+      {
+        "key": "A",
+        "text": "BOD－污泥负荷（Ns）"
+      },
+      {
+        "key": "B",
+        "text": "BOD-容积负荷（Nv）"
+      },
+      {
+        "key": "C",
+        "text": "BOD－面积负荷"
+      },
+      {
+        "key": "D",
+        "text": "BOD－水力负荷"
+      }
+    ],
+    "answer": "选 A．BOD－污泥负荷（Ns）\nF 为每日进入系统的有机物质量，M 为池内污泥质量。采用 BOD₅ 和 MLSS 表示时，F/M = QS₀/(VX)，即 BOD 污泥负荷。",
+    "grading": "single",
+    "correct": "A",
+    "note": "",
+    "courseSource": "第 4 章第 17、32–33 页"
+  },
+  {
+    "id": "bio-choice-34",
+    "source": "biological",
+    "paper": 1,
+    "section": "选择题",
+    "number": 34,
+    "prompt": "在不考虑脱氮除磷时，下列污水处理流程中正确的是（ ）。",
+    "options": [
+      {
+        "key": "A",
+        "text": "城市污水→格栅→沉砂池→氧化沟→二沉池→消毒→处理出水"
+      },
+      {
+        "key": "B",
+        "text": "污水→格栅→沉砂池→SBR→二沉池→消毒→处理出水"
+      },
+      {
+        "key": "C",
+        "text": "剩余污泥→预处理→浓缩池→机械脱水→污泥外运"
+      },
+      {
+        "key": "D",
+        "text": "城市污水→格栅→初沉池→曝气池→处理出水"
+      }
+    ],
+    "answer": "选 A．城市污水→格栅→沉砂池→氧化沟→二沉池→消毒→处理出水\n格栅和沉砂池先去除杂物与砂粒，氧化沟降解有机物，二沉池分离污泥，最后消毒。B 的常规 SBR 后重复设二沉池，C 只列污泥处理，D 缺少曝气后的泥水分离。",
+    "grading": "single",
+    "correct": "A",
+    "note": "",
+    "courseSource": "第 1 章第 60 页，第 4 章第 119、154、212 页"
+  },
+  {
+    "id": "bio-choice-35",
+    "source": "biological",
+    "paper": 1,
+    "section": "选择题",
+    "number": 35,
+    "prompt": "与传统活性污泥系统相比，吸附－再生活性污泥系统具有（ ）特点。",
+    "options": [
+      {
+        "key": "A",
+        "text": "吸附池与再生池容积之和高于传统活性污泥法时的曝气池容量"
+      },
+      {
+        "key": "B",
+        "text": "处理效果高于传统活性污泥法"
+      },
+      {
+        "key": "C",
+        "text": "适宜于处理溶解性有机物含量较高的污水"
+      },
+      {
+        "key": "D",
+        "text": "对水质、水量的冲击负荷承受能力较高"
+      }
+    ],
+    "answer": "选 D．对水质、水量的冲击负荷承受能力较高\n污水先与污泥短时接触，回流污泥再单独曝气恢复吸附能力。再生池保留的污泥可缓冲进水冲击。该法更适于悬浮、胶体有机物占比较高的污水。",
+    "grading": "single",
+    "correct": "D",
+    "note": "",
+    "courseSource": "第 4 章第 110–111 页"
+  },
+  {
+    "id": "bio-choice-36",
+    "source": "biological",
+    "paper": 1,
+    "section": "选择题",
+    "number": 36,
+    "prompt": "可以用来判断污水在进行生物处理时氮营养是否充足的指标是（ ）。",
+    "options": [
+      {
+        "key": "A",
+        "text": "总氮"
+      },
+      {
+        "key": "B",
+        "text": "氨氮"
+      },
+      {
+        "key": "C",
+        "text": "凯氏氮"
+      },
+      {
+        "key": "D",
+        "text": "有机氮"
+      }
+    ],
+    "answer": "选 C．凯氏氮\n凯氏氮包括有机氮与氨氮，常用于估计原水能够提供的氮营养。总氮还包括亚硝酸盐氮、硝酸盐氮。实际核算还须考虑有机氮能否被利用。",
+    "grading": "single",
+    "correct": "C",
+    "note": "",
+    "courseSource": "第 1 章第 40 页，第 4 章第 231 页"
+  },
+  {
+    "id": "bio-choice-37",
+    "source": "biological",
+    "paper": 1,
+    "section": "选择题",
+    "number": 37,
+    "prompt": "生物法处理污水时，SO₄²⁻ 的极限允许浓度要求不超过（ ）。",
+    "options": [
+      {
+        "key": "A",
+        "text": "1000 mg/L"
+      },
+      {
+        "key": "B",
+        "text": "2000 mg/L"
+      },
+      {
+        "key": "C",
+        "text": "4000 mg/L"
+      },
+      {
+        "key": "D",
+        "text": "5000 mg/L"
+      }
+    ],
+    "answer": "题目条件不足，无法唯一确定。\n课件中 4 000 mg/L 对应的是氯离子 Cl⁻，不能据此把 C 当作硫酸根 SO₄²⁻ 的通用限值。硫酸盐在厌氧条件下还可能还原成硫化物，影响取决于处理工艺、有机物浓度和水质。若题干原意为氯离子，按该页才选 C。",
+    "grading": "review",
+    "correct": "",
+    "note": "",
+    "courseSource": "第 1 章第 40 页，第 3 章第 20–22 页"
+  },
+  {
+    "id": "bio-choice-38",
+    "source": "biological",
+    "paper": 1,
+    "section": "选择题",
+    "number": 38,
+    "prompt": "当 F/M 很高时，活性污泥微生物将可能处于（ ）。",
+    "options": [
+      {
+        "key": "A",
+        "text": "对数增长期"
+      },
+      {
+        "key": "B",
+        "text": "适应期"
+      },
+      {
+        "key": "C",
+        "text": "减速增长期"
+      },
+      {
+        "key": "D",
+        "text": "内源呼吸期"
+      }
+    ],
+    "answer": "选 A．对数增长期\nF/M 高表示每单位微生物可获得的底物多。在氧和其他条件适宜时，微生物可进入快速的对数增长期。",
+    "grading": "single",
+    "correct": "A",
+    "note": "",
+    "courseSource": "第 4 章第 17–18 页"
+  },
+  {
+    "id": "bio-choice-39",
+    "source": "biological",
+    "paper": 1,
+    "section": "选择题",
+    "number": 39,
+    "prompt": "为不产生短流，推流曝气池的长宽比应大于等于（ ）。",
+    "options": [
+      {
+        "key": "A",
+        "text": "5～10"
+      },
+      {
+        "key": "B",
+        "text": "3～4"
+      },
+      {
+        "key": "C",
+        "text": "1～2"
+      },
+      {
+        "key": "D",
+        "text": "15～20"
+      }
+    ],
+    "answer": "选 A．5～10\n推流式曝气池应避免进出水短路。课件给出单廊道长宽比 L/B = 5～10。这里的 5～10 是常用设计范围。",
+    "grading": "single",
+    "correct": "A",
+    "note": "",
+    "courseSource": "第 4 章第 131 页"
+  },
+  {
+    "id": "bio-choice-40",
+    "source": "biological",
+    "paper": 1,
+    "section": "选择题",
+    "number": 40,
+    "prompt": "（ ）是一种污水、污泥的综合处理工艺，剩余污泥量少而且稳定。",
+    "options": [
+      {
+        "key": "A",
+        "text": "SBR 法"
+      },
+      {
+        "key": "B",
+        "text": "AB 法"
+      },
+      {
+        "key": "C",
+        "text": "延时曝气法"
+      },
+      {
+        "key": "D",
+        "text": "完全混合活性污泥法"
+      }
+    ],
+    "answer": "选 C．延时曝气法\n延时曝气的污泥龄长，部分生物固体在池中经内源呼吸得到稳定，因而能同时处理污水并减少剩余污泥。",
+    "grading": "single",
+    "correct": "C",
+    "note": "",
+    "courseSource": "第 4 章第 18、109 页"
+  },
+  {
+    "id": "bio-choice-41",
+    "source": "biological",
+    "paper": 1,
+    "section": "选择题",
+    "number": 41,
+    "prompt": "在活性污泥处理系统中，净化污水的第一承担者，也是主要承担者是（ ）。",
+    "options": [
+      {
+        "key": "A",
+        "text": "细菌"
+      },
+      {
+        "key": "B",
+        "text": "病毒"
+      },
+      {
+        "key": "C",
+        "text": "原生动物"
+      },
+      {
+        "key": "D",
+        "text": "微型后生动物"
+      }
+    ],
+    "answer": "选 A．细菌\n细菌直接吸收、分解有机物，并形成具有吸附和沉降能力的菌胶团。原生动物等主要通过摄食参与净化。",
+    "grading": "single",
+    "correct": "A",
+    "note": "",
+    "courseSource": "第 4 章第 11、20 页"
+  },
+  {
+    "id": "bio-choice-42",
+    "source": "biological",
+    "paper": 1,
+    "section": "选择题",
+    "number": 42,
+    "prompt": "污水中的含氮化合物有（ ）种。",
+    "options": [
+      {
+        "key": "A",
+        "text": "2"
+      },
+      {
+        "key": "B",
+        "text": "3"
+      },
+      {
+        "key": "C",
+        "text": "4"
+      },
+      {
+        "key": "D",
+        "text": "5"
+      }
+    ],
+    "answer": "选 C．4\n常规水质分析把氮分为有机氮、氨氮、亚硝酸盐氮和硝酸盐氮四类。总氮、凯氏氮是这些形态的合计指标。",
+    "grading": "single",
+    "correct": "C",
+    "note": "",
+    "courseSource": "第 1 章第 40 页，第 4 章第 70 页"
+  },
+  {
+    "id": "bio-choice-43",
+    "source": "biological",
+    "paper": 1,
+    "section": "选择题",
+    "number": 43,
+    "prompt": "当大量活性污泥微生物进行自身氧化时，应处于（ ）。",
+    "options": [
+      {
+        "key": "A",
+        "text": "对数增长期"
+      },
+      {
+        "key": "B",
+        "text": "适应期"
+      },
+      {
+        "key": "C",
+        "text": "减速增长期"
+      },
+      {
+        "key": "D",
+        "text": "内源呼吸期"
+      }
+    ],
+    "answer": "选 D．内源呼吸期\n外来有机物接近耗尽时，细胞依靠自身储备和细胞物质氧化供能，衰减作用变得明显。",
+    "grading": "single",
+    "correct": "D",
+    "note": "",
+    "courseSource": "第 4 章第 18、25–26 页"
+  },
+  {
+    "id": "bio-choice-44",
+    "source": "biological",
+    "paper": 1,
+    "section": "选择题",
+    "number": 44,
+    "prompt": "曝气池混合液污泥浓度为 200～400 mg/L，BOD 污泥负荷为 1.5～3.0 kg BOD₅/(kg MLVSS·d)。这种参数的活性污泥法属于（ ）。",
+    "options": [
+      {
+        "key": "A",
+        "text": "普通活性污泥法"
+      },
+      {
+        "key": "B",
+        "text": "延时曝气活性污泥法"
+      },
+      {
+        "key": "C",
+        "text": "高负荷活性污泥法"
+      },
+      {
+        "key": "D",
+        "text": "AB 法"
+      }
+    ],
+    "answer": "参考选项 C．高负荷活性污泥法\n按 1.5～3.0 的高食微比和练习二填空第 21 题的同一组条件，应答高负荷活性污泥法。题给 200～400 mg/L 明显低于课件所述常规混合液浓度，且负荷以 MLVSS 为基准，不能当作通用设计参数。",
+    "grading": "review",
+    "correct": "C",
+    "note": "",
+    "courseSource": "第 4 章第 17、27、32、106 页"
+  },
+  {
+    "id": "bio-choice-45",
+    "source": "biological",
+    "paper": 1,
+    "section": "选择题",
+    "number": 45,
+    "prompt": "2007 年太湖蓝藻暴发，下列说法正确的是（ ）。",
+    "options": [
+      {
+        "key": "A",
+        "text": "太湖水体里总氮和总磷含量较高引起蓝藻暴发。"
+      },
+      {
+        "key": "B",
+        "text": "仅仅是由于太湖水体里总氮较高引起的。"
+      },
+      {
+        "key": "C",
+        "text": "这种现象称为海洋赤潮。"
+      },
+      {
+        "key": "D",
+        "text": "蓝藻暴发时，水体呈蓝色。"
+      }
+    ],
+    "answer": "选 A．太湖水体里总氮和总磷含量较高引起蓝藻暴发。\n四项中 A 最符合题意。氮、磷富集为蓝藻水华提供营养条件，水温、光照、风和水动力也影响暴发。太湖的现象称淡水水华，水色未必是蓝色。",
+    "grading": "single",
+    "correct": "A",
+    "note": "",
+    "courseSource": "第 1 章第 40、43 页",
+    "links": [
+      [
+        "中科院南京地理与湖泊研究所 · 太湖水华的气象和营养盐因素",
+        "https://niglas.cas.cn/xwdt_1_1/yjjz/202005/t20200507_5575505.html"
+      ]
+    ]
+  },
+  {
+    "id": "bio-choice-46",
+    "source": "biological",
+    "paper": 1,
+    "section": "选择题",
+    "number": 46,
+    "prompt": "水体自净的主要原因是（ ）。",
+    "options": [
+      {
+        "key": "A",
+        "text": "物理作用"
+      },
+      {
+        "key": "B",
+        "text": "化学作用"
+      },
+      {
+        "key": "C",
+        "text": "物理化学作用"
+      },
+      {
+        "key": "D",
+        "text": "生物作用"
+      }
+    ],
+    "answer": "选 D．生物作用\n以可生物降解有机物为例，微生物代谢能把有机物转化、分解，是水体自净的重要机制。稀释、沉降等过程也有贡献。",
+    "grading": "single",
+    "correct": "D",
+    "note": "",
+    "courseSource": "第 4 章第 3–5 页"
+  },
+  {
+    "id": "bio-choice-47",
+    "source": "biological",
+    "paper": 1,
+    "section": "选择题",
+    "number": 47,
+    "prompt": "下列污水处理工艺中，属于生物膜法的是（ ）。",
+    "options": [
+      {
+        "key": "A",
+        "text": "氧化沟"
+      },
+      {
+        "key": "B",
+        "text": "生物接触氧化法"
+      },
+      {
+        "key": "C",
+        "text": "AB 法"
+      },
+      {
+        "key": "D",
+        "text": "膜生物反应器"
+      }
+    ],
+    "answer": "选 B．生物接触氧化法\n生物接触氧化依靠载体上的生物膜净化水。常规 MBR 中的膜承担泥水分离，名称中有“膜”不等于生物膜法。原卷后两项均标为 D，此处依次标为 C、D。",
+    "grading": "single",
+    "correct": "B",
+    "note": "",
+    "courseSource": "第 5 章第 61–62 页，第 4 章第 126–127 页"
+  },
+  {
+    "id": "bio-choice-48",
+    "source": "biological",
+    "paper": 1,
+    "section": "选择题",
+    "number": 48,
+    "prompt": "一般活性污泥法采用活性污泥的工作阶段为（ ）。",
+    "options": [
+      {
+        "key": "A",
+        "text": "对数增长阶段"
+      },
+      {
+        "key": "B",
+        "text": "减速增长阶段"
+      },
+      {
+        "key": "C",
+        "text": "内源呼吸阶段"
+      },
+      {
+        "key": "D",
+        "text": "适应阶段"
+      }
+    ],
+    "answer": "选 B．减速增长阶段\n减速增长阶段的污泥仍有较强活性，絮凝和沉降性能较好，常用作普通活性污泥法的代表工作阶段。推流池沿程可出现不同阶段。",
+    "grading": "single",
+    "correct": "B",
+    "note": "",
+    "courseSource": "第 4 章第 17–19、106 页"
+  },
+  {
+    "id": "bio-choice-49",
+    "source": "biological",
+    "paper": 1,
+    "section": "选择题",
+    "number": 49,
+    "prompt": "在时间和空间上均有部分活性污泥处于内源呼吸状态的活性污泥法是（ ）。",
+    "options": [
+      {
+        "key": "A",
+        "text": "渐减曝气"
+      },
+      {
+        "key": "B",
+        "text": "分布曝气"
+      },
+      {
+        "key": "C",
+        "text": "深层曝气"
+      },
+      {
+        "key": "D",
+        "text": "延时曝气"
+      }
+    ],
+    "answer": "选 D．延时曝气\n延时曝气通过长时间、低负荷运行，使相当一部分污泥长期处在底物不足的环境，内源呼吸明显。渐减曝气和分段进水主要调节沿程供需关系。",
+    "grading": "single",
+    "correct": "D",
+    "note": "",
+    "courseSource": "第 4 章第 18、109 页"
+  },
+  {
+    "id": "bio-choice-50",
+    "source": "biological",
+    "paper": 1,
+    "section": "选择题",
+    "number": 50,
+    "prompt": "下列情况中，易发生污泥膨胀的是（ ）。",
+    "options": [
+      {
+        "key": "A",
+        "text": "氧化沟"
+      },
+      {
+        "key": "B",
+        "text": "推流式曝气池"
+      },
+      {
+        "key": "C",
+        "text": "间歇运行的曝气池"
+      },
+      {
+        "key": "D",
+        "text": "完全混合的活性污泥法"
+      }
+    ],
+    "answer": "选 D．完全混合的活性污泥法\n完全混合池内底物浓度较均匀且偏低，部分丝状菌竞争占优，容易引起膨胀。推流或间歇进水可形成较高的局部底物浓度。",
+    "grading": "single",
+    "correct": "D",
+    "note": "",
+    "courseSource": "第 4 章第 114、242、245 页"
+  },
+  {
+    "id": "bio-choice-51",
+    "source": "biological",
+    "paper": 1,
+    "section": "选择题",
+    "number": 51,
+    "prompt": "下列环境条件中适合反硝化反应的是（ ）。",
+    "options": [
+      {
+        "key": "A",
+        "text": "DO 大于 1 mg/L，BOD₅ 在 15～20 mg/L 以下"
+      },
+      {
+        "key": "B",
+        "text": "BOD₅ 在 15～20 mg/L 以下，污泥龄大于 10 天"
+      },
+      {
+        "key": "C",
+        "text": "污泥龄大于 10 天，DO 小于 0.5 mg/L"
+      },
+      {
+        "key": "D",
+        "text": "反应体系中存在高浓度的氨氮"
+      }
+    ],
+    "answer": "选 C．污泥龄大于 10 天，DO 小于 0.5 mg/L\n关键条件是缺氧，DO 低于 0.5 mg/L 有利于反硝化。较长泥龄有助于前段硝化、提供硝态氮。反硝化本身还需要适当的电子供体，泥龄大于 10 天并非普遍必要条件。",
+    "grading": "single",
+    "correct": "C",
+    "note": "",
+    "courseSource": "第 4 章第 77–80 页"
+  },
+  {
+    "id": "bio-choice-52",
+    "source": "biological",
+    "paper": 1,
+    "section": "选择题",
+    "number": 52,
+    "prompt": "选择水处理工艺流程时，应考虑的主要因素是（ ）。",
+    "options": [
+      {
+        "key": "A",
+        "text": "人员配置"
+      },
+      {
+        "key": "B",
+        "text": "水质水量"
+      },
+      {
+        "key": "C",
+        "text": "大中城市"
+      },
+      {
+        "key": "D",
+        "text": "应用最新的研究成果"
+      }
+    ],
+    "answer": "选 B．水质水量\n原水水质决定要去除哪些污染物，水量及波动决定处理规模和负荷。选流程还要结合出水要求、场地与经济性。",
+    "grading": "single",
+    "correct": "B",
+    "note": "",
+    "courseSource": "第 1 章第 28–29、60 页"
+  },
+  {
+    "id": "bio-choice-53",
+    "source": "biological",
+    "paper": 1,
+    "section": "选择题",
+    "number": 53,
+    "prompt": "延时曝气活性污泥法的主要特点之一是剩余污泥量（ ）。",
+    "options": [
+      {
+        "key": "A",
+        "text": "多且不稳定"
+      },
+      {
+        "key": "B",
+        "text": "多且稳定"
+      },
+      {
+        "key": "C",
+        "text": "少且稳定"
+      },
+      {
+        "key": "D",
+        "text": "少且不稳定"
+      }
+    ],
+    "answer": "选 C．少且稳定\n延时曝气降低了净产泥量，污泥中易分解的有机物进一步被氧化，因而剩余污泥较少、较稳定。",
+    "grading": "single",
+    "correct": "C",
+    "note": "",
+    "courseSource": "第 4 章第 18、109 页"
+  },
+  {
+    "id": "bio-choice-54",
+    "source": "biological",
+    "paper": 1,
+    "section": "选择题",
+    "number": 54,
+    "prompt": "在活性污泥法中，会引发污泥膨胀现象的是（ ）。",
+    "options": [
+      {
+        "key": "A",
+        "text": "丝状菌大量增殖"
+      },
+      {
+        "key": "B",
+        "text": "霉菌大量增殖"
+      },
+      {
+        "key": "C",
+        "text": "原生动物增多"
+      },
+      {
+        "key": "D",
+        "text": "后生动物增多"
+      }
+    ],
+    "answer": "选 A．丝状菌大量增殖\n丝状菌过度生长会使絮体疏松、难以压实，形成典型丝状菌膨胀。适量丝状菌在正常絮体中也能起骨架作用。",
+    "grading": "single",
+    "correct": "A",
+    "note": "",
+    "courseSource": "第 4 章第 241–243 页"
+  },
+  {
+    "id": "bio-choice-55",
+    "source": "biological",
+    "paper": 1,
+    "section": "选择题",
+    "number": 55,
+    "prompt": "对于生活污水处理厂，SVI 的常见范围为（ ）mL/g。",
+    "options": [
+      {
+        "key": "A",
+        "text": "30～50"
+      },
+      {
+        "key": "B",
+        "text": "50～70"
+      },
+      {
+        "key": "C",
+        "text": "70～100"
+      },
+      {
+        "key": "D",
+        "text": "100～200"
+      }
+    ],
+    "answer": "选 C．70～100\n生活污水活性污泥的 SVI 常取 70～100 mL/g。SVI 过大要检查沉降和浓缩性能，过小也可能提示无机组分偏多。",
+    "grading": "single",
+    "correct": "C",
+    "note": "",
+    "courseSource": "第 4 章第 29 页"
+  },
+  {
+    "id": "bio-choice-56",
+    "source": "biological",
+    "paper": 1,
+    "section": "选择题",
+    "number": 56,
+    "prompt": "当前广泛用于活性污泥系统的两大类空气扩散装置为（ ）。",
+    "options": [
+      {
+        "key": "A",
+        "text": "鼓风曝气，射流曝气"
+      },
+      {
+        "key": "B",
+        "text": "鼓风曝气，延时曝气"
+      },
+      {
+        "key": "C",
+        "text": "鼓风曝气，机械曝气"
+      },
+      {
+        "key": "D",
+        "text": "射流曝气，机械曝气"
+      }
+    ],
+    "answer": "参考选项 C．鼓风曝气，机械曝气\n按选项，题意是问两类基本曝气方式，即鼓风曝气和机械曝气。严格说，空气扩散装置是鼓风曝气中的部件，如微孔盘、穿孔管，题干混用了两个概念。",
+    "grading": "review",
+    "correct": "C",
+    "note": "",
+    "courseSource": "第 4 章第 67–69 页"
+  },
+  {
+    "id": "bio-choice-57",
+    "source": "biological",
+    "paper": 1,
+    "section": "选择题",
+    "number": 57,
+    "prompt": "废水好氧生物处理中，为安全计，一般将活性污泥处理的最高与最低的温度值分别控制在（ ）。",
+    "options": [
+      {
+        "key": "A",
+        "text": "20 ℃，10 ℃"
+      },
+      {
+        "key": "B",
+        "text": "30 ℃，10 ℃"
+      },
+      {
+        "key": "C",
+        "text": "30 ℃，15 ℃"
+      },
+      {
+        "key": "D",
+        "text": "35 ℃，15 ℃"
+      }
+    ],
+    "answer": "参考选项 C．30 ℃，15 ℃\n按本课程给出的嗜温菌适宜水温 15～30 ℃，题目要求先写最高再写最低，故选 C。若按部分资料的 15～35 ℃ 运行控制范围则对应 D。适宜温度和能维持运行的极限温度有区别。",
+    "grading": "review",
+    "correct": "C",
+    "note": "",
+    "courseSource": "第 4 章第 239 页"
+  },
+  {
+    "id": "bio-choice-58",
+    "source": "biological",
+    "paper": 1,
+    "section": "选择题",
+    "number": 58,
+    "prompt": "在活性污泥系统中，二次沉淀池的作用是（ ）。",
+    "options": [
+      {
+        "key": "A",
+        "text": "泥水分离"
+      },
+      {
+        "key": "B",
+        "text": "回流活性污泥"
+      },
+      {
+        "key": "C",
+        "text": "泥水分离和回流活性污泥"
+      },
+      {
+        "key": "D",
+        "text": "降解有机物"
+      }
+    ],
+    "answer": "选 C．泥水分离和回流活性污泥\n二沉池完成泥水分离、浓缩和暂存污泥，池底污泥一部分经回流系统送回曝气池，其余作为剩余污泥排出。C 最完整。",
+    "grading": "single",
+    "correct": "C",
+    "note": "",
+    "courseSource": "第 4 章第 148、154 页"
+  },
+  {
+    "id": "bio-choice-59",
+    "source": "biological",
+    "paper": 1,
+    "section": "选择题",
+    "number": 59,
+    "prompt": "处于微生物内源呼吸期运行的活性污泥运行工艺有（ ）。",
+    "options": [
+      {
+        "key": "A",
+        "text": "传统活性污泥处理系统"
+      },
+      {
+        "key": "B",
+        "text": "延时曝气活性污泥系统"
+      },
+      {
+        "key": "C",
+        "text": "高负荷活性污泥系统"
+      },
+      {
+        "key": "D",
+        "text": "完全混合活性污泥系统"
+      }
+    ],
+    "answer": "选 B．延时曝气活性污泥系统\n延时曝气系统供给单位污泥的外部有机物少，典型工作阶段是内源呼吸期。高负荷系统的生长阶段正好相反。",
+    "grading": "single",
+    "correct": "B",
+    "note": "",
+    "courseSource": "第 4 章第 18、109 页"
+  },
+  {
+    "id": "bio-choice-60",
+    "source": "biological",
+    "paper": 1,
+    "section": "选择题",
+    "number": 60,
+    "prompt": "在正常情况下，活性污泥呈现的颜色为（ ）。",
+    "options": [
+      {
+        "key": "A",
+        "text": "黄褐色"
+      },
+      {
+        "key": "B",
+        "text": "黑褐色"
+      },
+      {
+        "key": "C",
+        "text": "红褐色"
+      },
+      {
+        "key": "D",
+        "text": "紫褐色"
+      }
+    ],
+    "answer": "选 A．黄褐色\n正常处理城市污水的活性污泥多呈黄褐色絮状。污泥异常发黑时需结合溶解氧和气味判断有无腐化。",
+    "grading": "single",
+    "correct": "A",
+    "note": "",
+    "courseSource": "第 4 章第 10 页"
+  },
+  {
+    "id": "bio-choice-61",
+    "source": "biological",
+    "paper": 1,
+    "section": "选择题",
+    "number": 61,
+    "prompt": "处理水质良好时出现钟虫、等枝虫、独缩虫、聚缩虫、盖纤虫等（ ）。",
+    "options": [
+      {
+        "key": "A",
+        "text": "肉足虫"
+      },
+      {
+        "key": "B",
+        "text": "鞭毛虫"
+      },
+      {
+        "key": "C",
+        "text": "固着型纤毛虫"
+      },
+      {
+        "key": "D",
+        "text": "游泳型纤毛虫"
+      }
+    ],
+    "answer": "选 C．固着型纤毛虫\n钟虫、等枝虫、独缩虫、聚缩虫和盖纤虫等以固着生活为特征。它们常出现在絮体形成较好、出水较清的阶段。",
+    "grading": "single",
+    "correct": "C",
+    "note": "",
+    "courseSource": "第 4 章第 12–13 页"
+  },
+  {
+    "id": "bio-choice-62",
+    "source": "biological",
+    "paper": 1,
+    "section": "选择题",
+    "number": 62,
+    "prompt": "可能产生 SVI 值过高、沉降性能不好的 BOD 污泥负荷范围是（ ）。",
+    "options": [
+      {
+        "key": "A",
+        "text": "0.1～0.4 kg/(kg MLSS·d)"
+      },
+      {
+        "key": "B",
+        "text": "0.5～1.5 kg/(kg MLSS·d)"
+      },
+      {
+        "key": "C",
+        "text": "1.6～2.0 kg/(kg MLSS·d)"
+      },
+      {
+        "key": "D",
+        "text": "2.1～3.0 kg/(kg MLSS·d)"
+      }
+    ],
+    "answer": "选 B．0.5～1.5 kg/(kg MLSS·d)\n课件图 4-8 把 0.5～1.5 kg BOD₅/(kg MLSS·d) 列为 SVI 容易偏高的区间。这是经验关系，实际沉降性还取决于污泥性质。",
+    "grading": "single",
+    "correct": "B",
+    "note": "",
+    "courseSource": "第 4 章第 38–39 页"
+  },
+  {
+    "id": "bio-choice-63",
+    "source": "biological",
+    "paper": 1,
+    "section": "选择题",
+    "number": 63,
+    "prompt": "好氧生物处理的溶解氧一般控制在（ ）。",
+    "options": [
+      {
+        "key": "A",
+        "text": "0.5～1 mg/L"
+      },
+      {
+        "key": "B",
+        "text": "2～3 mg/L"
+      },
+      {
+        "key": "C",
+        "text": "4～5 mg/L"
+      },
+      {
+        "key": "D",
+        "text": "5～6 mg/L"
+      }
+    ],
+    "answer": "选 B．2～3 mg/L\n选项中 2～3 mg/L 最接近普通好氧处理的常用水平。课件强调好氧末端约 2 mg/L，实际控制还取决于硝化需求等条件。",
+    "grading": "single",
+    "correct": "B",
+    "note": "",
+    "courseSource": "第 4 章第 61、237 页"
+  },
+  {
+    "id": "bio-choice-64",
+    "source": "biological",
+    "paper": 1,
+    "section": "选择题",
+    "number": 64,
+    "prompt": "在活性污泥工艺中，不会引起污泥膨胀的因素是（ ）。",
+    "options": [
+      {
+        "key": "A",
+        "text": "缺乏 N、P 营养"
+      },
+      {
+        "key": "B",
+        "text": "溶解氧不足"
+      },
+      {
+        "key": "C",
+        "text": "水温高"
+      },
+      {
+        "key": "D",
+        "text": "N、P 营养过剩"
+      }
+    ],
+    "answer": "选 D．N、P 营养过剩\n氮磷缺乏、供氧不足等可使絮体结构和沉降性变差。氮磷营养过剩通常不列为污泥膨胀的直接诱因，仍应注意出水氮磷超标风险。",
+    "grading": "single",
+    "correct": "D",
+    "note": "",
+    "courseSource": "第 4 章第 231、242–243 页"
+  },
+  {
+    "id": "bio-choice-65",
+    "source": "biological",
+    "paper": 1,
+    "section": "选择题",
+    "number": 65,
+    "prompt": "深度处理塘主要采用塘型有（ ）。",
+    "options": [
+      {
+        "key": "A",
+        "text": "好氧塘"
+      },
+      {
+        "key": "B",
+        "text": "曝气塘"
+      },
+      {
+        "key": "C",
+        "text": "兼性塘"
+      },
+      {
+        "key": "D",
+        "text": "厌氧塘"
+      }
+    ],
+    "answer": "选 A．好氧塘\n深度处理塘常接纳二级出水或其他塘的出水，剩余有机负荷较低，常用浅水好氧塘进一步去除有机物及病原微生物。",
+    "grading": "single",
+    "correct": "A",
+    "note": "",
+    "courseSource": "第 7 章第 4–5、18 页"
+  },
+  {
+    "id": "bio-choice-66",
+    "source": "biological",
+    "paper": 1,
+    "section": "选择题",
+    "number": 66,
+    "prompt": "延时曝气活性污泥法的主要特点是 BOD-SS 负荷（ ）。",
+    "options": [
+      {
+        "key": "A",
+        "text": "与传统活性污泥法相同"
+      },
+      {
+        "key": "B",
+        "text": "非常高"
+      },
+      {
+        "key": "C",
+        "text": "非常低"
+      },
+      {
+        "key": "D",
+        "text": "可以随便设定"
+      }
+    ],
+    "answer": "选 C．非常低\n在流量和进水浓度相同时，延长曝气时间意味着池容增大，单位质量污泥每日分摊的 BOD₅ 量降低。",
+    "grading": "single",
+    "correct": "C",
+    "note": "",
+    "courseSource": "第 4 章第 32、109 页"
+  },
+  {
+    "id": "bio-choice-67",
+    "source": "biological",
+    "paper": 1,
+    "section": "选择题",
+    "number": 67,
+    "prompt": "在正常情况下，活性污泥的表面积为（ ）。",
+    "options": [
+      {
+        "key": "A",
+        "text": "5～10 cm²/mL"
+      },
+      {
+        "key": "B",
+        "text": "10～20 cm²/mL"
+      },
+      {
+        "key": "C",
+        "text": "20～100 cm²/mL"
+      },
+      {
+        "key": "D",
+        "text": "100～200 cm²/mL"
+      }
+    ],
+    "answer": "参考选项 C．20～100 cm²/mL\n常见教材估值为每毫升 20～100 cm²，故选 C。课件给出更宽的 2 000～20 000 m²/m³，换算为 20～200 cm²/mL，覆盖 C、D 两段。数值会随絮体大小而变。",
+    "grading": "review",
+    "correct": "C",
+    "note": "",
+    "courseSource": "第 4 章第 22 页",
+    "links": [
+      [
+        "科学出版社 · 活性污泥的表面积估值",
+        "https://www.ecsponline.com/yz/B5CBB12FBA2FF4A06BB30FAFB52A97F55000.pdf#page=29"
+      ]
+    ]
+  },
+  {
+    "id": "bio-choice-68",
+    "source": "biological",
+    "paper": 1,
+    "section": "选择题",
+    "number": 68,
+    "prompt": "水质稳定的标志是捕食菌胶团和轮虫等的（ ）。",
+    "options": [
+      {
+        "key": "A",
+        "text": "细菌"
+      },
+      {
+        "key": "B",
+        "text": "真菌"
+      },
+      {
+        "key": "C",
+        "text": "原生动物"
+      },
+      {
+        "key": "D",
+        "text": "后生动物"
+      }
+    ],
+    "answer": "参考选项 D．后生动物\n按“水质稳定的标志”这一考点，典型指示生物是轮虫等后生动物。原句有关捕食对象的语序容易误读，判断的关键是轮虫本身属于后生动物。",
+    "grading": "review",
+    "correct": "D",
+    "note": "",
+    "courseSource": "第 4 章第 13–14 页"
+  },
+  {
+    "id": "bio-fill-1",
+    "source": "biological",
+    "paper": 2,
+    "section": "填空题",
+    "number": 1,
+    "prompt": "城市污水处理运行管理过程中，二沉池出水漂泥的主要原因有____、污泥反硝化脱氮、污泥腐化。",
+    "options": [],
+    "answer": "污泥膨胀\n膨胀使絮体沉降和压实困难，容易随出水流失。若已经沉下去又成块上浮，应重点考虑反硝化或腐化产气。絮体解体也可能造成细碎跑泥。",
+    "grading": "self",
+    "correct": "",
+    "note": "",
+    "courseSource": "第 4 章第 241、246–248 页"
+  },
+  {
+    "id": "bio-fill-2",
+    "source": "biological",
+    "paper": 2,
+    "section": "填空题",
+    "number": 2,
+    "prompt": "好氧生物处理曝气方式主要有____、表面加速曝气和射流曝气。",
+    "options": [],
+    "answer": "鼓风曝气（扩散曝气）\n鼓风机经管道向扩散器送气。原题的“表面加速曝气”通常写作表面机械曝气。",
+    "grading": "self",
+    "correct": "",
+    "note": "",
+    "courseSource": "第 4 章第 67–69 页"
+  },
+  {
+    "id": "bio-fill-3",
+    "source": "biological",
+    "paper": 2,
+    "section": "填空题",
+    "number": 3,
+    "prompt": "UASB 反应器具有____、结构简单等优点。",
+    "options": [],
+    "answer": "容积负荷高、处理效率高\nUASB 即上流式厌氧污泥床。污泥床保留大量生物量，三相分离器使气、液、固分开，减轻污泥流失。",
+    "grading": "self",
+    "correct": "",
+    "note": "",
+    "courseSource": "第 15 章第 21–23 页"
+  },
+  {
+    "id": "bio-fill-4",
+    "source": "biological",
+    "paper": 2,
+    "section": "填空题",
+    "number": 4,
+    "prompt": "UASB 能否高效和稳定运行，关键在于能否形成微生物组成适宜、产甲烷活性高、____的颗粒污泥。",
+    "options": [],
+    "answer": "沉降性能良好\n沉速较大的颗粒能在上升水流中留在反应器内，维持足够的污泥量。",
+    "grading": "self",
+    "correct": "",
+    "note": "",
+    "courseSource": "第 15 章第 15、22–23 页"
+  },
+  {
+    "id": "bio-fill-5",
+    "source": "biological",
+    "paper": 2,
+    "section": "填空题",
+    "number": 5,
+    "prompt": "厌氧生物处理中主要生物类群可分为厌氧水解菌、产氢产酸菌和____等。",
+    "options": [],
+    "answer": "产甲烷菌（产甲烷古菌）\n该类群承担厌氧消化末段的甲烷生成。教材习称“产甲烷菌”，按分类学属于古菌。",
+    "grading": "self",
+    "correct": "",
+    "note": "",
+    "courseSource": "第 9 章第 57–58 页，第 15 章第 33 页"
+  },
+  {
+    "id": "bio-fill-6",
+    "source": "biological",
+    "paper": 2,
+    "section": "填空题",
+    "number": 6,
+    "prompt": "普通生物滤池的结构应满足的要求有____、布水必须均匀、滤料应有较大的表面积和一定的空隙率。",
+    "options": [],
+    "answer": "通风良好，供氧充足\n池壁底部通风口和排水层的孔隙为自然通风提供通道，保证滤床内的好氧反应。",
+    "grading": "self",
+    "correct": "",
+    "note": "",
+    "courseSource": "第 5 章第 42–46 页"
+  },
+  {
+    "id": "bio-fill-7",
+    "source": "biological",
+    "paper": 2,
+    "section": "填空题",
+    "number": 7,
+    "prompt": "高效微生物菌剂的接种目的或作用为加速污染物的降解、克服降解微生物的不均匀性、____和恢复微生物区系。",
+    "options": [],
+    "answer": "缩短微生物驯化周期\n这里缺少的是时间方面的作用，即缩短微生物群落适应特定污染物所需的时间。",
+    "grading": "self",
+    "correct": "",
+    "note": "",
+    "courseSource": "第 4 章第 85 页",
+    "links": [
+      [
+        "《环境工程技术学报》· 生物强化的作用",
+        "https://www.hjgcjsxb.org.cn/cn/article/pdf/preview/10.3969/j.issn.1674-991X.2018.04.059.pdf#page=2"
+      ]
+    ]
+  },
+  {
+    "id": "bio-fill-8",
+    "source": "biological",
+    "paper": 2,
+    "section": "填空题",
+    "number": 8,
+    "prompt": "氮、磷不足的污水处理时，一般可按照 BOD₅∶N∶P = ____ 的比例要求添加 N 和 P。",
+    "options": [],
+    "answer": "100∶5∶1\n以好氧生物处理为例，每 100 份 BOD₅ 约需 5 份氮、1 份磷。估算补充量时要扣除原水已有的可利用部分。",
+    "grading": "self",
+    "correct": "",
+    "note": "",
+    "courseSource": "第 4 章第 231 页"
+  },
+  {
+    "id": "bio-fill-9",
+    "source": "biological",
+    "paper": 2,
+    "section": "填空题",
+    "number": 9,
+    "prompt": "活性污泥主要由____、自身代谢产物、难降解有机物、无机物组成。",
+    "options": [],
+    "answer": "具有活性的微生物群体\n这部分是活性生物量。其他有机固体和无机固体也计入 MLSS，所以混合液的干固体质量大于活菌质量。",
+    "grading": "self",
+    "correct": "",
+    "note": "",
+    "courseSource": "第 4 章第 10–11、27 页"
+  },
+  {
+    "id": "bio-fill-10",
+    "source": "biological",
+    "paper": 2,
+    "section": "填空题",
+    "number": 10,
+    "prompt": "污水中的含氮化合物通常有____、氨氮、硝酸盐氮、亚硝酸盐氮等四种形态。",
+    "options": [],
+    "answer": "有机氮\n蛋白质、氨基酸等所含的氮属于有机氮，经氨化作用可转成氨氮。",
+    "grading": "self",
+    "correct": "",
+    "note": "",
+    "courseSource": "第 1 章第 40 页，第 4 章第 70 页"
+  },
+  {
+    "id": "bio-fill-11",
+    "source": "biological",
+    "paper": 2,
+    "section": "填空题",
+    "number": 11,
+    "prompt": "人工湿地因水流方式不同可分为三类，即____、水平潜流人工湿地、垂直流人工湿地。",
+    "options": [],
+    "answer": "表面流人工湿地（表流人工湿地）\n表面流的水在基质表面流动。水平潜流的水位在基质表面以下，垂直流的水沿深度方向穿过基质。",
+    "grading": "self",
+    "correct": "",
+    "note": "",
+    "courseSource": "第 7 章第 23–25、27 页"
+  },
+  {
+    "id": "bio-fill-12",
+    "source": "biological",
+    "paper": 2,
+    "section": "填空题",
+    "number": 12,
+    "prompt": "____、____是导致湖泊、水库、海湾等缓流水体富营养化的主要营养元素。",
+    "options": [],
+    "answer": "氮、磷\n氮磷过量输入为藻类大量繁殖提供物质条件。具体限制性元素因水体而异。",
+    "grading": "self",
+    "correct": "",
+    "note": "",
+    "courseSource": "第 1 章第 40、43 页"
+  },
+  {
+    "id": "bio-fill-13",
+    "source": "biological",
+    "paper": 2,
+    "section": "填空题",
+    "number": 13,
+    "prompt": "____对水生生物有较大的毒性。当饮用水源受其污染，加氯消毒时会产生臭味。",
+    "options": [],
+    "answer": "酚（酚类物质）\n题眼是“加氯后产生臭味”。酚与氯反应可生成带有强烈异味的氯酚。",
+    "grading": "self",
+    "correct": "",
+    "note": "",
+    "courseSource": "第 13 章第 38 页"
+  },
+  {
+    "id": "bio-fill-14",
+    "source": "biological",
+    "paper": 2,
+    "section": "填空题",
+    "number": 14,
+    "prompt": "用来判断污水在进行生物处理时氮营养是否充足的指标是____。",
+    "options": [],
+    "answer": "凯氏氮（TKN）\n凯氏氮把有机氮和氨氮合并计量，结合 BOD₅ 可初步判断氮营养是否足够。",
+    "grading": "self",
+    "correct": "",
+    "note": "",
+    "courseSource": "第 1 章第 40 页，第 4 章第 231 页"
+  },
+  {
+    "id": "bio-fill-15",
+    "source": "biological",
+    "paper": 2,
+    "section": "填空题",
+    "number": 15,
+    "prompt": "从活性污泥混合液的流动形态，可将曝气池分为____、完全混合式和循环混合式。",
+    "options": [],
+    "answer": "推流式\n推流式的混合液从池首向池尾流动，底物浓度沿流程逐渐降低。",
+    "grading": "self",
+    "correct": "",
+    "note": "",
+    "courseSource": "第 4 章第 130 页"
+  },
+  {
+    "id": "bio-fill-16",
+    "source": "biological",
+    "paper": 2,
+    "section": "填空题",
+    "number": 16,
+    "prompt": "城市污水采用 A²/O 工艺处理时，反硝化过程是在____中进行的。",
+    "options": [],
+    "answer": "缺氧反应器（缺氧池）\n缺氧池接收好氧池内回流带来的硝态氮，反硝化菌将其还原成氮气。",
+    "grading": "self",
+    "correct": "",
+    "note": "",
+    "courseSource": "第 4 章第 185–186 页"
+  },
+  {
+    "id": "bio-fill-17",
+    "source": "biological",
+    "paper": 2,
+    "section": "填空题",
+    "number": 17,
+    "prompt": "设计____时，常采用处理水回流来降低滤池进水的有机物浓度。",
+    "options": [],
+    "answer": "高负荷生物滤池\n低浓度出水与原水混合，使实际喷洒水的有机物浓度降低，同时增大水力负荷。",
+    "grading": "self",
+    "correct": "",
+    "note": "",
+    "courseSource": "第 5 章第 48–51 页"
+  },
+  {
+    "id": "bio-fill-18",
+    "source": "biological",
+    "paper": 2,
+    "section": "填空题",
+    "number": 18,
+    "prompt": "污水中的含氮化合物有四种，其中有机氮与氨氮之和称作____。",
+    "options": [],
+    "answer": "凯氏氮（TKN）\n总氮 = 凯氏氮 + 亚硝酸盐氮 + 硝酸盐氮。各项均按氮的质量浓度计。",
+    "grading": "self",
+    "correct": "",
+    "note": "",
+    "courseSource": "第 1 章第 40 页"
+  },
+  {
+    "id": "bio-fill-19",
+    "source": "biological",
+    "paper": 2,
+    "section": "填空题",
+    "number": 19,
+    "prompt": "如果废水的____ < 0.3，则认为该废水较难生化处理。",
+    "options": [],
+    "answer": "BOD₅/COD（B/C 比）\n按本题筛查标准，比值低于 0.3 提示易生物降解部分较少。它是经验判断，并不能直接判定废水绝对无法生物处理。",
+    "grading": "self",
+    "correct": "",
+    "note": "",
+    "courseSource": "第 1 章第 37 页，第 15 章第 4 页"
+  },
+  {
+    "id": "bio-fill-20",
+    "source": "biological",
+    "paper": 2,
+    "section": "填空题",
+    "number": 20,
+    "prompt": "微生物生长曲线可分为四个时期，即适应期、____、减速增长期和内源呼吸期。",
+    "options": [],
+    "answer": "对数增长期（对数生长期）\n适应结束且底物充足时，细胞数近似按指数增加，取对数后与时间近似呈线性关系。",
+    "grading": "self",
+    "correct": "",
+    "note": "",
+    "courseSource": "第 4 章第 15–18 页"
+  },
+  {
+    "id": "bio-fill-21",
+    "source": "biological",
+    "paper": 2,
+    "section": "填空题",
+    "number": 21,
+    "prompt": "曝气池混合液污泥浓度 200～400 mg/L，BOD 污泥负荷 1.5～3.0 kg BOD₅/(kg MLVSS·d)。这种参数的活性污泥法属于____。",
+    "options": [],
+    "answer": "高负荷活性污泥法\n主要依据题给的高污泥负荷判别。原题的混合液浓度偏低，保留原数值以便与练习一第 44 题对照。",
+    "grading": "self",
+    "correct": "",
+    "note": "",
+    "courseSource": "第 4 章第 17、27、32、106 页"
+  },
+  {
+    "id": "bio-fill-22",
+    "source": "biological",
+    "paper": 2,
+    "section": "填空题",
+    "number": 22,
+    "prompt": "SBR 的排水装置称作____。",
+    "options": [],
+    "answer": "滗水器\n沉淀结束后从上部排出澄清水，尽量避免扰动下层污泥。",
+    "grading": "self",
+    "correct": "",
+    "note": "",
+    "courseSource": "第 4 章第 120、124、207 页"
+  },
+  {
+    "id": "bio-fill-23",
+    "source": "biological",
+    "paper": 2,
+    "section": "填空题",
+    "number": 23,
+    "prompt": "从混合液的流动形态可将曝气池分为推流式、完全混合式和____。",
+    "options": [],
+    "answer": "循环混合式\n典型例子是氧化沟。混合液在封闭沟道内反复循环，与新进污水充分混合。",
+    "grading": "self",
+    "correct": "",
+    "note": "",
+    "courseSource": "第 4 章第 130、211–212 页"
+  },
+  {
+    "id": "bio-fill-24",
+    "source": "biological",
+    "paper": 2,
+    "section": "填空题",
+    "number": 24,
+    "prompt": "城市污水一级处理主要去除____。",
+    "options": [],
+    "answer": "悬浮物（SS，尤其是可沉固体）\n格栅、沉砂和初沉等物理过程去除粗大杂物、砂粒和部分可沉有机物，溶解性有机物主要留待后续处理。",
+    "grading": "self",
+    "correct": "",
+    "note": "",
+    "courseSource": "第 1 章第 60 页"
+  },
+  {
+    "id": "bio-fill-25",
+    "source": "biological",
+    "paper": 2,
+    "section": "填空题",
+    "number": 25,
+    "prompt": "设计高负荷生物滤池时，常采用____来降低滤池进水有机物浓度。",
+    "options": [],
+    "answer": "处理水回流（出水回流）\n回流水的 BOD₅ 比原水低。回流比为 R 时，喷洒浓度 Sₐ = (S₀ + R·Sₑ)/(1 + R)。",
+    "grading": "self",
+    "correct": "",
+    "note": "",
+    "courseSource": "第 5 章第 48–51 页"
+  },
+  {
+    "id": "bio-fill-26",
+    "source": "biological",
+    "paper": 2,
+    "section": "填空题",
+    "number": 26,
+    "prompt": "判断污水可生化性时常应用 B/C 比，其中的 B 是指____。",
+    "options": [],
+    "answer": "五日生化需氧量（BOD₅）\nC 代表化学需氧量，污水中通常采用重铬酸盐法测得的 COD。两者按相同氧当量单位相除。",
+    "grading": "self",
+    "correct": "",
+    "note": "",
+    "courseSource": "第 1 章第 34、36–37 页"
+  },
+  {
+    "id": "bio-fill-27",
+    "source": "biological",
+    "paper": 2,
+    "section": "填空题",
+    "number": 27,
+    "prompt": "曝气池混合液静置 30 min 后，沉淀污泥与原混合液的体积比称为____。",
+    "options": [],
+    "answer": "污泥沉降比（SV 或 SV₃₀）\n通常以百分数表示。1 L 混合液沉出 200 mL 污泥时，SV = 20%。若再除以干污泥质量才得到 SVI。",
+    "grading": "self",
+    "correct": "",
+    "note": "",
+    "courseSource": "第 4 章第 28–29 页"
+  },
+  {
+    "id": "bio-fill-28",
+    "source": "biological",
+    "paper": 2,
+    "section": "填空题",
+    "number": 28,
+    "prompt": "污泥厌氧消化产生的消化气体成分以____气体为主。",
+    "options": [],
+    "answer": "甲烷（CH₄）\n典型消化气主要含甲烷和二氧化碳，前者是其中主要的可燃成分。",
+    "grading": "self",
+    "correct": "",
+    "note": "",
+    "courseSource": "第 9 章第 57–58、71–72 页"
+  },
+  {
+    "id": "bio-fill-29",
+    "source": "biological",
+    "paper": 2,
+    "section": "填空题",
+    "number": 29,
+    "prompt": "曝气池混合液静置____ min 后，沉淀污泥与原混合液的体积比称为污泥沉降比。",
+    "options": [],
+    "answer": "30\nSV₃₀ 的下标表示静沉时间。时间不同，污泥压实程度也会不同。",
+    "grading": "self",
+    "correct": "",
+    "note": "",
+    "courseSource": "第 4 章第 28 页"
+  },
+  {
+    "id": "bio-fill-30",
+    "source": "biological",
+    "paper": 2,
+    "section": "填空题",
+    "number": 30,
+    "prompt": "SBR 工艺全称是____。",
+    "options": [],
+    "answer": "序批式活性污泥法（序批式间歇反应器法）\nSBR 是 Sequencing Batch Reactor 的缩写。进水、反应、沉淀、排水和闲置按时间顺序循环。",
+    "grading": "self",
+    "correct": "",
+    "note": "",
+    "courseSource": "第 4 章第 119–120 页"
+  },
+  {
+    "id": "bio-fill-31",
+    "source": "biological",
+    "paper": 2,
+    "section": "填空题",
+    "number": 31,
+    "prompt": "生物除磷包括厌氧释磷和好氧吸磷。厌氧环境下，聚磷菌分解体内聚磷，吸收乙酸并转化为____储存于体内。",
+    "options": [],
+    "answer": "PHB（聚 β-羟基丁酸酯）\n课件用总称 PHA（聚羟基烷酸酯），PHB 是其中一种。以乙酸为底物时本题取 PHB。原卷的“乙酸苷”按上下文修正为“乙酸”。",
+    "grading": "self",
+    "correct": "",
+    "note": "",
+    "courseSource": "第 4 章第 92–95 页"
+  },
+  {
+    "id": "bio-fill-32",
+    "source": "biological",
+    "paper": 2,
+    "section": "填空题",
+    "number": 32,
+    "prompt": "A²/O 工艺由厌氧池、缺氧池和好氧池组成，其中____池主要进行反硝化脱氮。",
+    "options": [],
+    "answer": "缺氧\n厌氧段主要释磷，缺氧段利用硝态氮反硝化，好氧段进行硝化、吸磷及有机物氧化。",
+    "grading": "self",
+    "correct": "",
+    "note": "",
+    "courseSource": "第 4 章第 185–186 页"
+  },
+  {
+    "id": "bio-fill-33",
+    "source": "biological",
+    "paper": 2,
+    "section": "填空题",
+    "number": 33,
+    "prompt": "缺氧反硝化反应最适宜的 pH 为____，pH 高于 8 或低于 6 时，反硝化速率将大为下降。",
+    "options": [],
+    "answer": "6.5～7.5\n按本卷给定的近中性范围作答。适宜 pH 会因水质和菌群不同而变化，不宜把题中的边界理解为所有系统的固定极限。",
+    "grading": "self",
+    "correct": "",
+    "note": "",
+    "courseSource": "第 4 章第 78–80 页"
+  },
+  {
+    "id": "bio-fill-33b",
+    "source": "biological",
+    "paper": 2,
+    "section": "填空题",
+    "number": "33补",
+    "prompt": "硝化反应是在好氧条件下，将 NH₄⁺ 转化为 NO₂⁻ 和 NO₃⁻ 的过程。硝化菌属于____菌，生长率低，对环境条件变化较为敏感。",
+    "options": [],
+    "answer": "化能自养（化能无机自养）\n常规硝化菌氧化氨或亚硝酸盐取得能量，并用无机碳合成细胞物质。原卷此题位于 33 与 34 题之间，未另编号。",
+    "grading": "self",
+    "correct": "",
+    "note": "",
+    "courseSource": "第 4 章第 73–77、87 页"
+  },
+  {
+    "id": "bio-fill-34",
+    "source": "biological",
+    "paper": 2,
+    "section": "填空题",
+    "number": 34,
+    "prompt": "原水碱度不足会影响生物脱氮效果。硝化过程会释放 H⁺，理论上每氧化 1 g 氨态氮（以 N 计）需消耗碱度（以 CaCO₃ 计）____ g。",
+    "options": [],
+    "answer": "7.14\n每摩尔 NH₄⁺ 完全硝化产生 2 mol H⁺，需 100 g CaCO₃ 当量中和。按氮质量折算，100/14 ≈ 7.14。反硝化可回补一部分碱度。",
+    "grading": "self",
+    "correct": "",
+    "note": "",
+    "courseSource": "第 4 章第 75、82–83 页"
+  },
+  {
+    "id": "bio-fill-35",
+    "source": "biological",
+    "paper": 2,
+    "section": "填空题",
+    "number": 35,
+    "prompt": "按优势微生物类型和溶解氧浓度的差异，稳定塘可分为好氧塘、兼性塘、厌氧塘和____。",
+    "options": [],
+    "answer": "人工曝气塘（曝气塘）\n这一类借助人工曝气供氧和混合，与依靠自然复氧的塘有区别。",
+    "grading": "self",
+    "correct": "",
+    "note": "",
+    "courseSource": "第 7 章第 4、12 页"
+  },
+  {
+    "id": "bio-fill-36",
+    "source": "biological",
+    "paper": 2,
+    "section": "填空题",
+    "number": 36,
+    "prompt": "稳定塘的净化机制包括稀释、沉淀和絮凝、微生物代谢、浮游生物、水生植物以及____的作用。",
+    "options": [],
+    "answer": "水生动物\n鱼、蚌等通过摄食和食物链转移参与净化，在生态塘中尤为明显。",
+    "grading": "self",
+    "correct": "",
+    "note": "",
+    "courseSource": "第 7 章第 15–16 页"
+  },
+  {
+    "id": "bio-fill-37",
+    "source": "biological",
+    "paper": 2,
+    "section": "填空题",
+    "number": 37,
+    "prompt": "按布水方式或水流方式的差异，可以将人工湿地系统分为表流人工湿地、____和垂直流人工湿地。",
+    "options": [],
+    "answer": "潜流人工湿地（此处指水平潜流人工湿地）\n在三分法中，课件将垂直流单列。为避免与广义的潜流湿地混淆，写“水平潜流”更明确。",
+    "grading": "self",
+    "correct": "",
+    "note": "",
+    "courseSource": "第 7 章第 23–25、27 页"
+  },
+  {
+    "id": "bio-fill-38",
+    "source": "biological",
+    "paper": 2,
+    "section": "填空题",
+    "number": 38,
+    "prompt": "表面流人工湿地的水深一般为 0.3～0.6 m，系统所需的氧来自水体表面复氧、____和植物根系的传输。",
+    "options": [],
+    "answer": "藻类光合作用\n光照下藻类释放氧，与气水界面复氧、植物向根区输氧共同供给系统。",
+    "grading": "self",
+    "correct": "",
+    "note": "",
+    "courseSource": "第 7 章第 24 页"
+  },
+  {
+    "id": "bio-fill-39",
+    "source": "biological",
+    "paper": 2,
+    "section": "填空题",
+    "number": 39,
+    "prompt": "人工湿地由湿地植物、基质和微生物组成。其净化机制包括植物的化感作用及对氮磷的吸收、填料的吸附沉淀，以及____和基质生物膜的净化作用。",
+    "options": [],
+    "answer": "根系微生物（根际微生物）\n植物根系与基质表面都可为微生物提供附着场所，根际微环境有利于不同代谢过程发生。",
+    "grading": "self",
+    "correct": "",
+    "note": "",
+    "courseSource": "第 7 章第 31 页"
+  },
+  {
+    "id": "bio-judge-1",
+    "source": "biological",
+    "paper": 2,
+    "section": "判断改错题",
+    "number": 1,
+    "prompt": "活性污泥降解水中污染物的主体是细菌。",
+    "options": [
+      {
+        "key": "对",
+        "text": "对"
+      },
+      {
+        "key": "错",
+        "text": "错"
+      }
+    ],
+    "answer": "对。\n细菌是有机污染物分解的主力，菌胶团还提供吸附和絮凝作用。原生动物、后生动物则参与摄食和群落调节。",
+    "grading": "judgment",
+    "correct": "对",
+    "note": "",
+    "courseSource": "第 4 章第 11、20 页"
+  },
+  {
+    "id": "bio-judge-2",
+    "source": "biological",
+    "paper": 2,
+    "section": "判断改错题",
+    "number": 2,
+    "prompt": "穿孔管曝气系统属于机械曝气系统。",
+    "options": [
+      {
+        "key": "对",
+        "text": "对"
+      },
+      {
+        "key": "错",
+        "text": "错"
+      }
+    ],
+    "answer": "错。\n穿孔管曝气属于鼓风曝气。穿孔管分散由鼓风机送来的压缩空气，机械曝气则依靠叶轮、转刷等运动部件。",
+    "grading": "judgment",
+    "correct": "错",
+    "note": "",
+    "courseSource": "第 4 章第 67–69 页"
+  },
+  {
+    "id": "bio-judge-3",
+    "source": "biological",
+    "paper": 2,
+    "section": "判断改错题",
+    "number": 3,
+    "prompt": "生物膜上的食物链一般比活性污泥的食物链长。",
+    "options": [
+      {
+        "key": "对",
+        "text": "对"
+      },
+      {
+        "key": "错",
+        "text": "错"
+      }
+    ],
+    "answer": "对。\n载体使多种生物在膜内停留，细菌、原生动物、后生动物等可构成较长的食物链，群落通常比较稳定。",
+    "grading": "judgment",
+    "correct": "对",
+    "note": "",
+    "courseSource": "第 5 章第 19–21、24 页"
+  },
+  {
+    "id": "bio-judge-4",
+    "source": "biological",
+    "paper": 2,
+    "section": "判断改错题",
+    "number": 4,
+    "prompt": "生物接触氧化法在运行过程中均需进行污泥回流。",
+    "options": [
+      {
+        "key": "对",
+        "text": "对"
+      },
+      {
+        "key": "错",
+        "text": "错"
+      }
+    ],
+    "answer": "错。\n常规生物接触氧化法通常不需要污泥回流。大部分微生物附着在填料上，脱落的膜可由后续沉淀池分离。复合工艺另行考虑。",
+    "grading": "judgment",
+    "correct": "错",
+    "note": "",
+    "courseSource": "第 5 章第 61–62、80–81 页"
+  },
+  {
+    "id": "bio-judge-5",
+    "source": "biological",
+    "paper": 2,
+    "section": "判断改错题",
+    "number": 5,
+    "prompt": "同一曝气系统的 MLSS 高于 MLVSS。",
+    "options": [
+      {
+        "key": "对",
+        "text": "对"
+      },
+      {
+        "key": "错",
+        "text": "错"
+      }
+    ],
+    "answer": "对。\n普通混合液中 MLSS 包括挥发性和固定性两部分悬浮固体。只要含有无机残渣，MLSS 就会大于 MLVSS。",
+    "grading": "judgment",
+    "correct": "对",
+    "note": "",
+    "courseSource": "第 4 章第 27 页"
+  },
+  {
+    "id": "bio-judge-6",
+    "source": "biological",
+    "paper": 2,
+    "section": "判断改错题",
+    "number": 6,
+    "prompt": "硝化过程会产生碱度。",
+    "options": [
+      {
+        "key": "对",
+        "text": "对"
+      },
+      {
+        "key": "错",
+        "text": "错"
+      }
+    ],
+    "answer": "错。\n硝化产生 H⁺、消耗碱度。每硝化 1 g 氨氮约消耗 7.14 g 碱度，而每反硝化 1 g 硝酸盐氮可回补约 3.57 g，均以 CaCO₃ 计。",
+    "grading": "judgment",
+    "correct": "错",
+    "note": "",
+    "courseSource": "第 4 章第 79、82 页"
+  },
+  {
+    "id": "bio-judge-7",
+    "source": "biological",
+    "paper": 2,
+    "section": "判断改错题",
+    "number": 7,
+    "prompt": "聚磷菌释放磷需在严格有氧条件下进行。",
+    "options": [
+      {
+        "key": "对",
+        "text": "对"
+      },
+      {
+        "key": "错",
+        "text": "错"
+      }
+    ],
+    "answer": "错。\n聚磷菌在厌氧条件下分解聚磷、释放磷酸盐并储存碳源，在随后好氧阶段过量吸磷。厌氧段还应避免硝酸盐带入。",
+    "grading": "judgment",
+    "correct": "错",
+    "note": "",
+    "courseSource": "第 4 章第 92–93、97 页"
+  },
+  {
+    "id": "bio-judge-8",
+    "source": "biological",
+    "paper": 2,
+    "section": "判断改错题",
+    "number": 8,
+    "prompt": "COD 是指生化需氧量。",
+    "options": [
+      {
+        "key": "对",
+        "text": "对"
+      },
+      {
+        "key": "错",
+        "text": "错"
+      }
+    ],
+    "answer": "错。\nCOD 是化学需氧量，用化学氧化剂氧化水中还原性物质，按消耗的氧当量表示。生化需氧量的缩写是 BOD。",
+    "grading": "judgment",
+    "correct": "错",
+    "note": "",
+    "courseSource": "第 1 章第 34–36 页"
+  },
+  {
+    "id": "bio-judge-9",
+    "source": "biological",
+    "paper": 2,
+    "section": "判断改错题",
+    "number": 9,
+    "prompt": "2007 年太湖蓝藻暴发，与水体里的总氮和总磷浓度较高是相关的。",
+    "options": [
+      {
+        "key": "对",
+        "text": "对"
+      },
+      {
+        "key": "错",
+        "text": "错"
+      }
+    ],
+    "answer": "对。\n氮、磷富集与太湖蓝藻水华密切相关。题干说的是相关性，具体暴发时间和强度还受气温、风速、水动力等影响。",
+    "grading": "judgment",
+    "correct": "对",
+    "note": "",
+    "courseSource": "第 1 章第 40、43 页",
+    "links": [
+      [
+        "中科院南京地理与湖泊研究所 · 太湖水华的气象和营养盐因素",
+        "https://niglas.cas.cn/xwdt_1_1/yjjz/202005/t20200507_5575505.html"
+      ]
+    ]
+  },
+  {
+    "id": "bio-judge-10",
+    "source": "biological",
+    "paper": 2,
+    "section": "判断改错题",
+    "number": 10,
+    "prompt": "城市污水采用 A²/O 工艺处理时，硝化过程是在缺氧反应器中进行的。",
+    "options": [
+      {
+        "key": "对",
+        "text": "对"
+      },
+      {
+        "key": "错",
+        "text": "错"
+      }
+    ],
+    "answer": "错。\nA²/O 中的硝化主要发生在好氧池。产生的硝态氮随混合液内回流进入缺氧池，在那里进行反硝化。",
+    "grading": "judgment",
+    "correct": "错",
+    "note": "",
+    "courseSource": "第 4 章第 73、185–186 页"
+  },
+  {
+    "id": "bio-judge-11",
+    "source": "biological",
+    "paper": 2,
+    "section": "判断改错题",
+    "number": 11,
+    "prompt": "滤池蝇是一种比家蝇大的苍蝇。",
+    "options": [
+      {
+        "key": "对",
+        "text": "对"
+      },
+      {
+        "key": "错",
+        "text": "错"
+      }
+    ],
+    "answer": "错。\n滤池蝇的成虫通常比家蝇小，常见的是滋生在潮湿生物滤池内的蛾蚋类小飞虫。",
+    "grading": "judgment",
+    "correct": "错",
+    "note": "",
+    "courseSource": "第 5 章第 49 页"
+  },
+  {
+    "id": "bio-judge-12",
+    "source": "biological",
+    "paper": 2,
+    "section": "判断改错题",
+    "number": 12,
+    "prompt": "生物膜由好氧层和附着水层构成。",
+    "options": [
+      {
+        "key": "对",
+        "text": "对"
+      },
+      {
+        "key": "错",
+        "text": "错"
+      }
+    ],
+    "answer": "错。\n典型成熟厚膜由靠近水侧的好氧层和靠近载体的缺氧或厌氧层组成。附着水层在膜外，薄膜不一定具有完整的厌氧层。",
+    "grading": "judgment",
+    "correct": "错",
+    "note": "",
+    "courseSource": "第 5 章第 9、12–13 页"
+  },
+  {
+    "id": "bio-judge-13",
+    "source": "biological",
+    "paper": 2,
+    "section": "判断改错题",
+    "number": 13,
+    "prompt": "城市污水采用生物膜法时，20 ℃条件下生物膜从形成到成熟大致需要 20 天。",
+    "options": [
+      {
+        "key": "对",
+        "text": "对"
+      },
+      {
+        "key": "错",
+        "text": "错"
+      }
+    ],
+    "answer": "错。\n按该卷的教材例子，城市污水在 20 ℃ 时，从开始形成生物膜到成熟大约需要 30 天。实际成熟时间会随环境改变。",
+    "grading": "judgment",
+    "correct": "错",
+    "note": "",
+    "courseSource": "第 5 章第 9、12 页"
+  },
+  {
+    "id": "bio-judge-14",
+    "source": "biological",
+    "paper": 2,
+    "section": "判断改错题",
+    "number": 14,
+    "prompt": "F/M 是有机物量与活性污泥量的比值，它是活性污泥处理系统设计运行一项非常重要的参数。在工程应用上，F/M 值是以污泥负荷表示的。",
+    "options": [
+      {
+        "key": "对",
+        "text": "对"
+      },
+      {
+        "key": "错",
+        "text": "错"
+      }
+    ],
+    "answer": "对。\nF/M 的分子是每日进入系统的有机物质量，分母是池内污泥质量。用 BOD₅ 与 MLSS 表示时即为 BOD₅ 污泥负荷。",
+    "grading": "judgment",
+    "correct": "对",
+    "note": "",
+    "courseSource": "第 4 章第 17、32–33 页"
+  },
+  {
+    "id": "bio-judge-15",
+    "source": "biological",
+    "paper": 2,
+    "section": "判断改错题",
+    "number": 15,
+    "prompt": "活性污泥是活性污泥处理技术的核心。",
+    "options": [
+      {
+        "key": "对",
+        "text": "对"
+      },
+      {
+        "key": "错",
+        "text": "错"
+      }
+    ],
+    "answer": "对。\n活性污泥中的微生物絮体完成吸附、转化和代谢。曝气、沉淀和回流都围绕维持这些絮体的数量与活性展开。",
+    "grading": "judgment",
+    "correct": "对",
+    "note": "",
+    "courseSource": "第 4 章第 5–8、20 页"
+  },
+  {
+    "id": "bio-judge-16",
+    "source": "biological",
+    "paper": 2,
+    "section": "判断改错题",
+    "number": 16,
+    "prompt": "菌胶团是活性污泥的核心。",
+    "options": [
+      {
+        "key": "对",
+        "text": "对"
+      },
+      {
+        "key": "错",
+        "text": "错"
+      }
+    ],
+    "answer": "对。\n菌胶团由细菌与其分泌的胶质物质聚集形成，是污泥絮体的主体，关系到吸附、降解和沉降性能。",
+    "grading": "judgment",
+    "correct": "对",
+    "note": "",
+    "courseSource": "第 4 章第 20 页"
+  },
+  {
+    "id": "bio-judge-17",
+    "source": "biological",
+    "paper": 2,
+    "section": "判断改错题",
+    "number": 17,
+    "prompt": "污水的厌氧消化通常包括水解酸化、产甲烷等阶段。",
+    "options": [
+      {
+        "key": "对",
+        "text": "对"
+      },
+      {
+        "key": "错",
+        "text": "错"
+      }
+    ],
+    "answer": "对。\n完整厌氧消化还可进一步划分为水解、酸化、产氢产乙酸和产甲烷四个阶段。题中使用“等”，列举了其中的主要过程。",
+    "grading": "judgment",
+    "correct": "对",
+    "note": "",
+    "courseSource": "第 9 章第 57–58 页"
+  },
+  {
+    "id": "bio-judge-18",
+    "source": "biological",
+    "paper": 2,
+    "section": "判断改错题",
+    "number": 18,
+    "prompt": "曝气池中每日排出的剩余污泥量应等于每天净增殖的污泥量。",
+    "options": [
+      {
+        "key": "对",
+        "text": "对"
+      },
+      {
+        "key": "错",
+        "text": "错"
+      }
+    ],
+    "answer": "对。\n在稳定运行、忽略出水带泥时，每日排放的剩余污泥干质量应等于净增长量。若出水带走固体，净增长量应等于剩余排泥量与出水带泥量之和。",
+    "grading": "review",
+    "correct": "对",
+    "note": "",
+    "courseSource": "第 4 章第 34–36、153 页"
+  },
+  {
+    "id": "bio-judge-19",
+    "source": "biological",
+    "paper": 2,
+    "section": "判断改错题",
+    "number": 19,
+    "prompt": "污水处理系统的 pH 应控制在 4～10。",
+    "options": [
+      {
+        "key": "对",
+        "text": "对"
+      },
+      {
+        "key": "错",
+        "text": "错"
+      }
+    ],
+    "answer": "错。\n按本卷普通好氧生物处理的口径，一般写 pH 6.5～8.5。4～10 范围过宽，不能作为常规活性污泥系统的统一控制范围。不同反应过程的适宜 pH 有差异。",
+    "grading": "judgment",
+    "correct": "错",
+    "note": "",
+    "courseSource": "第 4 章第 75、239 页"
+  },
+  {
+    "id": "bio-judge-20",
+    "source": "biological",
+    "paper": 2,
+    "section": "判断改错题",
+    "number": 20,
+    "prompt": "在活性污泥法中，营养比一般要求 BOD₅∶N∶P = 200∶5∶1。",
+    "options": [
+      {
+        "key": "对",
+        "text": "对"
+      },
+      {
+        "key": "错",
+        "text": "错"
+      }
+    ],
+    "answer": "错。\n一般好氧活性污泥法的经验质量比为 BOD₅∶N∶P = 100∶5∶1。题干把同样氮磷所对应的 BOD₅ 写成了两倍。",
+    "grading": "judgment",
+    "correct": "错",
+    "note": "",
+    "courseSource": "第 4 章第 231 页"
+  },
+  {
+    "id": "bio-judge-21",
+    "source": "biological",
+    "paper": 2,
+    "section": "判断改错题",
+    "number": 21,
+    "prompt": "为了保证布水、布气均匀，一般要求生物接触氧化法单池面积小于 20 m²。",
+    "options": [
+      {
+        "key": "对",
+        "text": "对"
+      },
+      {
+        "key": "错",
+        "text": "错"
+      }
+    ],
+    "answer": "错。\n按课件，接触氧化池单池面积一般控制在 25 m² 以内，以便均匀布水、布气。20 m² 以内当然可行，但不是此处要求记忆的上限。",
+    "grading": "judgment",
+    "correct": "错",
+    "note": "",
+    "courseSource": "第 5 章第 87 页"
+  },
+  {
+    "id": "bio-judge-22",
+    "source": "biological",
+    "paper": 2,
+    "section": "判断改错题",
+    "number": 22,
+    "prompt": "空气扩散装置在曝气池中的作用是充氧。",
+    "options": [
+      {
+        "key": "对",
+        "text": "对"
+      },
+      {
+        "key": "错",
+        "text": "错"
+      }
+    ],
+    "answer": "错。\n完整表述是充氧并搅拌混合。气泡还带动液体循环，使污泥保持悬浮并与底物接触。题干只说充氧，字面成立但功能列举不全，按改错题作补充。",
+    "grading": "review",
+    "correct": "错",
+    "note": "",
+    "courseSource": "第 4 章第 67–68 页"
+  },
+  {
+    "id": "bio-judge-23",
+    "source": "biological",
+    "paper": 2,
+    "section": "判断改错题",
+    "number": 23,
+    "prompt": "含水率为 99% 的污泥脱水至 95% 时，其体积将缩小为原来的二分之一。",
+    "options": [
+      {
+        "key": "对",
+        "text": "对"
+      },
+      {
+        "key": "错",
+        "text": "错"
+      }
+    ],
+    "answer": "错。\n假设干固体不流失、前后密度近似相同，体积缩至原来的 1/5。含固率从 1% 升到 5%，故 V₂/V₁ = (1 − 99%)/(1 − 95%) = 0.20。",
+    "grading": "judgment",
+    "correct": "错",
+    "note": "",
+    "courseSource": "第 9 章第 40–41、94 页"
+  },
+  {
+    "id": "bio-judge-24",
+    "source": "biological",
+    "paper": 2,
+    "section": "判断改错题",
+    "number": 24,
+    "prompt": "好氧塘的氧气仅仅来源于藻类。",
+    "options": [
+      {
+        "key": "对",
+        "text": "对"
+      },
+      {
+        "key": "错",
+        "text": "错"
+      }
+    ],
+    "answer": "错。\n好氧塘的氧来自藻类光合作用和水面大气复氧。藻类白天供氧很重要，但“仅仅”排除了大气复氧。",
+    "grading": "judgment",
+    "correct": "错",
+    "note": "",
+    "courseSource": "第 7 章第 4–5、15 页"
+  },
+  {
+    "id": "bio-judge-25",
+    "source": "biological",
+    "paper": 2,
+    "section": "判断改错题",
+    "number": 25,
+    "prompt": "有机废水的 BOD₅ 与 COD 之比是衡量废水可生化性的重要指标，当 BOD₅/COD 大于 0.5 时，一般认为该废水是可生化的。",
+    "options": [
+      {
+        "key": "对",
+        "text": "对"
+      },
+      {
+        "key": "错",
+        "text": "错"
+      }
+    ],
+    "answer": "对。\nBOD₅/COD 较大通常表明可生物降解的有机物占比较高。大于 0.5 一般可认为可生化性较好，仍须注意抑制性物质的影响。",
+    "grading": "judgment",
+    "correct": "对",
+    "note": "",
+    "courseSource": "第 1 章第 37 页，第 15 章第 4 页"
+  },
+  {
+    "id": "bio-judge-26",
+    "source": "biological",
+    "paper": 2,
+    "section": "判断改错题",
+    "number": 26,
+    "prompt": "污水综合排放标准 GB 8978—1996 规定，对于第一类污染物，不分行业和污水排放方式，也不分受纳水体的功能类别，一律在车间或车间处理设施排放口采样。",
+    "options": [
+      {
+        "key": "对",
+        "text": "对"
+      },
+      {
+        "key": "错",
+        "text": "错"
+      }
+    ],
+    "answer": "对。\n在所引标准适用范围内，第一类污染物的采样位置为车间或车间处理设施排放口。该条还专门指出，采矿行业的尾矿坝出水口不能视为车间排放口。",
+    "grading": "judgment",
+    "correct": "对",
+    "note": "",
+    "courseSource": "GB 8978—1996 第 4.2.1.1 条",
+    "links": [
+      [
+        "生态环境部 · GB 8978—1996 原文",
+        "https://english.mee.gov.cn/Resources/standards/water_environment/Discharge_standard/200710/W020061027521858212955.pdf#page=2"
+      ]
+    ]
+  },
+  {
+    "id": "bio-judge-27",
+    "source": "biological",
+    "paper": 2,
+    "section": "判断改错题",
+    "number": 27,
+    "prompt": "硝化菌在反应器内的污泥龄必须大于其最小世代时间，一般认为适宜温度条件下硝化菌最小世代时间为 3 d。",
+    "options": [
+      {
+        "key": "对",
+        "text": "对"
+      },
+      {
+        "key": "错",
+        "text": "错"
+      }
+    ],
+    "answer": "对。\n按题给经验值可判对。考点是泥龄要足以保留生长慢的硝化菌。课件建议设计泥龄至少为最小世代时间的 2 倍。若按题设 3 d 估算，就是至少约 6 d，3 d 不是固定生理常数。",
+    "grading": "review",
+    "correct": "对",
+    "note": "",
+    "courseSource": "第 4 章第 76–77 页"
+  },
+  {
+    "id": "bio-judge-28",
+    "source": "biological",
+    "paper": 2,
+    "section": "判断改错题",
+    "number": 28,
+    "prompt": "生物除磷系统中，普通活性污泥法通过同化作用除磷率可达 12%～20%，而具生物除磷功能的系统剩余污泥含磷量可占干重 5%～6%。",
+    "options": [
+      {
+        "key": "对",
+        "text": "对"
+      },
+      {
+        "key": "错",
+        "text": "错"
+      }
+    ],
+    "answer": "对。\n按本卷列举的经验数值判对。12%～20% 指进水中磷的去除比例，5%～6% 指磷占污泥干重的比例。两个百分数的分母不同，也都不是固定的工艺保证值。",
+    "grading": "review",
+    "correct": "对",
+    "note": "",
+    "courseSource": "第 4 章第 90–93 页"
+  },
+  {
+    "id": "bio-judge-29",
+    "source": "biological",
+    "paper": 2,
+    "section": "判断改错题",
+    "number": 29,
+    "prompt": "在氨化微生物的作用下，有机氮化合物分解、转化为氨态氮的过程称为氨化反应。",
+    "options": [
+      {
+        "key": "对",
+        "text": "对"
+      },
+      {
+        "key": "错",
+        "text": "错"
+      }
+    ],
+    "answer": "对。\n蛋白质等有机氮经微生物作用转成氨氮称为氨化。氨氮继续氧化成亚硝酸盐氮、硝酸盐氮才是硝化。",
+    "grading": "judgment",
+    "correct": "对",
+    "note": "",
+    "courseSource": "第 4 章第 70–73 页"
+  },
+  {
+    "id": "bio-judge-30",
+    "source": "biological",
+    "paper": 2,
+    "section": "判断改错题",
+    "number": 30,
+    "prompt": "A²/O 工艺中，厌氧池、缺氧池、好氧池的主要功能依次是反硝化脱氮、释磷、硝化及吸磷。",
+    "options": [
+      {
+        "key": "对",
+        "text": "对"
+      },
+      {
+        "key": "错",
+        "text": "错"
+      }
+    ],
+    "answer": "错。\n依次为厌氧释磷、缺氧反硝化脱氮、好氧硝化和吸磷。原句把厌氧段和缺氧段的主要任务对调了。",
+    "grading": "judgment",
+    "correct": "错",
+    "note": "",
+    "courseSource": "第 4 章第 185–186 页"
+  },
+  {
+    "id": "bio-judge-31",
+    "source": "biological",
+    "paper": 2,
+    "section": "判断改错题",
+    "number": 31,
+    "prompt": "在生物脱氮工艺中，反硝化主要依靠反硝化菌完成，该菌属异养兼性厌氧菌，在无氧而有 NO₃⁻ 或 NO₂⁻ 存在时以其为电子受体进行反硝化反应。",
+    "options": [
+      {
+        "key": "对",
+        "text": "对"
+      },
+      {
+        "key": "错",
+        "text": "错"
+      }
+    ],
+    "answer": "对。\n按常规异养反硝化作答。缺氧时，兼性菌利用有机物供电子，以硝酸盐或亚硝酸盐作电子受体，最终生成氮气。也存在自养反硝化途径。",
+    "grading": "judgment",
+    "correct": "对",
+    "note": "",
+    "courseSource": "第 4 章第 78–80、87 页"
+  },
+  {
+    "id": "bio-judge-32",
+    "source": "biological",
+    "paper": 2,
+    "section": "判断改错题",
+    "number": 32,
+    "prompt": "在生物脱氮效果良好的 DE 双沟氧化沟前设置厌氧池，则可具备同步脱氮除磷功能。",
+    "options": [
+      {
+        "key": "对",
+        "text": "对"
+      },
+      {
+        "key": "错",
+        "text": "错"
+      }
+    ],
+    "answer": "对。\n双沟交替运行已有硝化和反硝化条件。前置厌氧池能增加释磷阶段，随后吸磷并排出富磷污泥，系统就具备脱氮除磷条件。",
+    "grading": "judgment",
+    "correct": "对",
+    "note": "",
+    "courseSource": "第 4 章第 177–178、185–186、211–217 页"
+  },
+  {
+    "id": "bio-judge-33",
+    "source": "biological",
+    "paper": 2,
+    "section": "判断改错题",
+    "number": 33,
+    "prompt": "SBR 工艺通过时间顺序控制，在同一反应器中完成除磷脱氮各种反应。",
+    "options": [
+      {
+        "key": "对",
+        "text": "对"
+      },
+      {
+        "key": "错",
+        "text": "错"
+      }
+    ],
+    "answer": "对。\n通过进水、搅拌、曝气等时序的安排，在同一池内依次创造厌氧、好氧、缺氧等条件，可完成释磷、吸磷、硝化及反硝化。",
+    "grading": "judgment",
+    "correct": "对",
+    "note": "",
+    "courseSource": "第 4 章第 119–123、173 页"
+  },
+  {
+    "id": "bio-judge-34",
+    "source": "biological",
+    "paper": 2,
+    "section": "判断改错题",
+    "number": 34,
+    "prompt": "硝化菌世代时间长，需要较长的污泥龄，而生物除磷需要较短污泥龄以通过剩余污泥排出磷，因此同步脱氮除磷系统应处理好泥龄的矛盾。",
+    "options": [
+      {
+        "key": "对",
+        "text": "对"
+      },
+      {
+        "key": "错",
+        "text": "错"
+      }
+    ],
+    "answer": "对。\n硝化菌生长慢，要有足够长的泥龄。泥龄过长又会减少排泥量，限制磷随富磷污泥排出。设计和运行需兼顾两者。",
+    "grading": "judgment",
+    "correct": "对",
+    "note": "",
+    "courseSource": "第 4 章第 77、98、189 页"
+  },
+  {
+    "id": "bio-judge-35",
+    "source": "biological",
+    "paper": 2,
+    "section": "判断改错题",
+    "number": 35,
+    "prompt": "生物除磷系统通常要求进水有机物浓度 C/P≥20，以保证厌氧区有足够的挥发性脂肪酸供聚磷菌吸收。",
+    "options": [
+      {
+        "key": "对",
+        "text": "对"
+      },
+      {
+        "key": "错",
+        "text": "错"
+      }
+    ],
+    "answer": "对。\n按本卷以 BOD₅/TP 表示碳磷比的经验写法，可取约 20 或以上。课件针对特定出水目标举的是 BOD/TP > 17。题中 C 的定义和有机物可利用性都很重要，不能直接把 COD/TP 与 BOD₅/TP 等同。",
+    "grading": "review",
+    "correct": "对",
+    "note": "",
+    "courseSource": "第 4 章第 97–98、252 页"
+  },
+  {
+    "id": "bio-judge-36",
+    "source": "biological",
+    "paper": 2,
+    "section": "判断改错题",
+    "number": 36,
+    "prompt": "与活性污泥法相比，生物膜法中生物固体平均停留时间（泥龄）与污水停留时间无关，因此世代时间长的硝化细菌等可以大量增殖，尤其在冬季低温条件下。",
+    "options": [
+      {
+        "key": "对",
+        "text": "对"
+      },
+      {
+        "key": "错",
+        "text": "错"
+      }
+    ],
+    "answer": "对。\n若“无关”指泥龄可与水力停留时间分开控制，则可判对。附着生长减少慢生长菌随水流失，低温时尤其利于保留硝化菌。水流剪切仍会影响脱膜，低温本身也会减慢增殖。",
+    "grading": "review",
+    "correct": "对",
+    "note": "",
+    "courseSource": "第 5 章第 21、23 页"
+  },
+  {
+    "id": "bio-judge-37",
+    "source": "biological",
+    "paper": 2,
+    "section": "判断改错题",
+    "number": 37,
+    "prompt": "生物膜法处理污水过程中，生物膜越厚越好，有机物降解越彻底。",
+    "options": [
+      {
+        "key": "对",
+        "text": "对"
+      },
+      {
+        "key": "错",
+        "text": "错"
+      }
+    ],
+    "answer": "错。\n生物膜应保持适当厚度并及时更新。膜过厚会限制氧和底物向内扩散，深层可能失活、产气并引起大块脱落。",
+    "grading": "judgment",
+    "correct": "错",
+    "note": "",
+    "courseSource": "第 5 章第 12–15、36 页"
+  },
+  {
+    "id": "bio-judge-38",
+    "source": "biological",
+    "paper": 2,
+    "section": "判断改错题",
+    "number": 38,
+    "prompt": "好氧塘和兼性塘的溶解氧主要靠塘内藻类的光合作用提供。",
+    "options": [
+      {
+        "key": "对",
+        "text": "对"
+      },
+      {
+        "key": "错",
+        "text": "错"
+      }
+    ],
+    "answer": "按课件判对。\n自然好氧塘和兼性塘上层的主要供氧途径是藻类光合作用，水面也有大气复氧。本题写的是“主要”，第 24 题说的是“仅仅”。前者允许有其他供氧途径，后者排除了大气复氧。",
+    "grading": "review",
+    "correct": "对",
+    "note": "",
+    "courseSource": "第 7 章第 4–5、7–8、15 页"
+  },
+  {
+    "id": "bio-judge-39",
+    "source": "biological",
+    "paper": 2,
+    "section": "判断改错题",
+    "number": 39,
+    "prompt": "好氧塘中藻类白天光合作用释放氧气，夜间光合作用停止，由于微生物耗氧，水中溶解氧浓度下降。",
+    "options": [
+      {
+        "key": "对",
+        "text": "对"
+      },
+      {
+        "key": "错",
+        "text": "错"
+      }
+    ],
+    "answer": "对。\n夜间光合作用停止，藻类与其他生物仍在呼吸耗氧，池水 DO 往往逐渐降低，常在黎明前后较低。",
+    "grading": "judgment",
+    "correct": "对",
+    "note": "",
+    "courseSource": "第 7 章第 5、7–8 页"
+  },
+  {
+    "id": "bio-judge-40",
+    "source": "biological",
+    "paper": 2,
+    "section": "判断改错题",
+    "number": 40,
+    "prompt": "人工湿地处理系统由于设计灵活、去除能力高于其他土地处理技术，而成为广泛应用的自然处理方法。",
+    "options": [
+      {
+        "key": "对",
+        "text": "对"
+      },
+      {
+        "key": "错",
+        "text": "错"
+      }
+    ],
+    "answer": "对。\n课件按人工湿地设计灵活、植物与基质和微生物协同去污的特点作此概括。具体去除能力取决于污染物种类、气候与负荷，不能推出任何湿地都优于所有其他土地处理技术。",
+    "grading": "review",
+    "correct": "对",
+    "note": "",
+    "courseSource": "第 7 章第 23、29–31 页"
+  },
+  {
+    "id": "bio-judge-41",
+    "source": "biological",
+    "paper": 2,
+    "section": "判断改错题",
+    "number": 41,
+    "prompt": "表面流人工湿地具有投资少、操作简便、运行费用低等优点，但占地面积较大、水力负荷低、去污能力有限。",
+    "options": [
+      {
+        "key": "对",
+        "text": "对"
+      },
+      {
+        "key": "错",
+        "text": "错"
+      }
+    ],
+    "answer": "对。\n水在基质表面缓慢流过，设施和管理较简单，但水深浅、单位面积处理能力有限，处理相同水量通常需要较大的面积。",
+    "grading": "judgment",
+    "correct": "对",
+    "note": "",
+    "courseSource": "第 7 章第 24 页"
+  },
+  {
+    "id": "bio-judge-42",
+    "source": "biological",
+    "paper": 2,
+    "section": "判断改错题",
+    "number": 42,
+    "prompt": "人工湿地相比活性污泥法或生物膜法占地面积小，出水水质受气温影响小。",
+    "options": [
+      {
+        "key": "对",
+        "text": "对"
+      },
+      {
+        "key": "错",
+        "text": "错"
+      }
+    ],
+    "answer": "错。\n与强化的活性污泥法或生物膜法相比，人工湿地通常占地更大，处理效果受气温和季节变化的影响也更大。",
+    "grading": "judgment",
+    "correct": "错",
+    "note": "",
+    "courseSource": "第 7 章第 3、29 页"
+  },
+  {
+    "id": "bio-judge-43",
+    "source": "biological",
+    "paper": 2,
+    "section": "判断改错题",
+    "number": 43,
+    "prompt": "与表面流人工湿地相比，潜流型人工湿地的处理效果更好。",
+    "options": [
+      {
+        "key": "对",
+        "text": "对"
+      },
+      {
+        "key": "错",
+        "text": "错"
+      }
+    ],
+    "answer": "对。\n按课件表 7-5 的典型工艺比较，潜流湿地能更充分发挥基质过滤和附着生物膜的作用，处理效果通常较好，同时要关注堵塞和维护。",
+    "grading": "judgment",
+    "correct": "对",
+    "note": "",
+    "courseSource": "第 7 章第 24–25、30 页"
+  },
+  {
+    "id": "bio-term-1",
+    "source": "biological",
+    "paper": 3,
+    "section": "名词解释",
+    "number": 1,
+    "prompt": "生物过滤法",
+    "options": [],
+    "answer": "生物过滤法使污水流过长有生物膜的滤料，靠膜的吸附、传质和微生物代谢去除污染物。普通滴滤池将污水布洒在滤床上，通过滤料孔隙通风，脱落的膜由后续沉淀分离。",
+    "grading": "self",
+    "correct": "",
+    "note": "",
+    "courseSource": "第 5 章第 42–46 页"
+  },
+  {
+    "id": "bio-term-2",
+    "source": "biological",
+    "paper": 3,
+    "section": "名词解释",
+    "number": 2,
+    "prompt": "BOD₅ 污泥负荷",
+    "options": [],
+    "answer": "单位质量活性污泥每天承受的进水 BOD₅ 质量。Nₛ = QS₀/(VX)，单位为 kg BOD₅/(kg MLSS·d)。Q 是日水量，S₀ 是进水 BOD₅ 浓度，V 是曝气池容积，X 是 MLSS，S₀ 和 X 采用相同浓度单位。",
+    "grading": "self",
+    "correct": "",
+    "note": "",
+    "courseSource": "第 4 章第 32–33 页"
+  },
+  {
+    "id": "bio-term-3",
+    "source": "biological",
+    "paper": 3,
+    "section": "名词解释",
+    "number": 3,
+    "prompt": "BOD₅ 容积负荷",
+    "options": [],
+    "answer": "单位有效反应器容积每天承受的进水 BOD₅ 质量。Nᵥ = QS₀/V，单位为 kg BOD₅/(m³·d)。若 Q 用 m³/d、S₀ 用 mg/L，分子需乘 10⁻³ 换成 kg/d。",
+    "grading": "self",
+    "correct": "",
+    "note": "",
+    "courseSource": "第 4 章第 33 页"
+  },
+  {
+    "id": "bio-term-4",
+    "source": "biological",
+    "paper": 3,
+    "section": "名词解释",
+    "number": 4,
+    "prompt": "污泥龄",
+    "options": [],
+    "answer": "污泥龄又称固体停留时间（SRT，θc），是生物固体在处理系统内平均停留的时间。稳态时用系统固体总质量除以每日离开系统的固体质量，单位为 d。",
+    "grading": "self",
+    "correct": "",
+    "note": "",
+    "courseSource": "第 4 章第 34–36 页"
+  },
+  {
+    "id": "bio-term-5",
+    "source": "biological",
+    "paper": 3,
+    "section": "名词解释",
+    "number": 5,
+    "prompt": "污泥容积指数（SVI）",
+    "options": [],
+    "answer": "取曝气池混合液静沉 30 min，每克干污泥所占的沉淀污泥体积，单位为 mL/g。SVI = 每升混合液沉淀污泥体积（mL/L）÷ MLSS（g/L），用于评价沉降和压实性能。",
+    "grading": "self",
+    "correct": "",
+    "note": "",
+    "courseSource": "第 4 章第 28–29 页"
+  },
+  {
+    "id": "bio-term-6",
+    "source": "biological",
+    "paper": 3,
+    "section": "名词解释",
+    "number": 6,
+    "prompt": "活性污泥",
+    "options": [],
+    "answer": "活性污泥是悬浮在混合液中、具有吸附和生物降解能力的絮状固体。由活性微生物、内源代谢残留物、难降解有机物和无机固体组成，正常处理城市污水时多呈黄褐色。",
+    "grading": "self",
+    "correct": "",
+    "note": "",
+    "courseSource": "第 4 章第 5–6、10–11、27 页"
+  },
+  {
+    "id": "bio-term-7",
+    "source": "biological",
+    "paper": 3,
+    "section": "名词解释",
+    "number": 7,
+    "prompt": "生物膜法",
+    "options": [],
+    "answer": "利用附着在载体表面生长的微生物膜，与污水接触并吸附、转化污染物的一类生物处理方法。典型装置包括生物滤池、生物转盘和接触氧化池。",
+    "grading": "self",
+    "correct": "",
+    "note": "",
+    "courseSource": "第 5 章第 9、12–15、40 页"
+  },
+  {
+    "id": "bio-term-8",
+    "source": "biological",
+    "paper": 3,
+    "section": "名词解释",
+    "number": 8,
+    "prompt": "剩余污泥量",
+    "options": [],
+    "answer": "为保持系统污泥量和泥龄稳定，每天从系统中排出的多余污泥量，常按干固体质量计，单位为 kg/d。忽略出水带泥和外来惰性固体时，稳态下约等于每天的污泥净增长量。",
+    "grading": "self",
+    "correct": "",
+    "note": "",
+    "courseSource": "第 4 章第 34–35、153 页"
+  },
+  {
+    "id": "bio-term-9",
+    "source": "biological",
+    "paper": 3,
+    "section": "名词解释",
+    "number": 9,
+    "prompt": "污泥膨胀",
+    "options": [],
+    "answer": "污泥絮体结构疏松或持水过多，使沉降、压实性能恶化，沉后体积增大、SVI 升高，严重时二沉池跑泥。可分为丝状菌膨胀和非丝状菌性黏性膨胀。",
+    "grading": "self",
+    "correct": "",
+    "note": "",
+    "courseSource": "第 4 章第 241–243 页"
+  },
+  {
+    "id": "bio-term-10",
+    "source": "biological",
+    "paper": 3,
+    "section": "名词解释",
+    "number": 10,
+    "prompt": "菌胶团",
+    "options": [],
+    "answer": "细菌及其分泌的胞外胶质物质相互黏结形成的聚集体，是活性污泥絮体的主体，具有吸附、降解、絮凝沉降和保护内部微生物的作用。",
+    "grading": "self",
+    "correct": "",
+    "note": "",
+    "courseSource": "第 4 章第 20 页"
+  },
+  {
+    "id": "bio-term-11",
+    "source": "biological",
+    "paper": 3,
+    "section": "名词解释",
+    "number": 11,
+    "prompt": "生物流化床技术",
+    "options": [],
+    "answer": "以砂、活性炭或陶粒等小颗粒为载体，通过上升水流或气水共同作用使挂膜颗粒处于流化状态，利用载体表面生物膜净化污水。特点是比表面积大、传质条件好。",
+    "grading": "self",
+    "correct": "",
+    "note": "",
+    "courseSource": "第 5 章第 90–93 页"
+  },
+  {
+    "id": "bio-term-12",
+    "source": "biological",
+    "paper": 3,
+    "section": "名词解释",
+    "number": 12,
+    "prompt": "污泥沉降比",
+    "options": [],
+    "answer": "污泥沉降比（SV 或 SV₃₀）是混合液静置 30 min 后，沉淀污泥体积占原混合液体积的百分比。SV = V沉/V样 × 100%。它会受污泥浓度影响。",
+    "grading": "self",
+    "correct": "",
+    "note": "",
+    "courseSource": "第 4 章第 28–29 页"
+  },
+  {
+    "id": "bio-term-13",
+    "source": "biological",
+    "paper": 3,
+    "section": "名词解释",
+    "number": 13,
+    "prompt": "稳定塘",
+    "options": [],
+    "answer": "稳定塘又称氧化塘，是利用天然或人工修建的塘体，让污水停留一定时间，借助沉淀、菌藻代谢、大气复氧等过程实现净化的处理设施。",
+    "grading": "self",
+    "correct": "",
+    "note": "",
+    "courseSource": "第 7 章第 4–5、15–16 页"
+  },
+  {
+    "id": "bio-term-14",
+    "source": "biological",
+    "paper": 3,
+    "section": "名词解释",
+    "number": 14,
+    "prompt": "污泥容积指数",
+    "options": [],
+    "answer": "污泥容积指数（SVI）是混合液静沉 30 min 后，单位干污泥质量对应的沉淀体积，单位为 mL/g。例如 SV = 30%、MLSS = 3 g/L，则 SVI = 300/3 = 100 mL/g。",
+    "grading": "self",
+    "correct": "",
+    "note": "",
+    "courseSource": "第 4 章第 28–29 页"
+  },
+  {
+    "id": "bio-term-15",
+    "source": "biological",
+    "paper": 3,
+    "section": "名词解释",
+    "number": 15,
+    "prompt": "凯氏氮",
+    "options": [],
+    "answer": "凯氏氮（TKN）指用凯氏法测得的有机氮与氨氮之和，按 N 计，不包括硝酸盐氮和亚硝酸盐氮。常用于估计污水的氮营养状况。",
+    "grading": "self",
+    "correct": "",
+    "note": "",
+    "courseSource": "第 1 章第 40 页"
+  },
+  {
+    "id": "bio-term-16",
+    "source": "biological",
+    "paper": 3,
+    "section": "名词解释",
+    "number": 16,
+    "prompt": "污泥龄",
+    "options": [],
+    "answer": "污泥龄表示生物固体在系统中的平均停留时间。若只计曝气池存泥，θc = VX/(QwXw + QₑXₑ)。分母分别为每天随排泥和出水离开系统的干固体质量，内部回流不计作损失。",
+    "grading": "self",
+    "correct": "",
+    "note": "",
+    "courseSource": "第 4 章第 34–36 页"
+  },
+  {
+    "id": "bio-term-17",
+    "source": "biological",
+    "paper": 3,
+    "section": "名词解释",
+    "number": 17,
+    "prompt": "污泥的厌氧消化",
+    "options": [],
+    "answer": "污泥厌氧消化是在无氧条件下，微生物经水解、酸化、产氢产乙酸、产甲烷等过程，把污泥中可降解有机物转化为以 CH₄、CO₂ 为主的沼气和较稳定残余物的过程。",
+    "grading": "self",
+    "correct": "",
+    "note": "",
+    "courseSource": "第 9 章第 57–58 页"
+  },
+  {
+    "id": "bio-term-18",
+    "source": "biological",
+    "paper": 3,
+    "section": "名词解释",
+    "number": 18,
+    "prompt": "化学需氧量",
+    "options": [],
+    "answer": "化学需氧量（COD）是在规定条件下用化学氧化剂氧化水样中的还原性物质，按消耗的氧化剂折算出的氧当量，单位为 mg O₂/L。污水中通常指重铬酸盐法 COD。",
+    "grading": "self",
+    "correct": "",
+    "note": "",
+    "courseSource": "第 1 章第 36–37 页"
+  },
+  {
+    "id": "bio-term-19",
+    "source": "biological",
+    "paper": 3,
+    "section": "名词解释",
+    "number": 19,
+    "prompt": "污泥负荷",
+    "options": [],
+    "answer": "污泥负荷（F/M）是单位时间、单位质量污泥承受的进水污染物质量。常用 Nₛ = QS₀/(VX) 表示。若分子改成 Q(S₀ − Sₑ)，表示的是污泥去除负荷。",
+    "grading": "self",
+    "correct": "",
+    "note": "",
+    "courseSource": "第 4 章第 17、32–33 页"
+  },
+  {
+    "id": "bio-term-20",
+    "source": "biological",
+    "paper": 3,
+    "section": "名词解释",
+    "number": 20,
+    "prompt": "反硝化",
+    "options": [],
+    "answer": "反硝化指微生物以硝酸盐或亚硝酸盐作电子受体，将其还原为气态氮的过程。常规污水处理中，缺氧条件下以有机物为电子供体，最终以 N₂ 逸出，并回补部分碱度。",
+    "grading": "self",
+    "correct": "",
+    "note": "",
+    "courseSource": "第 4 章第 78–80 页"
+  },
+  {
+    "id": "bio-term-21",
+    "source": "biological",
+    "paper": 3,
+    "section": "名词解释",
+    "number": 21,
+    "prompt": "BOD₅",
+    "options": [],
+    "answer": "五日生化需氧量（BOD₅）是水样在规定条件下，通常在 20 ℃ 避光培养 5 天，微生物生化氧化水中可降解物质所消耗的溶解氧量，以 mg O₂/L 表示。",
+    "grading": "self",
+    "correct": "",
+    "note": "",
+    "courseSource": "第 1 章第 34 页"
+  },
+  {
+    "id": "bio-term-22",
+    "source": "biological",
+    "paper": 3,
+    "section": "名词解释",
+    "number": 22,
+    "prompt": "生物接触氧化法",
+    "options": [],
+    "answer": "生物接触氧化法是在池内设置浸没填料并曝气，使污水与填料表面的生物膜充分接触，利用附着微生物及部分悬浮微生物代谢去除污染物的好氧处理方法。",
+    "grading": "self",
+    "correct": "",
+    "note": "",
+    "courseSource": "第 5 章第 61–63 页"
+  },
+  {
+    "id": "bio-term-23",
+    "source": "biological",
+    "paper": 3,
+    "section": "名词解释",
+    "number": 23,
+    "prompt": "污泥龄",
+    "options": [],
+    "answer": "污泥龄是系统内生物固体总量与每日排出系统的生物固体量之比，单位为 d。稳态且忽略出水带泥时，可简化为 θc = VX/ΔX。水力停留时间 V/Q 衡量的是水的停留时间。",
+    "grading": "self",
+    "correct": "",
+    "note": "",
+    "courseSource": "第 4 章第 31、34–36、153 页"
+  },
+  {
+    "id": "bio-term-24",
+    "source": "biological",
+    "paper": 3,
+    "section": "名词解释",
+    "number": 24,
+    "prompt": "氧利用效率",
+    "options": [],
+    "answer": "氧利用效率（Eₐ）指曝气过程中实际转移到水中的氧质量占所供空气中氧总质量的百分比。Eₐ = 转入水中的氧量/供入氧量 × 100%。按每度电转移的氧量评价的是动力效率。",
+    "grading": "self",
+    "correct": "",
+    "note": "",
+    "courseSource": "第 4 章第 63、69 页"
+  },
+  {
+    "id": "bio-term-25",
+    "source": "biological",
+    "paper": 3,
+    "section": "名词解释",
+    "number": 25,
+    "prompt": "滤池蝇",
+    "options": [],
+    "answer": "滤池蝇是常在生物滤池湿润的滤料和生物膜表面孳生的蛾蚋类小飞虫。幼虫可摄食膜上有机物，成虫比家蝇小，大量出现会产生环境卫生问题。",
+    "grading": "self",
+    "correct": "",
+    "note": "",
+    "courseSource": "第 5 章第 47–49 页"
+  },
+  {
+    "id": "bio-term-26",
+    "source": "biological",
+    "paper": 3,
+    "section": "名词解释",
+    "number": 26,
+    "prompt": "人工湿地法",
+    "options": [],
+    "answer": "人工湿地法是将污水有控制地引入种有湿生植物、配置基质的人工构筑系统，利用基质过滤吸附、植物吸收和根际及生物膜微生物的转化共同净化污水的方法。",
+    "grading": "self",
+    "correct": "",
+    "note": "",
+    "courseSource": "第 7 章第 23–31 页"
+  },
+  {
+    "id": "bio-term-27",
+    "source": "biological",
+    "paper": 3,
+    "section": "名词解释",
+    "number": 27,
+    "prompt": "MLSS",
+    "options": [],
+    "answer": "MLSS 是混合液悬浮固体浓度，即单位体积混合液中全部悬浮固体的干质量，通常用 mg/L 或 g/L 表示。包括挥发性和固定性悬浮固体，常用来表示曝气池污泥浓度。",
+    "grading": "self",
+    "correct": "",
+    "note": "",
+    "courseSource": "第 4 章第 10、27 页"
+  },
+  {
+    "id": "bio-term-28",
+    "source": "biological",
+    "paper": 3,
+    "section": "名词解释",
+    "number": 28,
+    "prompt": "MLVSS",
+    "options": [],
+    "answer": "MLVSS 是混合液挥发性悬浮固体浓度，按悬浮固体灼烧后的质量损失折算为单位体积浓度，常用 mg/L 表示。它近似反映有机性固体，含非活性有机物，不能全部视为活菌。",
+    "grading": "self",
+    "correct": "",
+    "note": "",
+    "courseSource": "第 4 章第 27 页"
+  },
+  {
+    "id": "bio-short-1",
+    "source": "biological",
+    "paper": 3,
+    "section": "简答题",
+    "number": 1,
+    "prompt": "简述生物膜法微生物相方面的特征。",
+    "options": [],
+    "answer": "① 载体把微生物留在系统内，单位体积生物量大，细菌、真菌、原生动物和后生动物等种类丰富。\n② 附着环境相对稳定，食物链较长，捕食关系较完整，剩余生物固体产量通常较少。\n③ 生物固体停留时间可长于水力停留时间，有利于保留硝化菌等生长缓慢的微生物。\n④ 氧和底物沿膜厚方向形成梯度，好氧、缺氧及厌氧微区可以共存，具备同时发生多种生化反应的条件。",
+    "grading": "self",
+    "correct": "",
+    "note": "",
+    "courseSource": "第 5 章第 12、19–24 页"
+  },
+  {
+    "id": "bio-short-2",
+    "source": "biological",
+    "paper": 3,
+    "section": "简答题",
+    "number": 2,
+    "prompt": "简述清水中氧转移系数 KLa 值的测定。",
+    "options": [],
+    "answer": "① 清水复氧试验。校准溶氧仪，在水深、温度和曝气量固定时，测定该工况下的饱和或平衡溶解氧 Cₛ。用亚硫酸钠等方法脱氧，待脱氧反应完成，记录初值 C₀。\n② 开始恒定曝气并充分混合，定时记录 DO 值 Cₜ，直到接近平衡。选取混合均匀且未接近饱和的有效读数。\n③ 清水不计生物耗氧，dC/dt = KLa(Cₛ − C)。积分得 ln[(Cₛ − C₀)/(Cₛ − Cₜ)] = KLa·t。以左式对 t 作图，直线斜率即 KLa。若改画 ln(Cₛ − Cₜ) 对 t，则斜率为 −KLa。\n④ 时间用 h，系数单位就是 h⁻¹。需换算至 20 ℃ 时，KLa₂₀ = KLa(T) / 1.024ᵀ⁻²⁰，T 为水温。也可按课件用 dC/dt 对 C 作图，取负斜率的绝对值。",
+    "grading": "self",
+    "correct": "",
+    "note": "",
+    "courseSource": "第 4 章第 55–63 页",
+    "links": [
+      [
+        "南华大学 · 清水充氧试验",
+        "https://cjxy.usc.edu.cn/_mediafile/csjsxy/2017/11/29/2opqtabud9.pdf#page=48"
+      ]
+    ]
+  },
+  {
+    "id": "bio-short-3",
+    "source": "biological",
+    "paper": 3,
+    "section": "简答题",
+    "number": 3,
+    "prompt": "简述活性污泥法实际运行过程中可能出现的异常情况。",
+    "options": [],
+    "answer": "① 污泥膨胀。絮体蓬松、沉降慢、SVI 增大，二沉池可跑泥。\n② 污泥解体。絮体破碎成细小颗粒，上清液和出水浑浊。\n③ 污泥腐化。污泥长时间滞留后厌氧分解，发黑、有异味并可能上浮。\n④ 反硝化上浮。污泥先沉降，再被反硝化产生的氮气托起，常见成块上浮。\n⑤ 泡沫异常。表面活性剂或某些疏水性微生物会造成大量、持久的泡沫。脱氮除磷系统还可能出现氨氮、总氮或总磷升高。",
+    "grading": "self",
+    "correct": "",
+    "note": "",
+    "courseSource": "第 4 章第 241–252 页"
+  },
+  {
+    "id": "bio-short-4",
+    "source": "biological",
+    "paper": 3,
+    "section": "简答题",
+    "number": 4,
+    "prompt": "简述氧化沟工艺的构造特征。",
+    "options": [],
+    "answer": "① 主体是闭合的环形沟道，可由直段、弯道、隔墙和导流墙组成单沟或多沟。\n② 沿沟设置转刷、转碟或表面曝气机等，兼有充氧、搅拌和水平推流作用，部分系统另设推进器。\n③ 设置进出水装置及泥水分离设施。分建式接二沉池并回流污泥，合建或交替运行的形式可在沟内完成分离。典型构型有卡鲁塞尔和奥贝尔氧化沟。",
+    "grading": "self",
+    "correct": "",
+    "note": "",
+    "courseSource": "第 4 章第 211–216 页"
+  },
+  {
+    "id": "bio-short-5",
+    "source": "biological",
+    "paper": 3,
+    "section": "简答题",
+    "number": 5,
+    "prompt": "简述生物脱氮的基本过程。",
+    "options": [],
+    "answer": "① 氨化。有机氮经微生物分解转为氨氮。\n② 硝化。好氧条件下，NH₄⁺ → NO₂⁻ → NO₃⁻，消耗氧和碱度。硝化改变氮的形态，氮仍在水中。\n③ 反硝化。缺氧条件下，反硝化菌利用电子供体，将硝酸盐或亚硝酸盐逐步还原为 N₂ 逸出，并回补部分碱度。前置反硝化系统通过混合液内回流把硝态氮送往缺氧区。\n④ 同化也使一部分氮进入细胞，随剩余污泥排出。氮气逸出和排泥才使系统总氮真正减少。",
+    "grading": "self",
+    "correct": "",
+    "note": "",
+    "courseSource": "第 4 章第 70–80、82、186 页"
+  },
+  {
+    "id": "bio-short-6",
+    "source": "biological",
+    "paper": 3,
+    "section": "简答题",
+    "number": 6,
+    "prompt": "简述微生物生长曲线的四个时期各有何特点。",
+    "options": [],
+    "answer": "① 适应期。微生物适应新环境，调整酶系统，细胞数增加较慢。\n② 对数增长期。底物充足，细胞快速增殖，耗氧速率高，游离细菌较多，絮凝沉降较差。\n③ 减速增长期。底物逐渐减少，增长放缓，絮体形成较好，兼有较强降解能力与良好沉降性，普通法常在该阶段工作。\n④ 内源呼吸期。外源底物不足，微生物消耗储备和自身组分，净增长量很小或为负，污泥趋于稳定。",
+    "grading": "self",
+    "correct": "",
+    "note": "",
+    "courseSource": "第 4 章第 15–19 页"
+  },
+  {
+    "id": "bio-short-7",
+    "source": "biological",
+    "paper": 3,
+    "section": "简答题",
+    "number": 7,
+    "prompt": "废水处理系统中，何谓一级处理、二级处理和三级处理？",
+    "options": [],
+    "answer": "一级处理以物理分离为主，用格栅、沉砂和初沉等去除粗大杂物、砂粒与可沉悬浮物，并去除部分颗粒态有机物。\n二级处理以生物转化和泥水分离为主，常用活性污泥法或生物膜法去除胶体及溶解性可降解有机物，并可结合生物脱氮除磷。\n三级处理又称深度处理，根据排放或回用目标，进一步去除残余悬浮物、氮磷、难降解有机物等，可用混凝过滤、吸附、膜分离等。具体分级应以处理目标为准。",
+    "grading": "self",
+    "correct": "",
+    "note": "",
+    "courseSource": "第 1 章第 60 页"
+  },
+  {
+    "id": "bio-short-8",
+    "source": "biological",
+    "paper": 3,
+    "section": "简答题",
+    "number": 8,
+    "prompt": "简述废水生物除磷的基本原理。",
+    "options": [],
+    "answer": "① 厌氧释磷。聚磷菌水解胞内聚磷，释放磷酸盐，取得能量摄取挥发性脂肪酸，把碳储存为 PHA，如 PHB。\n② 过量吸磷。到好氧区后，聚磷菌氧化储存的 PHA 获能，从水中吸收超过此前释放量的磷并合成聚磷。部分反硝化聚磷菌还可在缺氧区吸磷。\n③ 排泥除磷。定期排出富磷剩余污泥，使磷离开系统。若仅有释磷和吸磷而不排泥，磷仍在系统内循环。",
+    "grading": "self",
+    "correct": "",
+    "note": "",
+    "courseSource": "第 4 章第 91–98、177 页"
+  },
+  {
+    "id": "bio-short-9",
+    "source": "biological",
+    "paper": 3,
+    "section": "简答题",
+    "number": 9,
+    "prompt": "简述生物膜的构造及其进行生化反应时物质的传递过程。",
+    "options": [],
+    "answer": "① 按典型成熟膜剖面，从载体向外依次为缺氧或厌氧层、好氧层、附着水层、流动水层。后两层属于水相。薄膜内可能不出现厌氧层。\n② 流动水补给有机物和氧，溶解性物质穿过附着水层并沿浓度梯度向膜内扩散。颗粒物先被截留或吸附，水解成小分子后再利用。\n③ 外层消耗氧和底物，内层因供氧受限发生缺氧或厌氧反应。代谢产物向外扩散，水流带走产物和脱落老膜，载体表面再长出新膜。",
+    "grading": "self",
+    "correct": "",
+    "note": "",
+    "courseSource": "第 5 章第 9、12–15、30、36 页"
+  },
+  {
+    "id": "bio-short-10",
+    "source": "biological",
+    "paper": 3,
+    "section": "简答题",
+    "number": 10,
+    "prompt": "简述生物接触氧化法实质及其基本构造组成。",
+    "options": [],
+    "answer": "实质是将生物膜载体浸在曝气池中，以附着生长为主，并利用少量悬浮絮体。在充氧与混合作用下，污水反复接触膜面，微生物代谢去除有机物和氨氮。\n主要构造包括池体、填料及支承架、池底布气和供气设备、进水布水与出水集水装置。常设后续沉淀设施分离脱落生物膜，一般无须靠污泥回流维持生物量。",
+    "grading": "self",
+    "correct": "",
+    "note": "",
+    "courseSource": "第 5 章第 61–65、80–81、87 页"
+  },
+  {
+    "id": "bio-short-11",
+    "source": "biological",
+    "paper": 3,
+    "section": "简答题",
+    "number": 11,
+    "prompt": "简述污泥厌氧消化的影响因素，并说明在操作上应如何进行控制，以维持较好的消化进程？",
+    "options": [],
+    "answer": "① 温度与停留时间。消化速率受温度影响，课件列举中温 33～38 ℃、高温 53～55 ℃。在选定温区保持稳定，停留时间应足以完成有机物转化。\n② 负荷与进泥。保持进泥量和有机负荷相对均匀，避免突然超负荷导致酸性中间产物积累。\n③ pH、挥发性脂肪酸与碱度。关注酸积累、缓冲能力和 pH 的趋势，维持接近中性的环境，若出现明显酸化应检查负荷与缓冲能力。\n④ 混合与环境。保持厌氧条件、适度搅拌，减少分层、浮渣和死区。检查进泥营养平衡及氨、硫化物、重金属等抑制性组分。\n⑤ 综合判断。结合有机物降解率、产气量及甲烷比例判断消化是否稳定，避免只根据单次 pH 下结论。",
+    "grading": "self",
+    "correct": "",
+    "note": "",
+    "courseSource": "第 9 章第 57–65、71–78、85 页"
+  },
+  {
+    "id": "bio-short-12",
+    "source": "biological",
+    "paper": 3,
+    "section": "简答题",
+    "number": 12,
+    "prompt": "简述 SBR 法的工艺周期及工艺特点。",
+    "options": [],
+    "answer": "典型周期为进水 → 反应 → 沉淀 → 排水 → 闲置。进水后通过曝气或搅拌完成生物反应，随后停止扰动让污泥沉降，用滗水器排上清液，按需排泥并进入下一周期。\n优点是同一池按时间分工，常规工艺无需另设二沉池和污泥回流，静沉受进出水干扰小，周期可调，适当设置厌氧、缺氧、好氧时段可脱氮除磷。\n局限是排水间歇，对滗水及自动控制要求高。连续来水或下游需要均匀流量时，常需多池交替或调节设施。",
+    "grading": "self",
+    "correct": "",
+    "note": "",
+    "courseSource": "第 4 章第 119–125、173 页"
+  },
+  {
+    "id": "bio-short-13",
+    "source": "biological",
+    "paper": 3,
+    "section": "简答题",
+    "number": 13,
+    "prompt": "简述活性污泥反应（净化）机理。",
+    "options": [],
+    "answer": "① 吸附与絮凝。污泥絮体表面大且有黏性，先快速捕获胶体和细小悬浮物。此时污染物只是从水相转移到泥相。\n② 水解和代谢。胞外酶把大分子、颗粒有机物水解为小分子。微生物吸收后，一部分被氧化成 CO₂ 和水并供能，另一部分合成新细胞。底物不足时发生内源呼吸。\n③ 沉淀与回流。二沉池分离泥水，回流污泥维持生物量，剩余污泥带走净增长的固体，完成水相净化。",
+    "grading": "self",
+    "correct": "",
+    "note": "",
+    "courseSource": "第 4 章第 20–26、154 页"
+  },
+  {
+    "id": "bio-short-14",
+    "source": "biological",
+    "paper": 3,
+    "section": "简答题",
+    "number": 14,
+    "prompt": "简述活性污泥处理系统中，影响初期吸附去除速度的因素。",
+    "options": [],
+    "answer": "① 污泥性质。活性、比表面积、胞外黏性物质和絮体结构决定可利用的吸附位点。处于适度饥饿、再生良好状态的污泥通常吸附能力较强。\n② 污水性质。胶体和细小悬浮物容易被絮体捕获，溶解性物质更多依靠后续代谢，进水浓度和颗粒组成会改变初期去除速度。\n③ 接触条件。污泥浓度、混合强度和接触时间影响碰撞与传质。混合不足会减少接触，过强剪切可能破坏絮体。",
+    "grading": "self",
+    "correct": "",
+    "note": "",
+    "courseSource": "第 4 章第 20–22 页"
+  },
+  {
+    "id": "bio-short-15",
+    "source": "biological",
+    "paper": 3,
+    "section": "简答题",
+    "number": 15,
+    "prompt": "简述活性污泥净化反应系统的影响因素。",
+    "options": [],
+    "answer": "① 进水条件。水量与污染物负荷的波动、可生化性、有毒物质和盐度都会影响净化效果。\n② 生物反应环境。温度、pH、碱度、DO 和营养比例要与目标过程匹配。普通好氧处理常参考 BOD₅∶N∶P = 100∶5∶1，好氧末端 DO 约 2 mg/L。\n③ 工艺参数。污泥浓度、污泥负荷、泥龄、停留时间、回流比和排泥量共同决定生物量及反应时间。\n④ 混合与分离。曝气混合影响传质，絮凝沉降和二沉池负荷决定污泥能否保留以及出水 SS 高低。",
+    "grading": "self",
+    "correct": "",
+    "note": "",
+    "courseSource": "第 4 章第 9、231–240 页"
+  },
+  {
+    "id": "bio-short-16",
+    "source": "biological",
+    "paper": 3,
+    "section": "简答题",
+    "number": 16,
+    "prompt": "传统活性污泥法的工艺特征及存在不足。",
+    "options": [],
+    "answer": "工艺上，原水与回流污泥在曝气池前端混合，沿池长推流，末端混合液进入二沉池。上清液排出，底泥一部分回流、一部分排放。沿程有机物浓度和耗氧速率逐渐降低，出水有机物去除效果较好。\n不足有三点。均匀供气时前段易缺氧、后段易供氧过剩。单点进水使首段对冲击负荷和有毒物质敏感。池容和占地较大，单一好氧流程也难以同时满足较高的脱氮除磷要求。",
+    "grading": "self",
+    "correct": "",
+    "note": "",
+    "courseSource": "第 4 章第 7–8、106–109、154 页"
+  },
+  {
+    "id": "bio-short-17",
+    "source": "biological",
+    "paper": 3,
+    "section": "简答题",
+    "number": 17,
+    "prompt": "简述氧化沟在水流混合方面的主要特征。",
+    "options": [],
+    "answer": "沿沟看，曝气或推进设备使混合液沿闭合沟道单向流动，单圈近似推流。经过曝气点后 DO 升高，沿程耗氧又使 DO 降低。\n看整个系统，沟内循环水量远大于进水量，混合液排出前绕行多圈，新进污水很快被稀释，整体接近完全混合。两种特征并存，既能缓冲进水冲击，又能形成局部好氧和缺氧区。",
+    "grading": "self",
+    "correct": "",
+    "note": "",
+    "courseSource": "第 4 章第 211–215 页"
+  },
+  {
+    "id": "bio-short-18",
+    "source": "biological",
+    "paper": 3,
+    "section": "简答题",
+    "number": 18,
+    "prompt": "简述氧化沟在工艺方面的主要特征。",
+    "options": [],
+    "answer": "① 典型氧化沟常按延时曝气运行，负荷较低、停留时间和泥龄较长，剩余污泥少而较稳定，常可省去初沉池。\n② 多次循环可均衡水质，抗冲击能力较强，出水稳定。沿沟分区或交替曝气有利于硝化和反硝化，增设厌氧段并排出富磷污泥可强化除磷。\n③ 曝气兼有供氧、混合与推流功能。常规沟体较浅、占地较大，低温时受散热影响，应兼顾供氧和维持沟内流速。",
+    "grading": "self",
+    "correct": "",
+    "note": "",
+    "courseSource": "第 4 章第 109、211–217 页"
+  },
+  {
+    "id": "bio-short-19",
+    "source": "biological",
+    "paper": 3,
+    "section": "简答题",
+    "number": 19,
+    "prompt": "简述表示活性污泥沉降性能的指标，并做相应解释。",
+    "options": [],
+    "answer": "① SV₃₀（污泥沉降比）= 静沉 30 min 的污泥体积/原混合液体积 × 100%。测量直观，但同一沉降性能下，污泥越浓，沉后体积通常越大。\n② SVI（污泥容积指数）= 每升混合液静沉 30 min 后的污泥体积（mL/L）÷ MLSS（g/L），单位 mL/g。它消除了部分浓度差异，便于比较。\n③ 例如 1 L 混合液沉出 200 mL、MLSS = 2.5 g/L，则 SV = 20%，SVI = 80 mL/g。课件中城市污水常见 SVI 为 70～100 mL/g，超过 150 mL/g 应警惕膨胀，还需结合上清液和絮体状态。",
+    "grading": "self",
+    "correct": "",
+    "note": "",
+    "courseSource": "第 4 章第 28–29、38–39 页"
+  },
+  {
+    "id": "bio-short-20",
+    "source": "biological",
+    "paper": 3,
+    "section": "简答题",
+    "number": 20,
+    "prompt": "试从氧转移原理分析提高氧转移效率的方法。",
+    "options": [],
+    "answer": "氧传递速率可写成 dC/dt = KLa(Cₛ − C)。提高转移速率可从传质系数、接触面积和推动力入手。\n① 增大单位体积气液接触面积 a。采用细气泡、均匀布气，减少气泡聚并和局部短路。\n② 提高液膜传质系数 KL。适当增强湍动与界面更新，减小液膜阻力，保持扩散器清洁。\n③ 增大传质推动力并延长接触。适当提高扩散器淹没深度或氧分压，利用水流延长气泡停留时间。\n④ 按需分区供气，满足目标 DO 后避免过度曝气。提高供气量可能增加总供氧速率，却未必提高单位供氧利用率或动力效率。",
+    "grading": "self",
+    "correct": "",
+    "note": "",
+    "courseSource": "第 4 章第 55–64、67–69 页"
+  },
+  {
+    "id": "bio-short-21",
+    "source": "biological",
+    "paper": 3,
+    "section": "简答题",
+    "number": 21,
+    "prompt": "简述有机污水处理系统中水解酸化池与厌氧消化池的异同。",
+    "options": [],
+    "answer": "共同点是都利用无氧环境中的微生物转化有机物，都包含水解、产酸过程，并受温度、pH、负荷及停留时间影响。\n水解酸化池侧重前段反应，把颗粒态、大分子有机物转成溶解态小分子和有机酸，改善后续可生化性。停留时间较短，允许偏酸性，目标是改变有机物形态，COD 未必显著下降。\n厌氧消化池则把反应推进至产乙酸和产甲烷阶段，目的为降低有机物总量、稳定污泥并回收沼气。通常需要更长的泥龄、较稳定的温度和近中性的缓冲条件，还须考虑集气设施。",
+    "grading": "self",
+    "correct": "",
+    "note": "",
+    "courseSource": "第 15 章第 32–38 页，第 9 章第 57–65、85 页"
+  },
+  {
+    "id": "bio-short-22",
+    "source": "biological",
+    "paper": 3,
+    "section": "简答题",
+    "number": 22,
+    "prompt": "简述膜生物反应器（MBR）相较于普通活性污泥法的区别（从泥水分离方式、MLSS 浓度、污泥龄控制、占地大小、出水 SS 五个维度比较）。",
+    "options": [],
+    "answer": "普通活性污泥法靠污泥沉降实现泥水分离，MBR 用膜截留固体。这个差别影响下面五项指标。表内浓度为典型量级，实际取值随设计而变。",
+    "grading": "self",
+    "correct": "",
+    "note": "",
+    "courseSource": "第 4 章第 106、126–128、154、218 页",
+    "links": [
+      [
+        "生态环境部 · HJ 2010—2011 第 8.2.2 条",
+        "https://www.mee.gov.cn/ywgz/fgbz/bz/bzwb/other/hjbhgc/201110/W020120130568636516653.pdf#page=13"
+      ]
+    ],
+    "table": [
+      [
+        "比较维度",
+        "普通活性污泥法",
+        "膜生物反应器（MBR）"
+      ],
+      [
+        "泥水分离",
+        "二沉池靠重力沉淀，依赖絮体沉降性。",
+        "微滤膜或超滤膜截留污泥，通常替代二沉池。"
+      ],
+      [
+        "MLSS 浓度",
+        "受二沉池固体负荷和回流能力限制，传统推流法常约 1.5～2.5 g/L。",
+        "膜截留可维持较高浓度。例如 HJ 2010—2011 列出的浸没式缺氧–膜生物反应池为 6～12 g/L，具体取决于池型。"
+      ],
+      [
+        "污泥龄控制",
+        "靠排泥控制，也受出水带泥、沉降和回流条件影响。",
+        "膜对污泥截留率高，主要靠排泥控制，更容易在较短水力停留时间下维持较长泥龄。"
+      ],
+      [
+        "占地大小",
+        "需布置曝气池及二沉池，通常较大。",
+        "可提高池内污泥浓度，通常省去二沉池，整体较紧凑。"
+      ],
+      [
+        "出水 SS",
+        "受沉降性能和水力冲击影响，跑泥时上升。",
+        "膜完整且正常运行时 SS 很低，通常接近零。"
+      ]
+    ]
+  },
+  {
+    "id": "bio-short-23",
+    "source": "biological",
+    "paper": 3,
+    "section": "简答题",
+    "number": 23,
+    "prompt": "简述生物脱氮除磷的 AAO 工艺与 AOA 工艺的区别（从混合液内回流、反硝化位置、除磷路径、碳源利用）。",
+    "options": [],
+    "answer": "AAO（A²/O）为厌氧 → 缺氧 → 好氧，AOA 为厌氧 → 好氧 → 缺氧。核心差别是反硝化段放在硝化段之前还是之后。以下按典型连续流系统比较，污泥外回流与硝化液内回流分开考虑。",
+    "grading": "self",
+    "correct": "",
+    "note": "",
+    "courseSource": "第 4 章第 81、92–94、185–189 页",
+    "links": [
+      [
+        "《净水技术》· AOA 同步脱氮除磷综述",
+        "https://www.jsjs1982.com/portal/article/index.html?id=1180"
+      ],
+      [
+        "中国市政中南院技术分享 · 后置缺氧与内碳源",
+        "https://www.water8848.com/news/202410/01/160228.html"
+      ]
+    ],
+    "table": [
+      [
+        "比较维度",
+        "AAO（厌氧–缺氧–好氧）",
+        "AOA（厌氧–好氧–缺氧）"
+      ],
+      [
+        "混合液内回流",
+        "通常从好氧末端回流硝化液到前置缺氧段。",
+        "硝化液顺流进入后置缺氧段，基本流程可省去专门的硝化液内回流，仍可有污泥外回流。"
+      ],
+      [
+        "反硝化位置",
+        "中间的缺氧段，属于前置反硝化。",
+        "末端的缺氧段，属于后置反硝化。"
+      ],
+      [
+        "除磷路径",
+        "典型过程是厌氧释磷、好氧过量吸磷，也可有缺氧吸磷。",
+        "厌氧释磷并储碳，好氧吸磷。若保留足够内碳源，反硝化聚磷菌还可在末段缺氧吸磷。两者最终均靠排泥除磷。"
+      ],
+      [
+        "碳源利用",
+        "反硝化主要利用进水易降解有机物，与厌氧储碳可能存在竞争。",
+        "厌氧段先储存内碳源，如 PHA。末端可用储存碳进行内源反硝化，减少外加碳需求，效果受储碳量和好氧段消耗量限制。"
+      ]
+    ]
+  },
+  {
+    "id": "bio-calc-1",
+    "source": "biological",
+    "paper": 4,
+    "section": "计算题",
+    "number": 1,
+    "prompt": "生活污水量 Q = 5 000 m³/d，进水 BOD₅ 为 200 mg/L，出水要求 ≤ 20 mg/L。活性污泥法的污泥负荷 Nₛ = 0.3 kg BOD₅/(kg MLSS·d)，MLSS = 2 600 mg/L。取 1 000 mL 混合液静沉 30 min，沉淀污泥为 200 mL。污泥产率 Y = 0.5，自身氧化率 Kd = 0.05 d⁻¹。求（1）曝气池容积（2）每日新增污泥量（3）污泥龄（4）水力停留时间（5）SV 和 SVI。",
+    "options": [],
+    "answer": "按题给 MLSS 简化，V ≈ 1 282.05 m³，ΔX ≈ 283.33 kg/d，θc ≈ 11.76 d，HRT ≈ 6.15 h，SV = 20%，SVI ≈ 76.92 mL/g。\n（1）按进水负荷求池容。取 S₀ = 0.200 kg/m³，Sₑ = 0.020 kg/m³，X = 2.60 kg/m³。每日进入的 BOD₅ 为 5 000 × 0.200 = 1 000 kg/d。\nV = QS₀/(NₛX) = 1 000/(0.3 × 2.60) ≈ 1 282.05 m³。池内污泥质量 VX = 1 000/0.3 ≈ 3 333.33 kg。\n（2）计算产量要用去除量。每天去除 BOD₅ 为 Q(S₀ − Sₑ) = 5 000 × 0.180 = 900 kg/d。按简化式把题给污泥浓度用于衰减项。\nΔX = YQ(S₀ − Sₑ) − KdVX = 0.5 × 900 − 0.05 × 3 333.33 ≈ 283.33 kg/d。前一项 450 kg/d 是总合成量。\n（3）按稳态、忽略出水带泥和二沉池存泥，θc = VX/ΔX ≈ 3 333.33/283.33 ≈ 11.76 d。\n（4）按原污水流量计算，HRT = 24V/Q = 24 × 1 282.05/5 000 ≈ 6.15 h。\n（5）SV = 200/1 000 × 100% = 20%。每升沉淀污泥 200 mL，MLSS 为 2.60 g/L，故 SVI = 200/2.60 ≈ 76.92 mL/g。",
+    "grading": "self",
+    "correct": "",
+    "note": "课件第 153 页衰减项用 MLVSS。若 Y 按 VSS 计，令 f = MLVSS/MLSS，则 ΔXᵥ = 450 − 166.67f，θc = 3 333.33f/ΔXᵥ。题目未给 f。另按第 27 页的城市污水经验值 f = 0.75，得净增挥发性污泥 325 kg/d、同一 VSS 基准泥龄 7.69 d。不能把 VSS 产量和 MLSS 存量直接相除。",
+    "courseSource": "第 4 章第 27–36、50、136、153 页"
+  },
+  {
+    "id": "bio-calc-2",
+    "source": "biological",
+    "paper": 4,
+    "section": "计算题",
+    "number": 2,
+    "prompt": "活性污泥系统处理水量 Q = 3 000 m³/d，曝气池容积 V = 500 m³，MLSS = 2 000 mg/L，进水 BOD₅ 为 150 mg/L。分别计算 BOD₅ 污泥负荷率 Nₛ 和 BOD₅ 容积负荷率 Nᵥ。",
+    "options": [],
+    "answer": "Nₛ = 0.45 kg BOD₅/(kg MLSS·d)，Nᵥ = 0.90 kg BOD₅/(m³·d)。\n（1）统一单位。S₀ = 0.150 kg/m³，X = 2.00 kg/m³。每日进水 BOD₅ 质量 QS₀ = 3 000 × 0.150 = 450 kg/d，池内污泥总量 VX = 500 × 2.00 = 1 000 kg。\n（2）按污泥质量分摊，Nₛ = QS₀/(VX) = 450/1 000 = 0.45 kg BOD₅/(kg MLSS·d)。\n（3）按池容分摊，Nᵥ = QS₀/V = 450/500 = 0.90 kg BOD₅/(m³·d)。\n验算时用 Nᵥ = XNₛ = 2.00 × 0.45 = 0.90。两个负荷使用同一进水有机物质量，分母不同。",
+    "grading": "self",
+    "correct": "",
+    "note": "",
+    "courseSource": "第 4 章第 32–33 页"
+  },
+  {
+    "id": "bio-calc-3",
+    "source": "biological",
+    "paper": 4,
+    "section": "计算题",
+    "number": 3,
+    "prompt": "空气扩散装置安装在曝气池水面下 5 m 处，氧转移效率为 10%。水温 25 ℃，该温度下常压氧的饱和浓度 Cₛ = 8.4 mg/L。求曝气池内平均的溶解氧饱和浓度。",
+    "options": [],
+    "answer": "平均饱和溶解氧浓度约为 10.09 mg/L。\n（1）求池底扩散器出口的绝对压力。取标准大气压 P₀ = 101 300 Pa，静水压为 9 800 × 5 = 49 000 Pa。\nPᵦ = P₀ + 9 800h = 150 300 Pa。\n（2）求逸出气体含氧率。以 100 份干空气为基准，21 份氧转移了 10%，剩 18.9 份氧和 79 份其他气体。尾气总体积也随之减小。\nOₜ = 21(1 − 0.10)/[79 + 21(1 − 0.10)] × 100% ≈ 19.3054%。\n（3）底部和液面分别按氧分压修正，再求平均。\n平均 Cₛ = (8.4/2) × (150 300/101 300 + 19.3054/21) ≈ 10.09 mg/L。\n底部水压使饱和值提高，水面尾气含氧率下降使饱和值降低。所求是平衡饱和浓度，实际运行时的 DO 通常低得多。",
+    "grading": "self",
+    "correct": "",
+    "note": "",
+    "courseSource": "第 4 章第 62–63、69 页"
+  },
+  {
+    "id": "bio-calc-4",
+    "source": "biological",
+    "paper": 4,
+    "section": "计算题",
+    "number": 4,
+    "prompt": "某城 100 000 人，排水量标准 200 L/(人·d)，人均 BOD₅ 为 27 g/d。另有肉类加工厂排水 1 500 m³/d，BOD₅ 为 1 800 mg/L。混合污水用高负荷生物滤池处理后直接排放，要求 Sₑ ≤ 30 mg/L。滤层深度 2.0 m，α = Sₐ/Sₑ = 4.4，Sₐ 为喷洒水 BOD₅。求（1）污水水量 Q（2）原污水 BOD₅ 浓度 S₀（3）回流比 R。",
+    "options": [],
+    "answer": "Q = 21 500 m³/d，S₀ ≈ 251.16 mg/L，R ≈ 1.168，即 116.8%。\n（1）生活污水量为 100 000 × 200/1 000 = 20 000 m³/d。加上工业废水，Q = 20 000 + 1 500 = 21 500 m³/d。\n（2）先合计每天的 BOD₅ 质量。生活污水为 100 000 × 27/1 000 = 2 700 kg/d，工业废水为 1 500 × 1 800/1 000 = 2 700 kg/d。\nS₀ = (2 700 + 2 700) × 1 000/21 500 ≈ 251.16 mg/L。\n（3）取设计出水 Sₑ = 30 mg/L，喷洒水 Sₐ = 4.4 × 30 = 132 mg/L。设 R = 回流水量/原污水量，混合前后 BOD₅ 守恒，即 QS₀ + RQSₑ = (1 + R)QSₐ。\nR = (S₀ − Sₐ)/(Sₐ − Sₑ) = (251.1628 − 132)/(132 − 30) ≈ 1.1683。\n验算所得回流水量约 25 118 m³/d。回流量可超过原水量。题中已给 α，直接用它求 Sₐ，无须再用滤层深度查表。",
+    "grading": "self",
+    "correct": "",
+    "note": "",
+    "courseSource": "第 5 章第 48–51 页"
+  },
+  {
+    "id": "bio-calc-5",
+    "source": "biological",
+    "paper": 4,
+    "section": "计算题",
+    "number": 5,
+    "prompt": "某城镇面积 160 公顷，人口密度 400 人/公顷，排水定额 120 L/(人·d)，BOD₅ 为 20 g/(人·d)。一座工厂排污水 1 500 m³/d，BOD₅ 为 1 600 mg/L。混合后采用回流式生物滤池，要求出水 BOD₅ 为 30 mg/L，回流混合后的滤池进水 BOD₅ 为 180 mg/L。求（1）污水水量 Q（2）原污水 BOD₅ 浓度 S₀（3）回流比 R。",
+    "options": [],
+    "answer": "Q = 9 180 m³/d，S₀ ≈ 400.87 mg/L，R ≈ 1.472，即 147.2%。\n（1）人口为 160 × 400 = 64 000 人。生活污水量为 64 000 × 120/1 000 = 7 680 m³/d，故 Q = 7 680 + 1 500 = 9 180 m³/d。\n（2）生活 BOD₅ 为 64 000 × 20/1 000 = 1 280 kg/d。工业 BOD₅ 为 1 500 × 1 600/1 000 = 2 400 kg/d。\nS₀ = (1 280 + 2 400) × 1 000/9 180 ≈ 400.87 mg/L。\n（3）原污水和回流水混合，S₀ + RSₑ = (1 + R)Sₐ。取 Sₐ = 180 mg/L，Sₑ = 30 mg/L。\nR = (S₀ − Sₐ)/(Sₐ − Sₑ) = (400.8715 − 180)/(180 − 30) ≈ 1.4725。\n验算所得回流水量约 13 517 m³/d。先合并城镇和工厂来水求 S₀，再加入回流水稀释至 180 mg/L，两个混合步骤不能颠倒。",
+    "grading": "self",
+    "correct": "",
+    "note": "",
+    "courseSource": "第 5 章第 48–51 页"
+  },
+  {
+    "id": "bio-calc-6",
+    "source": "biological",
+    "paper": 4,
+    "section": "计算题",
+    "number": 6,
+    "prompt": "活性污泥法处理水量 Q = 1 000 m³/d，进水 BOD₅ 为 300 mg/L，出水要求为 20 mg/L，MLSS = 2 000 mg/L。100 mL 混合液静沉 30 min，沉淀污泥为 20 mL。污泥负荷 0.2 kg BOD₅/(kg MLSS·d)，污泥产率 0.5，自身氧化率 0.05 d⁻¹。求（1）曝气池有效容积（2）SVI（3）沉降污泥浓度 Xᵣ（4）每日新增污泥量 ΔX（5）污泥回流比。",
+    "options": [],
+    "answer": "按题给 MLSS 和静沉试验简化，V = 750 m³，SVI = 100 mL/g，Xᵣ = 10 000 mg/L，ΔX = 65 kg/d，R = 25%。\n（1）进水 BOD₅ 质量为 1 000 × 0.300 = 300 kg/d。X = 2.00 kg/m³，故 V = QS₀/(NₛX) = 300/(0.2 × 2.00) = 750 m³。\n（2）SV = 20/100 = 20%。换算为每升混合液沉出 200 mL，SVI = 200/2.00 = 100 mL/g。\n（3）按上清液不带泥、全部污泥集中在沉淀层估算。原样中干固体有 0.100 L × 2.00 g/L = 0.20 g。\nXᵣ = 0.20 g/0.020 L = 10 g/L = 10 000 mg/L。\n（4）每日去除 BOD₅ 为 1 000 × (0.300 − 0.020) = 280 kg/d。池内污泥总量为 750 × 2 = 1 500 kg。\nΔX = YQ(S₀ − Sₑ) − KdVX = 0.5 × 280 − 0.05 × 1 500 = 65 kg/d。\n（5）按简化回流固体平衡 RQXᵣ = (1 + R)QX，得 R = X/(Xᵣ − X) = 2/(10 − 2) = 0.25，即 25%。回流量为 250 m³/d。",
+    "grading": "self",
+    "correct": "",
+    "note": "若衰减项用 MLVSS，设 f = MLVSS/MLSS，净增挥发性污泥为 140 − 75f kg/d。若另取 f = 0.75，则为 83.75 kg/d。上面用量筒沉降污泥近似回流污泥，若另按二沉池经验浓缩系数 r = 1.2 修正，则 Xᵣ ≈ 12 g/L、R ≈ 20%。题目没有指定这两个修正参数。",
+    "courseSource": "第 4 章第 27–36、148、153、236 页"
   }
 ];

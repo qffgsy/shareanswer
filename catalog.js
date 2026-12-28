@@ -41,6 +41,10 @@
   function matches(item, query) {
     var words = clean(query).toLocaleLowerCase().split(' ').filter(Boolean);
     var text = clean([item.subject, item.number, item.title, item.search].join(' ')).toLocaleLowerCase();
+    if (item.source === 'biological') {
+      text = text.normalize('NFKC').replace(/a2\/o/g, 'a2o');
+      words = words.map(function (word) { return word.normalize('NFKC').replace(/a2\/o/g, 'a2o'); });
+    }
     return words.every(function (word) { return text.indexOf(word) !== -1; });
   }
 
@@ -66,10 +70,14 @@
       '名词解释': 'term', '简答题': 'short', '论述题': 'essay', '计算题': 'calculation' };
     return (Array.isArray(data) ? data : []).map(function (question) {
       var subject = { chemical: '化学法习题', physical: '物理化学法习题', 'physical-treatment': '物理法习题', 'midterm-extra': '水污染期中补充题' }[question.source] || '水处理习题';
+      var bio = question.source === 'biological';
+      if (bio) subject = '生物法练习' + '一二三四'[question.paper - 1];
       return {
+        page: bio ? 'water/?source=biological&paper=' + question.paper : 'water/',
         id: question.id, type: types[question.section], source: question.source,
         number: '第 ' + question.number + ' 题', title: clean(question.prompt), subject: subject,
         search: clean(['水污染控制工程', subject, question.section, question.prompt, question.answer, question.note, question.courseSource,
+          bio ? '生物法习题 ' + question.section + question.number + ' ' + (question.table || []).flat().join(' ') : '',
           (question.options || []).map(function (option) { return option.key + ' ' + option.text; }).join(' ')].join(' '))
       };
     }).filter(function (item) { return item.id && item.title && item.type; });
