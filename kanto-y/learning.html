@@ -5,7 +5,8 @@
 <title>读图练习与 R 复算 · KANTO-Y | ShareAnswer</title>
 <link rel="icon" href="../nnu-emblem.png"><link rel="stylesheet" href="../station.css"><link rel="stylesheet" href="../air-quality-research/study.css"><link rel="stylesheet" href="kanto-y.css">
 <script defer src="actual-data.js"></script><script defer src="kanto-y.js"></script><link rel="stylesheet" href="reading.css">
-<script defer src="reading.js"></script></head>
+<script defer src="reading.js"></script><link rel="stylesheet" href="classroom.css">
+</head>
 <body class="ky-study ky-journal" data-page="learning"><a class="study-skip" href="#main">跳至正文</a>
 <header class="site-header"><div class="header-inner wrap"><a class="identity study-identity" href="../index.html#papers"><img src="../nnu-emblem.png" width="50" height="52" alt=""><span><strong>ShareAnswer</strong><small>返回课程首页</small></span></a><p class="study-local">KANTO-Y</p></div></header>
 <nav class="study-nav" aria-label="KANTO-Y 研究导航"><div class="wrap"><a href="index.html">研究总览</a><a href="map.html">Y 形研究地图</a><a href="diurnal.html">日变化聚类</a><a href="machine-learning.html">多污染物组合</a><a href="integrated.html">综合分析</a><a href="methods.html">方法与数据</a><a href="learning.html" aria-current="page">互动学习</a><a href="downloads.html">成果下载</a></div></nav>
@@ -20,6 +21,12 @@
 w &lt;- subset(x, pollutant == "NO2" &amp; season == "Winter")
 round(100 * sum(w$N[w$cluster == 2]) / sum(w$N), 1)
 # 2448 / (1550 + 2448) → 61.2 (%)</code></pre><p><a href="downloads/evidence/tables/shape_seasons.csv" download>下载形态表</a>　<a href="diurnal.html#season-shapes">返回原图核对</a></p></details></section>
+<section class="study-section ky-chapter ky-class" id="read-in-r"><h2 class="study-h2">用 R 读同一个格子，换一次分母</h2><p>在<a href="integrated.html#read-both">图 14 的交互读数</a>中，先选择 NO₂ 第 2 类与组合 2。保留同一格的 1,941 个站日，分别把整行站日数和该组合中可配对的 NO₂ 站日数放在分母。再在 <a href="downloads/project/KANTO-Y_R_repro.zip">完整 R 工程</a>的根目录运行下面三行。</p>
+ <pre tabindex="0" aria-label="R 复算代码"><code>x &lt;- read.csv("12_课堂解读/results/fig14_two_ways.csv", fileEncoding="UTF-8-BOM")
+z &lt;- subset(x, pollutant=="NO2" &amp; cluster==2 &amp; B_cluster==2)
+round(100 * z$N / c(z$shape_n, z$combo_n), 1)</code></pre>
+ <p><code>cluster</code> 是日曲线类别，<code>B_cluster</code> 是日均组合。<code>N</code> 记录共同出现次数，<code>shape_n</code> 是横向总数，<code>combo_n</code> 是该项污染物在一个组合中的配对数。<code>c()</code> 把两个分母合在一起，R 便能一次算出两个比例。</p>
+ <p>输出依次为 <strong>22.5、72.0</strong>。现在将 <code>NO2</code> 改为 <code>OX</code>，将 <code>B_cluster</code> 改为 3。先自己在图上找 4,012 这个格子。</p><details class="ky-fold"><summary>核对 Ox 午后强峰与组合 3 的两个分母</summary><p>4,012 / 11,743 = 34.2%。这是配对的午后强峰型中落入组合 3 的比例。换成 4,012 / 4,833 = 83.0%，得到组合 3 有完整 Ox 曲线的站日中属于午后强峰型的比例。</p></details><p class="ky-ref"><a href="downloads/classroom/tables/fig14_two_ways.csv">下载图 14 双向计数表</a><a href="methods.html#pattern-rules">查看有效样本条件</a></p></section>
 <section class="study-section ky-chapter " id="practice"><h2 class="study-h2">从实测读数练习判断</h2>
 <details class="ky-fold"><summary>高崎 15 格与宇都宫 13 格相差两小时，等于污染传播两小时吗？</summary><p>不等于。图上的两格是各季节中位曲线的最高点，可能来自不同日期。改用两边都能配对的 87 个夏季南风日，逐日峰时差中位数为 1 小时。局地生成也会改变峰时。<a href="integrated.html#paired">看同日比较</a></p></details><details class="ky-fold"><summary>路边增量和工作日额外增量有什么区别？</summary><p>东京傍晚工作日路边局减一般局，得到 22.73 − 16.71 = 6.02 ppb。周末对应的差为 4.77 ppb。再相减得 1.25 ppb。第二步比较了两类日期的近路差异，仍不能分离通勤与货运。<a href="integrated.html#commute">看配对曲线</a></p></details><details class="ky-fold"><summary>为什么不能把 DBSCAN 的 88 个未归群点删去？</summary><p>分组算法只判断局部密度。未归群的点可能是少见的真实过程，应回看监测标记、其他站点和天气。常态运行样本使用外部事件日历，不按浓度高低筛选。<a href="machine-learning.html#topic-results">对照算法结果</a></p></details><details class="ky-fold"><summary>如何复现“弱风时 NO₂ 更高”的小时比较？</summary><p>先从按站匹配的汇总表中限定污染物、风速对比和覆盖月份，再数有多少站的差为正。筛选单位是小时，结果按站汇总。</p><pre><code>d &lt;- read.csv("wind_contrasts.csv")
 r &lt;- subset(d, sample == "all" &amp; pollutant == "NO2" &amp;

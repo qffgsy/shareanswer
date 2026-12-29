@@ -1,0 +1,29 @@
+PASS 18 unique cells for Figure 14
+PASS Row shares add to one
+PASS Reverse shares add to one by analyte and combination
+PASS All six row denominators
+PASS All nine reverse denominators
+PASS Reading exercise reproduces the two percentages
+PASS Eligibility accounting
+PASS Paired totals agree
+PASS Variable-specific denominators
+PASS pattern_profiles supports all 24 bins
+PASS pattern_profiles interquartile bounds
+PASS fig14_shapes supports all 24 bins
+PASS fig14_shapes interquartile bounds
+PASS fig14_combinations supports all 24 bins
+PASS fig14_combinations interquartile bounds
+PASS five_nodes supports all 24 bins
+PASS Selection with and without the minimum group-size check
+PASS DBSCAN minimum group and noise thresholds
+PASS Kmeans median block ARI
+PASS NO2 double-peak counts
+PASS Operational subset sensitivity
+PASS Pair-specific observed co-high counts, two units and three cutoffs
+PASS Pair rankings under every threshold and sample
+PASS Equal allocation to tied daily peaks
+PASS pattern_profiles PNG and vector PDF
+PASS fig14_shapes PNG and vector PDF
+PASS fig14_combinations PNG and vector PDF
+PASS five_nodes PNG and vector PDF
+PASS cohigh PNG and vector PDF

@@ -5,7 +5,8 @@
 <title>研究总览 · KANTO-Y | ShareAnswer</title>
 <link rel="icon" href="../nnu-emblem.png"><link rel="stylesheet" href="../station.css"><link rel="stylesheet" href="../air-quality-research/study.css"><link rel="stylesheet" href="kanto-y.css">
 <script defer src="actual-data.js"></script><script defer src="kanto-y.js"></script><script defer src="guided-reading.js"></script><script defer src="overview-atlas.js"></script><link rel="stylesheet" href="reading.css">
-<script defer src="reading.js"></script></head>
+<script defer src="reading.js"></script><link rel="stylesheet" href="classroom.css">
+</head>
 <body class="ky-study ky-journal" data-page="index"><a class="study-skip" href="#main">跳至正文</a>
 <header class="site-header"><div class="header-inner wrap"><a class="identity study-identity" href="../index.html#papers"><img src="../nnu-emblem.png" width="50" height="52" alt=""><span><strong>ShareAnswer</strong><small>返回课程首页</small></span></a><p class="study-local">KANTO-Y</p></div></header>
 <nav class="study-nav" aria-label="KANTO-Y 研究导航"><div class="wrap"><a href="index.html" aria-current="page">研究总览</a><a href="map.html">Y 形研究地图</a><a href="diurnal.html">日变化聚类</a><a href="machine-learning.html">多污染物组合</a><a href="integrated.html">综合分析</a><a href="methods.html">方法与数据</a><a href="learning.html">互动学习</a><a href="downloads.html">成果下载</a></div></nav>
@@ -20,8 +21,8 @@
         <div><dt>取样范围</dt><dd>18 个铁路节点</dd></div>
       </dl>
       <div class="ky-hero-actions">
-        <a class="ky-hero-primary" href="#season">先看季节差异</a>
-        <a class="ky-hero-secondary" href="map.html">打开完整地图</a>
+        <a class="ky-hero-primary" href="#season">季节差异</a>
+        <a class="ky-hero-secondary" href="integrated.html#topic-results">读懂图 14</a><a class="ky-hero-secondary" href="map.html">研究地图</a>
       </div>
     </div>
     <figure class="ky-route-diagram">
@@ -57,14 +58,15 @@
     <p class="ky-read">横向看同一污染物的四季。每个点代表 18 个站点的中位水平，竖线包含中间一半站点，三角标明该项最高的季节。</p>
     <a class="ky-enlarge" href="assets/evidence/season_levels.png" aria-label="打开高清图，春季 Ox、夏季 SPM、冬季 NO₂ 各有一个高点"><img loading="lazy" decoding="async" src="assets/evidence/season_levels.png" width="2030" height="761" alt="春季 Ox、夏季 SPM、冬季 NO₂ 各有一个高点。横向看同一污染物的四季。每个点代表 18 个站点的中位水平，竖线包含中间一半站点，三角标明该项最高的季节。"></a>
     <figcaption><p>春季 Ox 为 <strong>40.85 ppb</strong>，夏季 SPM 为 <strong>17.24 µg/m³</strong>。冬季 NO₂ 达 <strong>13.15 ppb</strong>，是夏季 5.98 ppb 的约 2.2 倍。冬季近地面空气不易混合时，即使排放没有增加，污染物也可能积累。</p><p class="ky-limits">春为 3–5 月，夏为 6–8 月，秋为 9–11 月，冬为 12–2 月。三项各至少有 18 个有效小时的站点日共 19,292 个。先在各站取当季日均值的中位数，再让 18 站等权。竖线表示站间差异。</p><p class="ky-ref"><a href="https://www.pref.kanagawa.jp/documents/5207/r7.pdf">神奈川县的冬季气象说明</a>　<a href="methods.html#season-base">季节统计口径</a></p>
-    <div class="ky-fig-links"><span>小组 R 制图</span><a href="assets/evidence/season_levels.png">查看大图</a><a href="assets/evidence/season_levels.pdf">矢量图 PDF</a><a href="downloads/evidence/tables/season_levels.csv" download>图源表 CSV</a><a href="downloads/evidence/scripts/plots.R" download>绘图脚本 R</a></div></figcaption></figure>
+    <div class="ky-fig-links"><span>小组 R 制图</span><a href="assets/evidence/season_levels.png">查看大图</a><a href="assets/evidence/season_levels.pdf">矢量图 PDF</a><a href="downloads/evidence/tables/season_levels.csv" download>图源表 CSV</a><a href="downloads/classroom/scripts/03_evidence.R" download>绘图脚本 R</a></div></figcaption></figure>
     <figure class="ky-plate" id="fig-ox_high" data-reveal>
     <header><span class="ky-fig-no">图 02</span><h3>为什么夏季更容易看到很高的 Ox 峰值？</h3></header>
     <p class="ky-read">每天取 Ox 最高的一个小时，分别看这些日最高值的中位数和第 95 百分位。后者表示约 95% 的日最高值不高于该数。</p>
     <a class="ky-enlarge" href="assets/evidence/ox_high.png" aria-label="打开高清图，为什么夏季更容易看到很高的 Ox 峰值？"><img loading="lazy" decoding="async" src="assets/evidence/ox_high.png" width="2030" height="822" alt="为什么夏季更容易看到很高的 Ox 峰值？。每天取 Ox 最高的一个小时，分别看这些日最高值的中位数和第 95 百分位。后者表示约 95% 的日最高值不高于该数。"></a>
     <figcaption><p>春夏两季日最高值的典型水平都是 56 ppb，但高端水平从春季约 <strong>84 ppb</strong> 升至夏季约 <strong>100 ppb</strong>。盛夏强日照有利于光化学反应。日常水平和少数高峰回答了两个问题。</p><p class="ky-limits">这张图要求三项都有完整的 24 小时，共 14,862 个站点日。先在站内求分位数，再汇总 18 站。图上数值不能用来推算超标天数。</p><p class="ky-ref"><a href="https://www.kankyo.metro.tokyo.lg.jp/air/air_pollution/voc/summer/why_ox/">东京都光化学氧化剂说明</a>　<a href="diurnal.html#season-shapes">比较季节与日内峰形</a></p>
-    <div class="ky-fig-links"><span>小组 R 制图</span><a href="assets/evidence/ox_high.png">查看大图</a><a href="assets/evidence/ox_high.pdf">矢量图 PDF</a><a href="downloads/evidence/tables/ox_high.csv" download>图源表 CSV</a><a href="downloads/evidence/scripts/plots.R" download>绘图脚本 R</a></div></figcaption></figure>
+    <div class="ky-fig-links"><span>小组 R 制图</span><a href="assets/evidence/ox_high.png">查看大图</a><a href="assets/evidence/ox_high.pdf">矢量图 PDF</a><a href="downloads/evidence/tables/ox_high.csv" download>图源表 CSV</a><a href="downloads/classroom/scripts/03_evidence.R" download>绘图脚本 R</a></div></figcaption></figure>
     </section>
+<section class="study-section ky-chapter ky-class" id="discover"><h2 class="study-h2">从一天的峰谷，看到沿线的污染差异</h2><div class="ky-questions" id="study-questions" role="region" aria-label="研究问题与主要发现"><dl><div><dt><a href="diurnal.html#peak-times">污染物一天里什么时候最高？</a></dt><dd>Ox 多在午后见峰。NO₂ 既有早峰也有晚峰，约 <strong>11.0%</strong> 的完整有效曲线同时出现早晚两峰。</dd></div><div><dt><a href="machine-learning.html#co-high">哪两种污染物容易一起偏高？</a></dt><dd>按全走廊统一门槛看，Ox 与 SPM 同日偏高最多。和本站同季比较，排在首位的是 NO₂ 与 SPM。</dd></div><div><dt><a href="integrated.html#five-stations">从海岸到内陆，峰时一路推迟吗？</a></dt><dd>夏季 Ox 在东京 12–13 格、高崎 15 格、宇都宫 13 格达到各自高点。两条支线的峰时变化并不同步。</dd></div></dl></div><p class="ky-pivot"><a href="integrated.html#topic-results">图 14　同一组 1,941 个站日，为什么既占 22.5%，又占 72.0%？</a><a href="machine-learning.html#topic-results">DBSCAN 的轮廓系数最高，为什么选 K-means？</a></p></section>
 <section class="study-section ky-chapter " id="pollutants"><h2 class="study-h2">三个指标分别告诉我们什么？</h2>
 <dl class="ky-pollutants">
     <dt>Ox <span>光化学氧化剂</span></dt><dd>看阳光下的二次生成。含氮氧化物（NOₓ）和挥发性有机物（VOC）的空气在日照下发生反应，下午可能出现高值。日本监测的 Ox 以臭氧（O₃）为主，还包括其他能氧化碘化钾的氧化性物质，定义中排除 NO₂。图里的 Ox 不能直接改标为臭氧。<a href="https://www.kankyo.metro.tokyo.lg.jp/air/air_pollution/voc/summer/why_ox/">光化学过程</a> · <a href="https://www.env.go.jp/kijun/taiki.html">日本环境省定义</a></dd>

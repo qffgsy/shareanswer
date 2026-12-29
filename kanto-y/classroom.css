@@ -1,0 +1,67 @@
+/* Keep the journal grid. Use the Tokaido line orange for navigation and a deeper shade for ink. */
+.ky-study .ky-monitor{fill:#006a40}
+.ky-study .ky-road{fill:#a34a13}
+.ky-study .ky-railpath{stroke:#da5908}
+.ky-study .ky-railpath.ky-branch-northwest{stroke:#903614}
+.ky-study .ky-railpath.ky-branch-northeast{stroke:#007143}
+.ky-study .ky-selected{stroke:#203b24}
+.ky-journal .ky-questions{max-width:var(--journal-width);margin:0 auto clamp(2rem,4vw,3.5rem);width:100%}
+.ky-journal .ky-questions dl{margin:0}
+.ky-journal .ky-questions dl>div{display:grid;grid-template-columns:minmax(12rem,34%) 1fr;align-items:baseline;gap:clamp(1.2rem,4vw,3.25rem);padding:.86rem 0;border-bottom:1px solid var(--ky-rule)}
+.ky-journal .ky-questions dl>div:first-child{padding-top:0}
+.ky-journal .ky-questions :is(dt,dd){margin:0;line-height:1.78;font-size:1.04rem;text-wrap:pretty}
+.ky-journal .ky-questions dt a,.ky-journal .ky-pivot a,.ky-journal a.ky-pivot-link{color:var(--ky-accent);font-weight:675;text-decoration:underline;text-underline-offset:.22rem;text-decoration-thickness:1px;text-decoration-color:#d3aa86}
+.ky-journal .ky-questions a:hover,.ky-journal .ky-pivot a:hover,.ky-journal a.ky-pivot-link:hover{text-decoration-color:currentColor}
+.ky-journal .ky-questions dd{color:#2d3e37}
+.ky-journal .ky-chapter .ky-questions{margin-bottom:1.3rem}
+.ky-journal .ky-chapter .ky-pivot{display:grid;gap:.6rem;line-height:1.6;margin:1.1rem 0}
+.ky-journal .ky-annotation,.ky-journal .ky-reading-step,.ky-journal .ky-two-way{margin-top:clamp(1.75rem,3vw,2.6rem)}
+.ky-journal :is(.ky-annotation,.ky-reading-step,.ky-two-way) h3{font-size:clamp(1.16rem,1.8vw,1.48rem);font-weight:680;line-height:1.5;margin:0 0 .5em;color:var(--ky-dark);text-wrap:pretty}
+.ky-journal :is(.ky-annotation,.ky-reading-step,.ky-two-way) p{max-width:var(--text-width);line-height:1.9;margin:.65em 0;font-size:1.035rem}
+.ky-journal .study-main .ky-takeaway{border-left:3px solid var(--ky-orange);padding-left:1.15rem;margin:1.5em 0;color:#3e3428}
+.ky-journal .ky-equation{font-weight:620;color:#743412;overflow-wrap:anywhere}
+.ky-journal .ky-two-way{border-block:1px solid #d7c4ac;padding:1.65rem 0 1rem}
+.ky-journal .ky-recompute,.ky-journal .ky-fractions{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:.5rem 2.2rem}
+.ky-journal .ky-recompute{margin:1.3rem 0 .45rem}
+.ky-journal .ky-recompute label{display:grid;gap:.34rem;min-width:0;font-size:.94rem;font-weight:600;color:#495e56}
+.ky-journal .ky-recompute select{font:inherit;font-size:1.035rem;font-weight:550;color:var(--ky-dark);padding:.68rem .45rem;border:1px solid #98a8a0;border-bottom:2px solid #856342;background:#fff;min-width:0;width:100%;border-radius:0;min-height:44px}
+.ky-journal .ky-recompute select:focus-visible,.ky-journal .ky-questions a:focus-visible{outline:3px solid #137249;outline-offset:3px}
+.ky-journal .ky-fractions p{display:flex;flex-direction:column;justify-content:space-between;gap:.35em;font-variant-numeric:tabular-nums;margin:.7em 0}
+.ky-journal .ky-fractions span{display:block;font-size:clamp(1.25rem,2.25vw,1.69rem);font-weight:670;color:#9a410f;line-height:1.4}
+.ky-journal .ky-fractions p+p span{color:#00633c}
+.ky-journal :is(#fig14,#topic-results,#read-both,#shape-names,.ky-plate,.ky-questions,.ky-class,.ky-reading-step h3){scroll-margin-top:6rem}
+.ky-journal .ky-class-table tbody th{text-align:left;background:transparent;font-weight:600;color:var(--ky-dark)}
+.ky-journal .ky-class-table :is(td,th){font-variant-numeric:tabular-nums;white-space:nowrap}
+.ky-journal #read-in-r pre{white-space:pre;max-width:100%}
+.ky-journal .ky-hero-actions{flex-wrap:wrap;row-gap:.9rem}
+.ky-narrow{display:none}
+@media screen and (max-width:860px){
+ #shape-crosswalk .study-table{display:block;position:relative;background:transparent;border:0}
+ #shape-crosswalk .study-table caption{display:block;text-align:left;padding:.72em;font-size:.94rem;white-space:normal}
+ #shape-crosswalk .study-table thead{position:absolute;clip-path:inset(50%);height:1px;width:1px;overflow:hidden}
+ #shape-crosswalk .study-table tbody{display:block}
+ #shape-crosswalk .study-table tr{display:grid;grid-template-columns:.76fr 1.06fr 1.06fr;gap:.25rem .55rem;border-bottom:1px solid var(--ky-rule);padding:.95rem 0}
+ #shape-crosswalk .study-table :is(th,td){display:block;min-width:0;background:transparent;white-space:normal;border:0;padding:0;line-height:1.65;position:static}
+ #shape-crosswalk .study-table :is(th,td:nth-child(2)){grid-column:1/-1}
+ #shape-crosswalk .study-table th{color:#844017;font-size:1.05rem}
+ #shape-crosswalk .study-table td:nth-child(n+3){font-weight:680;font-size:1.08rem;color:var(--ky-dark);margin-top:.22rem}
+ #shape-crosswalk .ky-narrow{display:block;font-size:clamp(.79rem,3.42vw,.9rem);font-weight:500;color:#485c51}
+}
+@media(max-width:730px){
+ .ky-journal .ky-hero-actions{gap:.5rem;display:grid;grid-template-columns:repeat(3,minmax(0,1fr))}
+ .ky-journal .ky-hero-actions a{font-size:clamp(.91rem,4.1vw,1.02rem);padding:.46rem .12rem}
+ .ky-journal .ky-questions dl>div{display:block;padding:1rem 0}
+ .ky-journal .ky-questions dt{margin-bottom:.35rem}
+ .ky-journal .ky-questions dd,.ky-journal :is(.ky-annotation,.ky-reading-step,.ky-two-way) p{font-size:1rem;line-height:1.78}
+ .ky-journal .ky-recompute,.ky-journal .ky-fractions{grid-template-columns:1fr;gap:.7rem}
+ .ky-journal .ky-recompute select{font-size:1rem}
+ .ky-journal .ky-fractions p{margin:.55em 0 0}
+ .ky-journal .ky-fractions span{font-size:1.32rem}
+ .ky-journal .study-main .ky-takeaway{padding-left:.88rem}
+ .ky-journal .ky-class-table :is(td,th){font-size:.94rem}
+}
+@media print{
+ .ky-journal .ky-recompute{display:none}
+ .ky-journal :is(.ky-questions dl>div,.ky-fractions,.ky-reading-step){break-inside:avoid}
+ .ky-journal .ky-class-table :is(td,th){font-size:8.5pt;white-space:normal;padding:.25em}
+}

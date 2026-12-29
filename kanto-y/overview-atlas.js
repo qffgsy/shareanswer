@@ -8,7 +8,7 @@
   const colors = {
     trunk: '#ffa367',
     northwest: '#dbc18e',
-    northeast: '#d99890'
+    northeast: '#83cf9a'
   };
   const coordinates = pair => Array.isArray(pair) && pair.length >= 2 &&
     pair[0] != null && pair[1] != null && pair[0] !== '' && pair[1] !== '' &&

@@ -5,14 +5,21 @@
 <title>研究成果下载 · KANTO-Y | ShareAnswer</title>
 <link rel="icon" href="../nnu-emblem.png"><link rel="stylesheet" href="../station.css"><link rel="stylesheet" href="../air-quality-research/study.css"><link rel="stylesheet" href="kanto-y.css">
 <script defer src="actual-data.js"></script><script defer src="kanto-y.js"></script><link rel="stylesheet" href="reading.css">
-<script defer src="reading.js"></script></head>
+<script defer src="reading.js"></script><link rel="stylesheet" href="classroom.css">
+</head>
 <body class="ky-study ky-journal" data-page="downloads"><a class="study-skip" href="#main">跳至正文</a>
 <header class="site-header"><div class="header-inner wrap"><a class="identity study-identity" href="../index.html#papers"><img src="../nnu-emblem.png" width="50" height="52" alt=""><span><strong>ShareAnswer</strong><small>返回课程首页</small></span></a><p class="study-local">KANTO-Y</p></div></header>
 <nav class="study-nav" aria-label="KANTO-Y 研究导航"><div class="wrap"><a href="index.html">研究总览</a><a href="map.html">Y 形研究地图</a><a href="diurnal.html">日变化聚类</a><a href="machine-learning.html">多污染物组合</a><a href="integrated.html">综合分析</a><a href="methods.html">方法与数据</a><a href="learning.html">互动学习</a><a href="downloads.html" aria-current="page">成果下载</a></div></nav>
 <section class="study-top" aria-labelledby="page-title"><div class="wrap"><div><h1 id="page-title" class="study-title">研究成果下载</h1><p class="study-subtitle">查看研究报告、汇报课件、原始图表和复现代码。每幅图的说明和数据入口也保留在相应研究页。</p></div></div></section>
 <main id="main" class="study-main wrap" tabindex="-1">
 <section class="study-section ky-chapter " id="reproduce"><h2 class="study-h2">先读研究结果，再复算关键图</h2>
-<ul class="ky-library"><li><a href="downloads/evidence/research.html">季节、风场与城市活动研究增补报告</a><span>含统计口径、图注与来源，按研究问题阅读。</span></li><li><a href="downloads/project/KANTO-Y_R_repro.zip" download>完整 R 工程与本次增补脚本</a><span>原始监测档案从官方入口下载。解压后先读《深化研究复现说明》。 </span></li><li><a href="downloads/evidence/evidence.zip" download>本次研究图表、代码和数据表</a><span>含全部 32 幅剖面、21 张统计图与可复算的表格。</span></li><li><a href="assets/evidence/profiles.pdf">四季逐小时剖面图册</a><span>四种污染物 × 两条支线 × 四个季节。每页一张图。</span></li><li><a href="downloads/evidence/tables/official_materials.csv" download>官方资料来源清单</a><span>热海、横滨港、石桥交通资料的原始链接、下载时间和校验值。</span></li></ul></section>
+<ul class="ky-library"><li><a href="downloads/evidence/research.html">季节、风场与城市活动研究增补报告</a><span>含统计口径、图注与来源，按研究问题阅读。</span></li><li><a href="downloads/project/KANTO-Y_R_repro.zip" download>完整 R 工程与本次增补脚本</a><span>原始监测档案从官方入口下载。图 14 双向复算与新图见工程内的 12_课堂解读 目录。 </span></li><li><a href="downloads/evidence/evidence.zip" download>本次研究图表、代码和数据表</a><span>含 32 幅沿线剖面、21 张研究统计图、5 张补充图及相应计算表。</span></li><li><a href="assets/evidence/profiles.pdf">四季逐小时剖面图册</a><span>四种污染物 × 两条支线 × 四个季节。每页一张图。</span></li><li><a href="downloads/evidence/tables/official_materials.csv" download>官方资料来源清单</a><span>热海、横滨港、石桥交通资料的原始链接、下载时间和校验值。</span></li></ul></section>
+<section class="study-section ky-chapter ky-class" id="fig14-files"><h2 class="study-h2">从图 14 回到数据</h2><p>研究解释直接放在各图所在的章节。需要复算时，可在下方全部研究文件中搜索“图 14”“峰时”或“同时偏高”。</p>
+ <ul class="ky-library"><li><a href="integrated.html#topic-results">综合分析图 14</a><span>六种日曲线与三类组合逐项解读，可切换分母。</span></li>
+ <li><a href="downloads/classroom/tables/fig14_two_ways.csv" download>图 14 双向计数 CSV</a><span>18 个单元格的原始计数、行总数、列内配对数和两个比例。</span></li>
+ <li><a href="downloads/classroom/tables/pattern_sensitivity.csv" download>峰形判据复算 CSV</a><span>改变最小落差，比较完整数据与常态运行子集。</span></li>
+ <li><a href="downloads/classroom/tables/cohigh_sensitivity.csv" download>共同偏高复算 CSV</a><span>同日与同小时、全走廊与同站同季的不同门槛。</span></li>
+ <li><a href="downloads/classroom/tables/algorithm_audit.csv" download>三算法参考资格 CSV</a><span>轮廓系数、最小类、噪声、分块一致性与综合分。</span></li></ul></section>
 <section class="study-section ky-chapter " id="slides"><h2 class="study-h2">课程汇报与讲稿</h2>
 <p>三份南师大校标版汇报保留首轮研究的页序和讲稿。新增的季节、通勤与港口分析收录在上方增补报告中。</p><ul class="ky-library"><li><a href="downloads/08_Presentation/KANTO-Y_A_Diurnal.pptx" download>日变化曲线聚类 · PowerPoint</a><span><a href="downloads/08_Presentation/KANTO-Y_A_Diurnal_讲稿.md" download>对应讲稿</a></span></li><li><a href="downloads/08_Presentation/KANTO-Y_B_MachineLearning.pptx" download>多污染物组合识别 · PowerPoint</a><span><a href="downloads/08_Presentation/KANTO-Y_B_MachineLearning_讲稿.md" download>对应讲稿</a></span></li><li><a href="downloads/08_Presentation/KANTO-Y_C_Integrated.pptx" download>大气污染模式与昼夜时空分异 · PowerPoint</a><span><a href="downloads/08_Presentation/KANTO-Y_C_Integrated_讲稿.md" download>对应讲稿</a></span></li></ul></section>
 <section class="study-section ky-chapter " id="archive"><h2 class="study-h2">全部研究文件</h2>

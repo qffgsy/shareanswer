@@ -6,8 +6,8 @@
   --ky-tint: #f9ece0;
   --ky-muted: #505f59;
   --ky-rule: #d9dcd3;
-  --ky-west: #ad7035;
-  --ky-east: #a75d4e;
+  --ky-west: #903614;
+  --ky-east: #007143;
   --ky-hero-text: #faf4e8;
   --ky-hero-muted: #c4d1c9;
   background: #fcfcf8;
@@ -54,7 +54,7 @@
 .ky-route-diagram svg:not(.ky-atlas-map) .ky-route-junction { fill: var(--ky-orange); stroke: var(--ky-hero-text); stroke-width: 2; }
 .ky-route-diagram .ky-route-main { stroke: var(--ky-orange); }
 .ky-route-diagram .ky-route-west,.ky-route-diagram .ky-route-terminal-west { stroke: #dbc18e; }
-.ky-route-diagram .ky-route-east,.ky-route-diagram .ky-route-terminal-east,.ky-atlas-map .ky-atlas-line.ky-atlas-northeast { stroke: #d99890; }
+.ky-route-diagram .ky-route-east,.ky-route-diagram .ky-route-terminal-east,.ky-atlas-map .ky-atlas-line.ky-atlas-northeast { stroke: #83cf9a; }
 .ky-route-diagram svg:not(.ky-atlas-map) text { fill: var(--ky-hero-text); font: 650 17px system-ui,sans-serif; }
 .ky-route-diagram svg:not(.ky-atlas-map) .ky-route-secondary { fill: var(--ky-hero-muted); font-size: 14px; font-weight: 450; }
 .ky-route-diagram figcaption { display: flex; flex-wrap: wrap; justify-content: space-between; gap: .45rem .8rem; color: var(--ky-hero-muted); font-size: .86rem; border-top: 1px solid #42504c; padding: .65rem 0 0; }
@@ -62,7 +62,7 @@
 .ky-hero-legend li { display: inline-flex; align-items: center; gap: .4rem; white-space: nowrap; }
 .ky-hero-legend li::before { content: ""; width: .85rem; height: 3px; background: var(--ky-orange); }
 .ky-hero-legend li:nth-child(2)::before { background: #dbc18e; }
-.ky-hero-legend li:nth-child(3)::before { background: #d99890; }
+.ky-hero-legend li:nth-child(3)::before { background: #83cf9a; }
 .ky-study .study-main a,.ky-study .study-source a,.ky-study .study-skip { color: var(--ky-accent); }
 .ky-study .site-footer { background: var(--ky-dark); color: var(--ky-paper); border-top: 3px solid var(--ky-orange); }
 .ky-study .site-footer::before { content: none; }
@@ -104,7 +104,7 @@
 .ky-alternate { fill: #fff; stroke: var(--ky-muted); stroke-width: 1.45; }
 .ky-distance { fill: none; stroke: #5c7b95; stroke-width: 1; opacity: .7; }
 .ky-distance-10 { stroke-dasharray: 4 2; }
-.ky-monitor { fill: #164b86; stroke: #fff; stroke-width: .8; }
+.ky-monitor { fill: #006a40; stroke: #fff; stroke-width: .8; }
 .ky-road { fill: #a74c10; stroke: #fff; stroke-width: .8; }
 .ky-selected { stroke: #171d63; stroke-width: 2; }
 .ky-inactive { opacity: .18; }
