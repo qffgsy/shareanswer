@@ -38,7 +38,7 @@
   const normalize = value => value.toLocaleLowerCase().normalize('NFKC').replace(/a2\/o/g, 'a2o');
   const searchText = new Map(items.map(q => [q.id, normalize([
     sourceNames[q.source], q.paper ? '生物法' + paperName(q.paper) + ' 生物法习题' : '',
-    q.section + q.number, '第' + q.number + '题', q.prompt, q.answer, q.note, q.courseSource,
+    q.originalNumber ? '原卷' + q.originalNumber : '', q.section + q.number, '第' + q.number + '题', q.prompt, q.answer, q.note, q.courseSource,
     ...(q.table || []).flat(), ...q.options.map(o => o.key + ' ' + o.text)
   ].join(' '))]));
 
@@ -119,7 +119,7 @@
       cells.forEach((value, j) => {
         const cell = node(!i || !j ? 'th' : 'td', '', value);
         if (!i || !j) cell.scope = i ? 'row' : 'col';
-        if (i && j) cell.dataset.label = q.number === 22 ? ['','普通活性污泥法','MBR'][j] : ['','AAO','AOA'][j];
+        if (i && j) cell.dataset.label = q.table[0][j].includes('MBR') ? 'MBR' : q.table[0][j].replace(' 工艺', '');
         row.appendChild(cell);
       });
     });
@@ -142,6 +142,7 @@
     if (q.grading === 'review' && q.paper) card.classList.add('reference-only');
     const meta = node('div', 'question-meta');
     meta.append(node('span', 'index-mark', q.paper ? '生物法 · ' + paperName(q.paper) : sourceNames[q.source] || q.source), node('span', 'tag', q.section), node('span', '', '第 ' + q.number + ' 题'));
+    if (q.originalNumber) meta.append(node('span', '', '原卷 ' + q.originalNumber));
     if (q.grading === 'review') meta.append(node('span', 'tag review', '参考题 · 不计分'));
     card.append(meta, node('h3', '', q.prompt));
     if (q.options && q.options.length) {
